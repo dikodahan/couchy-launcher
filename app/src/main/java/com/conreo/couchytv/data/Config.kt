@@ -165,6 +165,11 @@ internal fun LauncherConfig.withLocalizedSectionNames(labelFor: (Int) -> String)
 // Keep serialization defaults stable so saved settings and legacy backups decode as before.
 internal fun newInstallDefaults() = LauncherConfig(
     categories = installSections.map { it.first },
+    layout = LAYOUT_FIXED_DOCK,
+    fixedDockOverflowPercent = 20,
+    focusRingWidth = 1, // Medium
+    showAppLabels = false,
+    glassTintPercent = 20,
     useBuiltinAerials = true,
     h24 = false,
     showVpnButton = false,
@@ -178,6 +183,7 @@ internal fun LauncherConfig.withWizardDefaults(): LauncherConfig {
     return copy(
         categories = defaults.categories, sections = defaults.sections, order = defaults.order,
         dockOrder = defaults.dockOrder, layout = defaults.layout, iconScale = defaults.iconScale,
+        fixedDockOverflowPercent = defaults.fixedDockOverflowPercent,
         showAppLabels = defaults.showAppLabels, wallpaper = defaults.wallpaper,
         useBuiltinAerials = defaults.useBuiltinAerials, useCustomWallpaper = false,
         useVideoWallpaper = false, aerialQuality = defaults.aerialQuality, accent = defaults.accent,
