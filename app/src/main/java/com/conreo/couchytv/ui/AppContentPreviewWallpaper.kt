@@ -18,6 +18,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.graphics.Brush
 import kotlinx.coroutines.CompletableDeferred
 import androidx.compose.ui.graphics.ImageBitmap
@@ -45,7 +46,11 @@ import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 
-internal val LocalAppContentPreviewFocus = compositionLocalOf<((Any, String, Boolean) -> Unit)?> { null }
+internal class AppPreviewFocus(val packageName: String) {
+    val requester = FocusRequester()
+}
+
+internal val LocalAppContentPreviewFocus = compositionLocalOf<((AppPreviewFocus, Boolean) -> Unit)?> { null }
 
 internal data class AppPreviewSlide(
     val artwork: ImageBitmap,
