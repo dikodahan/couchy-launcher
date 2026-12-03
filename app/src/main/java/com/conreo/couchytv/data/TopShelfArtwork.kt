@@ -141,13 +141,15 @@ internal object TopShelfArtwork {
             Triple(published, null, "publisher")
         } else {
             val lookup = program.fallback
-            val cinemeta = lookup?.let { Cinemeta.lookup(it)?.artwork }
+            val language = context.resources.configuration.locales[0].language
+            val match = lookup?.let { Cinemeta.lookup(it, language) }
+            val cinemeta = match?.preview?.artwork
             val cinemaArt = cinemeta?.let { decodeFullHd(context, it.backdrop) }
             if (cinemaArt != null) {
                 Triple(cinemaArt, cinemeta.logo?.let(Uri::parse) ?: program.logo, "cinemeta")
             } else {
                 val tmdb = if (lookup != null && tmdbCredential != null) {
-                    TrailerFallback.artwork(lookup, tmdbCredential, context.resources.configuration.locales[0].language)
+                    TrailerFallback.artwork(lookup.withCinemetaMatch(match), tmdbCredential, language)
                 } else null
                 val tmdbArt = tmdb?.let { decodeFullHd(context, it.backdrop) }
                 if (tmdbArt != null) {

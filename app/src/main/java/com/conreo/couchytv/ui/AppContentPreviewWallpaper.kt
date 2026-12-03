@@ -35,6 +35,7 @@ import com.conreo.couchytv.data.TopShelfArtwork
 import com.conreo.couchytv.data.BetaDiagnostics
 import com.conreo.couchytv.data.TrailerFallback
 import com.conreo.couchytv.data.publisherYouTubeId
+import com.conreo.couchytv.data.withCinemetaMatch
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Dispatchers
@@ -122,9 +123,10 @@ internal fun rememberAppContentPreview(
     if (packageName == null) return null
     return key(packageName) {
         val context = LocalContext.current.applicationContext
+        val language = LocalContext.current.resources.configuration.locales[0].language
         val lifecycle = LocalLifecycleOwner.current.lifecycle
         val deck = remember(playTrailers, tmdbCredential, findMissingTrailers) { AppPreviewDeck() }
-        LaunchedEffect(packageName, lifecycle, playTrailers, tmdbCredential, findMissingTrailers) {
+        LaunchedEffect(packageName, lifecycle, playTrailers, tmdbCredential, findMissingTrailers, language) {
             lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
                 try {
                     // Fast D-pad movement should never query or download artwork.
@@ -194,14 +196,17 @@ internal fun rememberAppContentPreview(
                                         else -> false
                                     }
                                     if (!played && lookup != null && findMissingTrailers) {
-                                        val ids = readPreview { Cinemeta.lookup(lookup)?.trailers }.orEmpty()
+                                        val match = readPreview { Cinemeta.lookup(lookup, language) }
+                                        val ids = match?.preview?.trailers.orEmpty()
                                         for (id in ids) {
                                             if (id == publisherId) continue
                                             played = play(youtubeId = id)
                                             if (played) break
                                         }
                                         if (!played && tmdbCredential != null) {
-                                            val backup = readPreview { TrailerFallback.youtubeTrailers(lookup, tmdbCredential) }.orEmpty()
+                                            val backup = readPreview {
+                                                TrailerFallback.youtubeTrailers(lookup.withCinemetaMatch(match), tmdbCredential)
+                                            }.orEmpty()
                                             for (id in backup) {
                                                 if (id == publisherId || id in ids) continue
                                                 played = play(youtubeId = id)

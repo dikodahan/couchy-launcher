@@ -12,8 +12,12 @@ import java.util.concurrent.TimeUnit
 
 internal data class PreviewArtworkLinks(val backdrop: String, val logo: String?)
 internal data class CinemetaPreview(val artwork: PreviewArtworkLinks?, val trailers: List<String>)
+internal data class CinemetaMatch(val imdbId: String, val preview: CinemetaPreview?)
 
-private val catalogId = Regex("tt[0-9]{7,12}")
+internal fun TrailerLookup.withCinemetaMatch(match: CinemetaMatch?): TrailerLookup =
+    if (imdbId == null && match != null) copy(imdbId = match.imdbId) else this
+
+internal val catalogId = Regex("tt[0-9]{7,12}")
 private val metaHubImageHosts = setOf("images.metahub.space", "live.metahub.space")
 private val mediumBackdrop = Regex("/background/medium/(tt[0-9]{7,12})/img")
 
@@ -21,30 +25,36 @@ private val mediumBackdrop = Regex("/background/medium/(tt[0-9]{7,12})/img")
 internal object Cinemeta {
     private val base = "https://v3-cinemeta.strem.io/".toHttpUrl()
     private val client = OkHttpClient.Builder().followRedirects(false).callTimeout(5, TimeUnit.SECONDS).build()
-    private data class Cached(val preview: CinemetaPreview?, val expiresAt: Long)
-    private val results = LruCache<Triple<Boolean, String, Int?>, Cached>(48)
+    private data class Key(val film: Boolean, val identity: String, val year: Int?, val language: String?)
+    private data class Cached(val match: CinemetaMatch?, val expiresAt: Long)
+    private val results = LruCache<Key, Cached>(48)
 
-    suspend fun lookup(lookup: TrailerLookup): CinemetaPreview? {
+    suspend fun lookup(lookup: TrailerLookup, language: String): CinemetaMatch? {
         val id = lookup.imdbId?.takeIf(catalogId::matches)
         // A name without a release year can identify two unrelated titles.
         val title = lookup.title?.takeIf { lookup.year != null }
-        val key = Triple(lookup.film, id ?: title ?: return null, if (id == null) lookup.year else null)
-        val now = SystemClock.elapsedRealtime()
-        results.get(key)?.takeIf { now < it.expiresAt }?.let { return it.preview }
+        val searchLanguage = if (id == null && title != null) wikidataSearchLanguage(title, language) else null
+        val key = Key(lookup.film, id ?: title ?: return null, lookup.year.takeIf { id == null }, searchLanguage)
+        results.get(key)?.takeIf { SystemClock.elapsedRealtime() < it.expiresAt }?.let { return it.match }
         val type = if (lookup.film) "movie" else "series"
         val resolved = id ?: run {
+            val name = title ?: return null
+            val year = lookup.year ?: return null
             val url = base.newBuilder().addPathSegment("catalog").addPathSegment(type)
-                .addPathSegment("top").addPathSegment("search=$title.json").build()
-            matchCinemetaId(request(url), title.orEmpty(), lookup.year ?: return null, type)
+                .addPathSegment("top").addPathSegment("search=$name.json").build()
+            matchCinemetaId(request(url), name, year, type)
+                ?: WikidataPreview.findImdbId(name, year, lookup.film, searchLanguage ?: "en")
         }
-        val preview = resolved?.let {
+        // Keep the ID even if Cinemeta has no assets, so TMDB can look up the same work.
+        val match = resolved?.let {
             val url = base.newBuilder().addPathSegment("meta").addPathSegment(type)
                 .addPathSegment("$it.json").build()
             val meta = request(url)?.get("meta") as? JsonObject
-            cinemetaPreview(meta, it, type)
+            CinemetaMatch(it, cinemetaPreview(meta, it, type))
         }
-        results.put(key, Cached(preview, now + if (preview == null) 60_000 else 600_000))
-        return preview
+        val ttl = if (match?.preview == null) 60_000L else 600_000L
+        results.put(key, Cached(match, SystemClock.elapsedRealtime() + ttl))
+        return match
     }
 
     private suspend fun request(url: HttpUrl): JsonObject? =

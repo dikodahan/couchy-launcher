@@ -107,7 +107,7 @@ Cinemeta is the primary lookup service for artwork and trailers. It works withou
 
 To add the optional TMDB fallback, open **App Content Preview → TMDB API key (optional)** and copy the value labeled **API Key** from your [TMDB API settings](https://www.themoviedb.org/settings/api). **Set up TMDB with your phone** opens that page via QR code. You can paste the key with a paired Google TV phone remote. Save an empty field to remove the key. The setting and key are included in backups.
 
-Cinemeta receives the IMDb ID or exact title used for the lookup. If you add a key, TMDB can receive the listing ID or title and release year for its fallback. [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md#understanding-cinemeta)
+Cinemeta receives the IMDb ID or exact title used for the lookup. If that title search misses, Couchy can send the title and search language to Wikidata to find an IMDb ID. Couchy checks the release year and media type before using the ID with Cinemeta. If you save a TMDB API key, TMDB can use that same ID for its fallback. [Cinemeta](https://github.com/Stremio/stremio-addon-sdk/blob/master/docs/advanced.md#understanding-cinemeta) · [Wikidata data access](https://www.wikidata.org/wiki/Wikidata:Data_access)
 
 ### Publishing artwork and trailers from an Android TV app
 
