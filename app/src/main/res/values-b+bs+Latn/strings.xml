@@ -740,12 +740,12 @@
     <string name="fire_companion_guide_finish">Na TV-u odaberite Gotovo. Kada Couchy potvrdi dozvolu, odaberite Koristite Couchy kao aplikaciju za početni ekran.</string>
     <string name="wallpaper_browse_internet">Pretražujte internet</string>
     <string name="wallpaper_online_landscapes">Pejzaži</string>
-    <string name="wallpaper_online_cityscapes">Cityscapes</string>
+    <string name="wallpaper_online_cityscapes">Gradski pejzaži</string>
     <string name="wallpaper_online_sunsets">Zalasci sunca</string>
     <string name="wallpaper_online_clear">Obriši izbor</string>
     <string name="wallpaper_online_more">Učitaj više</string>
     <string name="wallpaper_online_downloading">Preuzimanje fotografija…</string>
     <string name="wallpaper_online_limit">Možete odabrati najviše %1$d fotografija.</string>
     <string name="mood_night_views">Noćni pogledi</string>
-    <string name="mood_space">Space</string>
+    <string name="mood_space">Svemir</string>
 </resources>
