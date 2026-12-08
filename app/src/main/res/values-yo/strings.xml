@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ti ko ṣe yaworan</string>
     <string name="remote_mapped_to">Ya aworan si %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Ṣàtúnṣe bọ́tìnì</string>
+    <string name="remote_button_already_mapped">A ti yan iṣẹ́ fún bọ́tìnì yìí tẹ́lẹ̀.</string>
     <string name="remote_remove_button">Yọ bọtini kuro</string>
     <string name="remote_remove_button_confirm">Yọ %1$s kuro ati gbogbo awọn maapu rẹ bi?</string>
     <string name="remote_add_vendor">Fi bọtini ataja kun</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Ṣeto ẹlẹgbẹ Couchy</string>
     <string name="fire_companion_guide_intro">Tọju foonu rẹ ati Fire TV sori nẹtiwọki kanna. Fi oluṣeto Couchy silẹ ṣii. Fi ẹlẹgbẹ Couchy sori ẹrọ ati tan-an Mu ADB ṣiṣẹ n ṣatunṣe aṣiṣe ṣaaju ṣiṣe aṣẹ naa.</string>
     <string name="fire_companion_guide_finish">Lori TV, yan Ti ṣe. Nigbati Couchy jẹrisi igbanilaaye, yan Lo Couchy bi ohun elo iboju ile.</string>
+    <string name="wallpaper_browse_internet">Ṣawakiri intanẹẹti</string>
+    <string name="wallpaper_online_landscapes">Awọn oju ilẹ</string>
+    <string name="wallpaper_online_cityscapes">Awọn iwo ilu</string>
+    <string name="wallpaper_online_sunsets">Iwọoorun</string>
+    <string name="wallpaper_online_clear">Ko yiyan</string>
+    <string name="wallpaper_online_more">Kojọpọ diẹ sii</string>
+    <string name="wallpaper_online_downloading">Ngba awọn fọto silẹ…</string>
+    <string name="wallpaper_online_limit">O le yan to awọn fọto %1$d.</string>
+    <string name="mood_night_views">Awọn iwo alẹ</string>
+    <string name="mood_space">Aaye</string>
 </resources>

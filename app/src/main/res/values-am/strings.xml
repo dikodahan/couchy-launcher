@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ካርታ ያልተሰራ</string>
     <string name="remote_mapped_to">ወደ %1$s ተቀርጿል።</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">አዝራር አርትዕ</string>
+    <string name="remote_button_already_mapped">ይህ አዝራር አስቀድሞ ተመድቧል።</string>
     <string name="remote_remove_button">አስወግድ አዝራር</string>
     <string name="remote_remove_button_confirm">%1$s እና ሁሉም ካርታዎቹ ይወገዱ?</string>
     <string name="remote_add_vendor">የአቅራቢ ቁልፍ ያክሉ</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">የCouchy ጓደኛን ያዋቅሩ</string>
     <string name="fire_companion_guide_intro">ስልክዎን እና Fire TV በተመሳሳይ አውታረ መረብ ላይ ያቆዩት። የCouchy አዋቂውን ክፍት ይተውት። ትዕዛዙን ከማሄድዎ በፊት የCouchy ጓደኛን ይጫኑ እና ADB ማረምን አንቃ ን ያብሩ።</string>
     <string name="fire_companion_guide_finish">በቴሌቪዥኑ ላይ ተከናውኗል ን ይምረጡ። Couchy ፈቃዱን ሲያረጋግጥ Couchyን እንደ መነሻ ማያ መተግበሪያ ይጠቀሙ ን ይምረጡ።</string>
+    <string name="wallpaper_browse_internet">በይነመረቡን ያስሱ</string>
+    <string name="wallpaper_online_landscapes">የመሬት ገጽታዎች</string>
+    <string name="wallpaper_online_cityscapes">የከተማ ገጽታ</string>
+    <string name="wallpaper_online_sunsets">የፀሐይ መጥለቅ</string>
+    <string name="wallpaper_online_clear">ምርጫን አጽዳ</string>
+    <string name="wallpaper_online_more">ተጨማሪ ጫን</string>
+    <string name="wallpaper_online_downloading">ፎቶዎችን በማውረድ ላይ…</string>
+    <string name="wallpaper_online_limit">እስከ %1$d ፎቶዎችን መምረጥ ትችላለህ።</string>
+    <string name="mood_night_views">የምሽት እይታዎች</string>
+    <string name="mood_space">ክፍተት</string>
 </resources>

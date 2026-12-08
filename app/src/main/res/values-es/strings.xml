@@ -88,6 +88,8 @@
     <string name="remote_unassigned">no mapeado</string>
     <string name="remote_mapped_to">Asignado a %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Editar botón</string>
+    <string name="remote_button_already_mapped">Este botón ya está asignado.</string>
     <string name="remote_remove_button">botón quitar</string>
     <string name="remote_remove_button_confirm">¿Eliminar %1$s y todas sus asignaciones?</string>
     <string name="remote_add_vendor">Botón Agregar proveedor</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Configurar el compañero Couchy</string>
     <string name="fire_companion_guide_intro">Mantenga su teléfono y Fire TV en la misma red. Deje abierto el asistente de Couchy. Instale el complemento Couchy y active la depuración ADB antes de ejecutar el comando.</string>
     <string name="fire_companion_guide_finish">En el televisor, seleccione Hecho. Cuando Couchy verifique el permiso, seleccione Usar Couchy como Inicio.</string>
+    <string name="wallpaper_browse_internet">Navegar por internet</string>
+    <string name="wallpaper_online_landscapes">Paisajes</string>
+    <string name="wallpaper_online_cityscapes">Paisajes urbanos</string>
+    <string name="wallpaper_online_sunsets">Atardeceres</string>
+    <string name="wallpaper_online_clear">Borrar selección</string>
+    <string name="wallpaper_online_more">Cargar más</string>
+    <string name="wallpaper_online_downloading">Descargando fotos…</string>
+    <string name="wallpaper_online_limit">Puede seleccionar hasta fotos %1$d.</string>
+    <string name="mood_night_views">Vistas nocturnas</string>
+    <string name="mood_space">Espacio</string>
 </resources>

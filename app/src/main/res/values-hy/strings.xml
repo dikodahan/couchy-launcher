@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Չքարտեզագրված</string>
     <string name="remote_mapped_to">Քարտեզագրված է %1$s-ին</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Խմբագրել կոճակը</string>
+    <string name="remote_button_already_mapped">Այս կոճակն արդեն նշանակված է։</string>
     <string name="remote_remove_button">Հեռացնել կոճակը</string>
     <string name="remote_remove_button_confirm">Հեռացնե՞լ %1$s-ն ու դրա բոլոր քարտեզագրումները:</string>
     <string name="remote_add_vendor">Ավելացնել վաճառող կոճակ</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Կարգավորեք Couchy ուղեկիցը</string>
     <string name="fire_companion_guide_intro">Պահեք ձեր հեռախոսը և Fire TV-ն նույն ցանցում: Բաց թողեք Couchy հրաշագործին: Տեղադրեք Couchy ուղեկիցը և միացրեք ADB Debugging-ը նախքան հրամանը գործարկելը:</string>
     <string name="fire_companion_guide_finish">Հեռուստացույցի վրա ընտրեք Կատարված է: Երբ Couchy-ը հաստատում է թույլտվությունը, ընտրեք Օգտագործեք Couchy որպես հիմնական էկրանի հավելված:</string>
+    <string name="wallpaper_browse_internet">Զննեք ինտերնետը</string>
+    <string name="wallpaper_online_landscapes">Լանդշաֆտներ</string>
+    <string name="wallpaper_online_cityscapes">Քաղաքային տեսարաններ</string>
+    <string name="wallpaper_online_sunsets">Մայրամուտներ</string>
+    <string name="wallpaper_online_clear">Մաքրել ընտրությունը</string>
+    <string name="wallpaper_online_more">Բեռնել ավելին</string>
+    <string name="wallpaper_online_downloading">Լուսանկարների ներբեռնում…</string>
+    <string name="wallpaper_online_limit">Դուք կարող եք ընտրել մինչև %1$d լուսանկարներ:</string>
+    <string name="mood_night_views">Գիշերային տեսարաններ</string>
+    <string name="mood_space">Տիեզերք</string>
 </resources>

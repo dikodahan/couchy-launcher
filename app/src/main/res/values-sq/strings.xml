@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Pa hartë</string>
     <string name="remote_mapped_to">Hartuar në %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redakto butonin</string>
+    <string name="remote_button_already_mapped">Ky buton është caktuar tashmë.</string>
     <string name="remote_remove_button">Butoni i heqjes</string>
     <string name="remote_remove_button_confirm">Të hiqen %1$s dhe të gjitha paraqitjet e tij?</string>
     <string name="remote_add_vendor">Shto butonin e shitësit</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Konfiguro shoqëruesin Couchy</string>
     <string name="fire_companion_guide_intro">Mbajeni telefonin dhe Fire TV në të njëjtin rrjet. Lëreni të hapur magjistarin Couchy. Instaloni shoqëruesin Couchy dhe aktivizoni korrigjimin e ADB përpara se të ekzekutoni komandën.</string>
     <string name="fire_companion_guide_finish">Në televizor, zgjidhni U krye. Kur Couchy verifikon lejen, zgjidhni Përdorni Couchy si aplikacionin e ekranit bazë.</string>
+    <string name="wallpaper_browse_internet">Shfletoni internetin</string>
+    <string name="wallpaper_online_landscapes">Peisazhet</string>
+    <string name="wallpaper_online_cityscapes">Peisazhet e qytetit</string>
+    <string name="wallpaper_online_sunsets">perëndimet e diellit</string>
+    <string name="wallpaper_online_clear">Pastro përzgjedhjen</string>
+    <string name="wallpaper_online_more">Ngarko më shumë</string>
+    <string name="wallpaper_online_downloading">Po shkarkon fotot…</string>
+    <string name="wallpaper_online_limit">Mund të zgjidhni deri në foto %1$d.</string>
+    <string name="mood_night_views">Pamje të natës</string>
+    <string name="mood_space">Hapësirë</string>
 </resources>

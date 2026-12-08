@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ikke kortlagt</string>
     <string name="remote_mapped_to">Kortlagt til %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Rediger knap</string>
+    <string name="remote_button_already_mapped">Denne knap er allerede tildelt.</string>
     <string name="remote_remove_button">Fjern knap</string>
     <string name="remote_remove_button_confirm">Vil du fjerne %1$s og alle dens tilknytninger?</string>
     <string name="remote_add_vendor">Tilføj leverandør-knap</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Konfigurer Couchy companion</string>
     <string name="fire_companion_guide_intro">Hold din telefon og Fire TV på det samme netværk. Lad Couchy-guiden stå åben. Installer Couchy-ledsageren, og slå ADB-fejlfinding til, før du kører kommandoen.</string>
     <string name="fire_companion_guide_finish">Vælg Færdig på tv\'et. Når Couchy bekræfter tilladelsen, skal du vælge Brug Couchy som app til startskærmen.</string>
+    <string name="wallpaper_browse_internet">Gennemse internettet</string>
+    <string name="wallpaper_online_landscapes">Landskaber</string>
+    <string name="wallpaper_online_cityscapes">Bybilleder</string>
+    <string name="wallpaper_online_sunsets">Solnedgange</string>
+    <string name="wallpaper_online_clear">Ryd markering</string>
+    <string name="wallpaper_online_more">Indlæs mere</string>
+    <string name="wallpaper_online_downloading">Downloader billeder...</string>
+    <string name="wallpaper_online_limit">Du kan vælge op til %1$d fotos.</string>
+    <string name="mood_night_views">Natteudsigt</string>
+    <string name="mood_space">Plads</string>
 </resources>

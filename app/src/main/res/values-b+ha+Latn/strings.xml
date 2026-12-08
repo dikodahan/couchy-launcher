@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ba a tsara taswira ba</string>
     <string name="remote_mapped_to">An tsara shi zuwa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Gyara maɓalli</string>
+    <string name="remote_button_already_mapped">An riga an sanya aiki ga wannan maɓallin.</string>
     <string name="remote_remove_button">Cire maɓallin</string>
     <string name="remote_remove_button_confirm">Cire %1$s da duk taswirar sa?</string>
     <string name="remote_add_vendor">Ƙara maɓallin mai siyarwa</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Kafa abokin Couchy</string>
     <string name="fire_companion_guide_intro">Ajiye wayarka da Fire TV akan hanyar sadarwa iri ɗaya. Bar mayen Couchy a buɗe. Shigar abokin Couchy kuma kunna Kunna ADB Gyara kuskure kafin gudanar da umarni.</string>
     <string name="fire_companion_guide_finish">A kan TV, zaɓi Anyi. Lokacin da Couchy ya tabbatar da izini, zaɓi Yi amfani da Couchy azaman aikace-aikacen allo na gida.</string>
+    <string name="wallpaper_browse_internet">Shiga intanet</string>
+    <string name="wallpaper_online_landscapes">shimfidar wuri</string>
+    <string name="wallpaper_online_cityscapes">Yanayin birni</string>
+    <string name="wallpaper_online_sunsets">Faɗuwar rana</string>
+    <string name="wallpaper_online_clear">Share zaɓi</string>
+    <string name="wallpaper_online_more">Ƙara ƙarin</string>
+    <string name="wallpaper_online_downloading">Ana sauke hotuna…</string>
+    <string name="wallpaper_online_limit">Kuna iya zaɓar hotuna har zuwa %1$d.</string>
+    <string name="mood_night_views">Ra\'ayin dare</string>
+    <string name="mood_space">sarari</string>
 </resources>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ଅନ୍-ମ୍ୟାପ୍ |</string>
     <string name="remote_mapped_to">%1$s ସହିତ ମ୍ୟାପ୍ ହୋଇଛି |</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ବଟନ୍ ସମ୍ପାଦନ କରନ୍ତୁ</string>
+    <string name="remote_button_already_mapped">ଏହି ବଟନ୍ ପୂର୍ବରୁ ନ୍ୟସ୍ତ ହୋଇଛି।</string>
     <string name="remote_remove_button">ବଟନ୍ ଅପସାରଣ କରନ୍ତୁ |</string>
     <string name="remote_remove_button_confirm">%1$s ଏବଂ ଏହାର ସମସ୍ତ ମ୍ୟାପିଂ ଅପସାରଣ କରନ୍ତୁ?</string>
     <string name="remote_add_vendor">ବିକ୍ରେତା ବଟନ୍ ଯୋଡନ୍ତୁ |</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy ସାଥୀ ସେଟ୍ ଅପ୍ କରନ୍ତୁ |</string>
     <string name="fire_companion_guide_intro">ସମାନ ନେଟୱାର୍କରେ ଆପଣଙ୍କର ଫୋନ୍ ଏବଂ Fire TV ରଖନ୍ତୁ | Couchy ୱିଜାର୍ଡକୁ ଖୋଲା ରଖନ୍ତୁ | Couchy ସାଥୀ ସଂସ୍ଥାପନ କରନ୍ତୁ ଏବଂ ନିର୍ଦ୍ଦେଶ ଚଳାଇବା ପୂର୍ବରୁ ADB ତ୍ରୁଟି ନିବାରଣକୁ ସକ୍ଷମ କରନ୍ତୁ | ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ |</string>
     <string name="fire_companion_guide_finish">ଟିଭିରେ, ସମାପ୍ତ ଚୟନ କରନ୍ତୁ | ଯେତେବେଳେ Couchy ଅନୁମତି ଯାଞ୍ଚ କରେ, ହୋମ ସ୍କ୍ରିନ ଆପ୍ ଭାବରେ Couchy ବ୍ୟବହାର କରନ୍ତୁ | ଚୟନ କରନ୍ତୁ |</string>
+    <string name="wallpaper_browse_internet">ଇଣ୍ଟରନେଟ୍ ବ୍ରାଉଜ୍ କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_landscapes">ଲ୍ୟାଣ୍ଡସ୍କେପ୍</string>
+    <string name="wallpaper_online_cityscapes">ସିଟିସ୍କେପ୍ |</string>
+    <string name="wallpaper_online_sunsets">ସୂର୍ଯ୍ୟାସ୍ତ |</string>
+    <string name="wallpaper_online_clear">ଚୟନ ସଫା କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_more">ଅଧିକ ଲୋଡ୍ କରନ୍ତୁ |</string>
+    <string name="wallpaper_online_downloading">ଫଟୋ ଡାଉନଲୋଡ୍…</string>
+    <string name="wallpaper_online_limit">ଆପଣ %1$d ଫଟୋ ଚୟନ କରିପାରିବେ |</string>
+    <string name="mood_night_views">ରାତିର ଦୃଶ୍ୟ |</string>
+    <string name="mood_space">ସ୍ଥାନ</string>
 </resources>

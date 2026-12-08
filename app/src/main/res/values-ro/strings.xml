@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Necartografiat</string>
     <string name="remote_mapped_to">Mapat la %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Editează butonul</string>
+    <string name="remote_button_already_mapped">Acest buton este deja alocat.</string>
     <string name="remote_remove_button">Butonul de eliminare</string>
     <string name="remote_remove_button_confirm">Eliminați %1$s și toate mapările sale?</string>
     <string name="remote_add_vendor">Butonul Adăugați furnizor</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Configurați însoțitorul Couchy</string>
     <string name="fire_companion_guide_intro">Păstrați telefonul și Fire TV pe aceeași rețea. Lăsați vrăjitorul Couchy deschis. Instalați însoțitorul Couchy și activați Depanarea ADB înainte de a rula comanda.</string>
     <string name="fire_companion_guide_finish">Pe televizor, selectați Gata. Când Couchy verifică permisiunea, selectați Utilizați Couchy ca aplicație pentru ecranul de pornire.</string>
+    <string name="wallpaper_browse_internet">Navigați pe internet</string>
+    <string name="wallpaper_online_landscapes">Peisaje</string>
+    <string name="wallpaper_online_cityscapes">Peisaje urbane</string>
+    <string name="wallpaper_online_sunsets">Apusuri de soare</string>
+    <string name="wallpaper_online_clear">Ștergeți selecția</string>
+    <string name="wallpaper_online_more">Încărcați mai multe</string>
+    <string name="wallpaper_online_downloading">Se descarcă fotografii...</string>
+    <string name="wallpaper_online_limit">Puteți selecta până la fotografii %1$d.</string>
+    <string name="mood_night_views">Vederi de noapte</string>
+    <string name="mood_space">Spațiu</string>
 </resources>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">بدون نقشه</string>
     <string name="remote_mapped_to">به %1$s نگاشت شده است</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ویرایش دکمه</string>
+    <string name="remote_button_already_mapped">این دکمه از قبل اختصاص داده شده است.</string>
     <string name="remote_remove_button">دکمه حذف</string>
     <string name="remote_remove_button_confirm">%1$s و همه نگاشتهای آن حذف شود؟</string>
     <string name="remote_add_vendor">دکمه افزودن فروشنده</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">همراه Couchy را راه اندازی کنید</string>
     <string name="fire_companion_guide_intro">تلفن و Fire TV خود را در یک شبکه نگه دارید. جادوگر Couchy را باز بگذارید. قبل از اجرای دستور، Couchy companion را نصب کنید و ADB Debugging را روشن کنید.</string>
     <string name="fire_companion_guide_finish">در تلویزیون، انجام شد را انتخاب کنید. وقتی Couchy مجوز را تأیید کرد، از Couchy به عنوان برنامه صفحه اصلی استفاده کنید را انتخاب کنید.</string>
+    <string name="wallpaper_browse_internet">در اینترنت بگردید</string>
+    <string name="wallpaper_online_landscapes">مناظر</string>
+    <string name="wallpaper_online_cityscapes">مناظر شهری</string>
+    <string name="wallpaper_online_sunsets">غروب</string>
+    <string name="wallpaper_online_clear">پاک کردن انتخاب</string>
+    <string name="wallpaper_online_more">بیشتر بارگیری کنید</string>
+    <string name="wallpaper_online_downloading">در حال دانلود عکس…</string>
+    <string name="wallpaper_online_limit">می توانید حداکثر عکس %1$d را انتخاب کنید.</string>
+    <string name="mood_night_views">نماهای شبانه</string>
+    <string name="mood_space">فضا</string>
 </resources>

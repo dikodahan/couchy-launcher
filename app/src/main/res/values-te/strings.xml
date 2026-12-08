@@ -88,6 +88,8 @@
     <string name="remote_unassigned">మ్యాప్ చేయబడలేదు</string>
     <string name="remote_mapped_to">%1$sకి మ్యాప్ చేయబడింది</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">బటన్‌ను సవరించండి</string>
+    <string name="remote_button_already_mapped">ఈ బటన్ ఇప్పటికే కేటాయించబడింది.</string>
     <string name="remote_remove_button">తీసివేయి బటన్</string>
     <string name="remote_remove_button_confirm">%1$s మరియు దాని అన్ని మ్యాపింగ్‌లను తీసివేయాలా?</string>
     <string name="remote_add_vendor">విక్రేత బటన్‌ను జోడించండి</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy సహచరుడిని సెటప్ చేయండి</string>
     <string name="fire_companion_guide_intro">మీ ఫోన్ మరియు Fire TVని ఒకే నెట్‌వర్క్‌లో ఉంచండి. Couchy విజార్డ్‌ని తెరిచి ఉంచండి. Couchy కంపానియన్‌ని ఇన్‌స్టాల్ చేయండి మరియు ఆదేశాన్ని అమలు చేయడానికి ముందు ADB డీబగ్గింగ్‌ని ప్రారంభించండిని ఆన్ చేయండి.</string>
     <string name="fire_companion_guide_finish">టీవీలో, పూర్తయిందిని ఎంచుకోండి. Couchy అనుమతిని ధృవీకరించినప్పుడు, Couchyని హోమ్ స్క్రీన్ యాప్‌గా ఉపయోగించండిని ఎంచుకోండి.</string>
+    <string name="wallpaper_browse_internet">ఇంటర్నెట్ బ్రౌజ్ చేయండి</string>
+    <string name="wallpaper_online_landscapes">ప్రకృతి దృశ్యాలు</string>
+    <string name="wallpaper_online_cityscapes">నగర దృశ్యాలు</string>
+    <string name="wallpaper_online_sunsets">సూర్యాస్తమయాలు</string>
+    <string name="wallpaper_online_clear">ఎంపికను క్లియర్ చేయండి</string>
+    <string name="wallpaper_online_more">మరింత లోడ్ చేయండి</string>
+    <string name="wallpaper_online_downloading">ఫోటోలను డౌన్‌లోడ్ చేస్తోంది…</string>
+    <string name="wallpaper_online_limit">మీరు గరిష్టంగా %1$d ఫోటోలను ఎంచుకోవచ్చు.</string>
+    <string name="mood_night_views">రాత్రి వీక్షణలు</string>
+    <string name="mood_space">స్పేస్</string>
 </resources>

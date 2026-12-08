@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ไม่ได้แมป</string>
     <string name="remote_mapped_to">แมปกับ %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">แก้ไขปุ่ม</string>
+    <string name="remote_button_already_mapped">ปุ่มนี้ถูกกำหนดไว้แล้ว</string>
     <string name="remote_remove_button">ปุ่มลบ</string>
     <string name="remote_remove_button_confirm">ลบ %1$s และการแมปทั้งหมดออกหรือไม่</string>
     <string name="remote_add_vendor">เพิ่มปุ่มผู้ขาย</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">ตั้งค่าตัวช่วย Couchy</string>
     <string name="fire_companion_guide_intro">ทำให้โทรศัพท์และ Fire TV ของคุณอยู่ในเครือข่ายเดียวกัน เปิดตัวช่วยสร้าง Couchy ทิ้งไว้ ติดตั้ง Couchy Companion และเปิด ADB Debugging ก่อนที่จะรันคำสั่ง</string>
     <string name="fire_companion_guide_finish">บนทีวี ให้เลือก เสร็จ เมื่อ Couchy ตรวจสอบการอนุญาต ให้เลือก ใช้ Couchy เป็นหน้าหลัก</string>
+    <string name="wallpaper_browse_internet">ท่องอินเทอร์เน็ต</string>
+    <string name="wallpaper_online_landscapes">ทิวทัศน์</string>
+    <string name="wallpaper_online_cityscapes">ทิวทัศน์ของเมือง</string>
+    <string name="wallpaper_online_sunsets">พระอาทิตย์ตก</string>
+    <string name="wallpaper_online_clear">ล้างการเลือก</string>
+    <string name="wallpaper_online_more">โหลดเพิ่ม</string>
+    <string name="wallpaper_online_downloading">กำลังดาวน์โหลดรูปภาพ...</string>
+    <string name="wallpaper_online_limit">คุณสามารถเลือกภาพถ่ายได้สูงสุด %1$d</string>
+    <string name="mood_night_views">ทิวทัศน์ยามค่ำคืน</string>
+    <string name="mood_space">อวกาศ</string>
 </resources>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Hindi na-map</string>
     <string name="remote_mapped_to">Naka-map sa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">I-edit ang button</string>
+    <string name="remote_button_already_mapped">Nakatalaga na ang button na ito.</string>
     <string name="remote_remove_button">Alisin ang pindutan</string>
     <string name="remote_remove_button_confirm">Alisin ang %1$s at lahat ng pagmamapa nito?</string>
     <string name="remote_add_vendor">Magdagdag ng pindutan ng vendor</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">I-set up ang Couchy na kasama</string>
     <string name="fire_companion_guide_intro">Panatilihin ang iyong telepono at Fire TV sa parehong network. Iwanang bukas ang Couchy wizard. I-install ang Couchy companion at i-on ang ADB Debugging bago patakbuhin ang command.</string>
     <string name="fire_companion_guide_finish">Sa TV, piliin ang Tapos na. Kapag na-verify ng Couchy ang pahintulot, piliin ang Gamitin ang Couchy bilang home screen app.</string>
+    <string name="wallpaper_browse_internet">Mag-browse sa internet</string>
+    <string name="wallpaper_online_landscapes">Mga Landscape</string>
+    <string name="wallpaper_online_cityscapes">Cityscapes</string>
+    <string name="wallpaper_online_sunsets">Paglubog ng araw</string>
+    <string name="wallpaper_online_clear">I-clear ang pagpili</string>
+    <string name="wallpaper_online_more">Mag-load pa</string>
+    <string name="wallpaper_online_downloading">Dina-download ang mga larawan...</string>
+    <string name="wallpaper_online_limit">Maaari kang pumili ng hanggang %1$d na mga larawan.</string>
+    <string name="mood_night_views">Mga tanawin sa gabi</string>
+    <string name="mood_space">kalawakan</string>
 </resources>

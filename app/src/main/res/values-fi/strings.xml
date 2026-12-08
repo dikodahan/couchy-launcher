@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Karttaamaton</string>
     <string name="remote_mapped_to">Kartoitettu muotoon %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Muokkaa painiketta</string>
+    <string name="remote_button_already_mapped">Tämä painike on jo määritetty.</string>
     <string name="remote_remove_button">Poista-painike</string>
     <string name="remote_remove_button_confirm">Poistetaanko %1$s ja kaikki sen kartoitukset?</string>
     <string name="remote_add_vendor">Lisää toimittaja -painike</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Asenna Couchy-kumppani</string>
     <string name="fire_companion_guide_intro">Pidä puhelimesi ja Fire TV samassa verkossa. Jätä Couchy-velho auki. Asenna Couchy-kumppani ja ota ADB-virheenkorjaus käyttöön ennen komennon suorittamista.</string>
     <string name="fire_companion_guide_finish">Valitse televisiosta Valmis. Kun Couchy vahvistaa luvan, valitse Käytä Couchy aloitusnäytön sovelluksena.</string>
+    <string name="wallpaper_browse_internet">Selaa Internetiä</string>
+    <string name="wallpaper_online_landscapes">Maisemat</string>
+    <string name="wallpaper_online_cityscapes">Kaupunkikuvat</string>
+    <string name="wallpaper_online_sunsets">Auringonlaskut</string>
+    <string name="wallpaper_online_clear">Tyhjennä valinta</string>
+    <string name="wallpaper_online_more">Lataa lisää</string>
+    <string name="wallpaper_online_downloading">Ladataan kuvia…</string>
+    <string name="wallpaper_online_limit">Voit valita enintään %1$d-valokuvaa.</string>
+    <string name="mood_night_views">Yönäkymät</string>
+    <string name="mood_space">Avaruus</string>
 </resources>

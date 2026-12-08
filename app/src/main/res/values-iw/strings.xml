@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ללא מיפוי</string>
     <string name="remote_mapped_to">ממופה אל %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">עריכת כפתור</string>
+    <string name="remote_button_already_mapped">הכפתור הזה כבר ממופה.</string>
     <string name="remote_remove_button">הסרת כפתור</string>
     <string name="remote_remove_button_confirm">להסיר את %1$s ואת כל המיפויים שלו?</string>
     <string name="remote_add_vendor">הוספת כפתור יצרן</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">הגדרת היישום הנלווה של Couchy</string>
     <string name="fire_companion_guide_intro">חבר את הטלפון ואת Fire TV לאותה רשת. השאר את אשף Couchy פתוח. התקן את היישום הנלווה של Couchy והפעל ניפוי באגים באמצעות ADB לפני הפעלת הפקודה.</string>
     <string name="fire_companion_guide_finish">בטלוויזיה, בחר ״סיום״. לאחר אימות ההרשאה על ידי Couchy, בחר ״הגדרת Couchy כמסך הבית״.</string>
+    <string name="wallpaper_browse_internet">עיון באינטרנט</string>
+    <string name="wallpaper_online_landscapes">נופים</string>
+    <string name="wallpaper_online_cityscapes">נופים עירוניים</string>
+    <string name="wallpaper_online_sunsets">שקיעות</string>
+    <string name="wallpaper_online_clear">ניקוי הבחירה</string>
+    <string name="wallpaper_online_more">טעינת תמונות נוספות</string>
+    <string name="wallpaper_online_downloading">מוריד תמונות…</string>
+    <string name="wallpaper_online_limit">אפשר לבחור עד %1$d תמונות.</string>
+    <string name="mood_night_views">נופי לילה</string>
+    <string name="mood_space">חלל</string>
 </resources>

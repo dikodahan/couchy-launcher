@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Feltérképezetlen</string>
     <string name="remote_mapped_to">%1$s-hez leképezve</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Gomb szerkesztése</string>
+    <string name="remote_button_already_mapped">Ez a gomb már hozzá van rendelve.</string>
     <string name="remote_remove_button">Eltávolítás gomb</string>
     <string name="remote_remove_button_confirm">Eltávolítja a %1$s-t és az összes hozzárendelését?</string>
     <string name="remote_add_vendor">Szállító hozzáadása gomb</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Állítsa be a Couchy társat</string>
     <string name="fire_companion_guide_intro">Tartsa telefonját és Fire TV-jét ugyanazon a hálózaton. Hagyja nyitva a Couchy varázslót. Telepítse a Couchy kísérőt, és a parancs futtatása előtt kapcsolja be az ADB hibakeresést.</string>
     <string name="fire_companion_guide_finish">A TV-készüléken válassza a Kész lehetőséget. Amikor a Couchy ellenőrzi az engedélyt, válassza a Használja a Couchy-t kezdőképernyő-alkalmazásként lehetőséget.</string>
+    <string name="wallpaper_browse_internet">Böngésszen az interneten</string>
+    <string name="wallpaper_online_landscapes">Tájképek</string>
+    <string name="wallpaper_online_cityscapes">Városképek</string>
+    <string name="wallpaper_online_sunsets">Naplementék</string>
+    <string name="wallpaper_online_clear">Kiválasztás törlése</string>
+    <string name="wallpaper_online_more">Töltsön be többet</string>
+    <string name="wallpaper_online_downloading">Fényképek letöltése…</string>
+    <string name="wallpaper_online_limit">Legfeljebb %1$d fényképet választhat ki.</string>
+    <string name="mood_night_views">Éjszakai kilátás</string>
+    <string name="mood_space">Tér</string>
 </resources>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">ບໍ່ມີແຜນທີ່</string>
     <string name="remote_mapped_to">ແຜນທີ່ກັບ %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ແກ້ໄຂປຸ່ມ</string>
+    <string name="remote_button_already_mapped">ປຸ່ມນີ້ຖືກກຳນົດແລ້ວ.</string>
     <string name="remote_remove_button">ປຸ່ມລົບອອກ</string>
     <string name="remote_remove_button_confirm">ເອົາ %1$s ແລະແຜນທີ່ທັງຫມົດຂອງມັນອອກບໍ?</string>
     <string name="remote_add_vendor">ເພີ່ມປຸ່ມຜູ້ຂາຍ</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">ຕັ້ງຄ່າຄູ່ Couchy</string>
     <string name="fire_companion_guide_intro">ຮັກສາໂທລະສັບ ແລະ Fire TV ຂອງທ່ານຢູ່ໃນເຄືອຂ່າຍດຽວກັນ. ປ່ອຍໃຫ້ຕົວຊ່ວຍສ້າງ Couchy ເປີດ. ຕິດຕັ້ງຄູ່ Couchy ແລະເປີດ ADB Debugging ກ່ອນທີ່ຈະດໍາເນີນການຄໍາສັ່ງ.</string>
     <string name="fire_companion_guide_finish">ໃນໂທລະພາບ, ເລືອກ ສຳເລັດແລ້ວ. ເມື່ອ Couchy ຢືນຢັນການອະນຸຍາດ, ເລືອກ Use Couchy as the home screen app.</string>
+    <string name="wallpaper_browse_internet">ຄົ້ນຫາອິນເຕີເນັດ</string>
+    <string name="wallpaper_online_landscapes">ພູມສັນຖານ</string>
+    <string name="wallpaper_online_cityscapes">ທັດສະນີຍະພາບຂອງເມືອງ</string>
+    <string name="wallpaper_online_sunsets">ຕາເວັນຕົກ</string>
+    <string name="wallpaper_online_clear">ລຶບການເລືອກ</string>
+    <string name="wallpaper_online_more">ໂຫຼດເພີ່ມເຕີມ</string>
+    <string name="wallpaper_online_downloading">ກຳລັງດາວໂຫຼດຮູບ…</string>
+    <string name="wallpaper_online_limit">ທ່ານສາມາດເລືອກໄດ້ເຖິງຮູບ %1$d.</string>
+    <string name="mood_night_views">ທັດສະນະກາງຄືນ</string>
+    <string name="mood_space">ຊ່ອງ</string>
 </resources>

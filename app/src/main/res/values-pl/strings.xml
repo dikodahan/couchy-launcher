@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Niezmapowane</string>
     <string name="remote_mapped_to">Zamapowane na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Edytuj przycisk</string>
+    <string name="remote_button_already_mapped">Ten przycisk jest już przypisany.</string>
     <string name="remote_remove_button">Usuń przycisk</string>
     <string name="remote_remove_button_confirm">Usunąć %1$s i wszystkie jego mapowania?</string>
     <string name="remote_add_vendor">Dodaj przycisk dostawcy</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Skonfiguruj element towarzyszący Couchy</string>
     <string name="fire_companion_guide_intro">Trzymaj telefon i Fire TV w tej samej sieci. Pozostaw kreatora Couchy otwartego. Zainstaluj dodatek Couchy i włącz debugowanie ADB przed uruchomieniem polecenia.</string>
     <string name="fire_companion_guide_finish">W telewizorze wybierz Gotowe. Gdy Couchy zweryfikuje uprawnienia, wybierz Użyj Couchy jako ekranu głównego.</string>
+    <string name="wallpaper_browse_internet">Przeglądaj Internet</string>
+    <string name="wallpaper_online_landscapes">Krajobrazy</string>
+    <string name="wallpaper_online_cityscapes">Krajobrazy miejskie</string>
+    <string name="wallpaper_online_sunsets">Zachody słońca</string>
+    <string name="wallpaper_online_clear">Wyczyść wybór</string>
+    <string name="wallpaper_online_more">Załaduj więcej</string>
+    <string name="wallpaper_online_downloading">Pobieram zdjęcia…</string>
+    <string name="wallpaper_online_limit">Możesz wybrać maksymalnie zdjęcia %1$d.</string>
+    <string name="mood_night_views">Nocne widoki</string>
+    <string name="mood_space">Przestrzeń</string>
 </resources>

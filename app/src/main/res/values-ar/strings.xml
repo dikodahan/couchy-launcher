@@ -88,6 +88,8 @@
     <string name="remote_unassigned">غير معين</string>
     <string name="remote_mapped_to">تم تعيينه إلى %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">تعديل الزر</string>
+    <string name="remote_button_already_mapped">هذا الزر معيّن بالفعل.</string>
     <string name="remote_remove_button">زر الإزالة</string>
     <string name="remote_remove_button_confirm">هل تريد إزالة %1$s وجميع تعييناته؟</string>
     <string name="remote_add_vendor">إضافة زر البائع</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">قم بإعداد رفيق Couchy</string>
     <string name="fire_companion_guide_intro">احتفظ بهاتفك وFire TV على نفس الشبكة. اترك معالج Couchy مفتوحًا. قم بتثبيت رفيق Couchy وقم بتشغيل ADB Debugging قبل تشغيل الأمر.</string>
     <string name="fire_companion_guide_finish">على التلفزيون، حدد تم. عندما يتحقق Couchy من الإذن، حدد استخدام Couchy للشاشة الرئيسية.</string>
+    <string name="wallpaper_browse_internet">تصفح الإنترنت</string>
+    <string name="wallpaper_online_landscapes">المناظر الطبيعية</string>
+    <string name="wallpaper_online_cityscapes">مناظر المدينة</string>
+    <string name="wallpaper_online_sunsets">غروب الشمس</string>
+    <string name="wallpaper_online_clear">مسح التحديد</string>
+    <string name="wallpaper_online_more">تحميل المزيد</string>
+    <string name="wallpaper_online_downloading">جارٍ تنزيل الصور…</string>
+    <string name="wallpaper_online_limit">يمكنك تحديد ما يصل إلى صور %1$d.</string>
+    <string name="mood_night_views">مناظر ليلية</string>
+    <string name="mood_space">الفضاء</string>
 </resources>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Sense cartografiar</string>
     <string name="remote_mapped_to">S\'ha assignat a %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Edita el botó</string>
+    <string name="remote_button_already_mapped">Aquest botó ja està assignat.</string>
     <string name="remote_remove_button">Botó Eliminar</string>
     <string name="remote_remove_button_confirm">Vols suprimir %1$s i tots els seus mapes?</string>
     <string name="remote_add_vendor">Botó Afegeix un proveïdor</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Configureu el complement Couchy</string>
     <string name="fire_companion_guide_intro">Manteniu el vostre telèfon i Fire TV a la mateixa xarxa. Deixeu l\'assistent de Couchy obert. Instal·leu l\'acompanyant Couchy i activeu la depuració ADB abans d\'executar l\'ordre.</string>
     <string name="fire_companion_guide_finish">Al televisor, seleccioneu Fet. Quan Couchy verifiqui el permís, seleccioneu Utilitzeu Couchy com a aplicació de pantalla d\'inici.</string>
+    <string name="wallpaper_browse_internet">Navegar per internet</string>
+    <string name="wallpaper_online_landscapes">Paisatges</string>
+    <string name="wallpaper_online_cityscapes">Paisatges urbans</string>
+    <string name="wallpaper_online_sunsets">Postes de sol</string>
+    <string name="wallpaper_online_clear">Esborra la selecció</string>
+    <string name="wallpaper_online_more">Carregueu més</string>
+    <string name="wallpaper_online_downloading">S\'estan baixant fotos...</string>
+    <string name="wallpaper_online_limit">Podeu seleccionar fins a fotografies %1$d.</string>
+    <string name="mood_night_views">Vistes nocturnes</string>
+    <string name="mood_space">Espai</string>
 </resources>

@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Карталанбаған</string>
     <string name="remote_mapped_to">%1$s картасымен салыстырылды</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Түймені өңдеу</string>
+    <string name="remote_button_already_mapped">Бұл түйме бұрыннан тағайындалған.</string>
     <string name="remote_remove_button">Жою түймесі</string>
     <string name="remote_remove_button_confirm">%1$s және оның барлық салыстырулары жойылсын ба?</string>
     <string name="remote_add_vendor">Жеткізуші қосу түймесі</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy серіктесін орнатыңыз</string>
     <string name="fire_companion_guide_intro">Телефон мен Fire TV бір желіде болсын. Couchy шеберін ашық қалдырыңыз. Couchy серіктесін орнатыңыз және пәрменді іске қоспас бұрын ADB жөндеуді қосыңыз.</string>
     <string name="fire_companion_guide_finish">Теледидарда Дайын таңдаңыз. Couchy рұқсатты тексергенде, Негізгі экран қолданбасы ретінде Couchy пайдаланыңыз таңдаңыз.</string>
+    <string name="wallpaper_browse_internet">Интернетті шолыңыз</string>
+    <string name="wallpaper_online_landscapes">Пейзаждар</string>
+    <string name="wallpaper_online_cityscapes">Қала көріністері</string>
+    <string name="wallpaper_online_sunsets">Күннің батуы</string>
+    <string name="wallpaper_online_clear">Таңдауды тазалау</string>
+    <string name="wallpaper_online_more">Көбірек жүктеңіз</string>
+    <string name="wallpaper_online_downloading">Фотосуреттер жүктелуде…</string>
+    <string name="wallpaper_online_limit">%1$d фотосуретке дейін таңдауға болады.</string>
+    <string name="mood_night_views">Түнгі көріністер</string>
+    <string name="mood_space">Ғарыш</string>
 </resources>

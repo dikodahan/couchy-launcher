@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Ongekarteer</string>
     <string name="remote_mapped_to">Gekarteer na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redigeer knoppie</string>
+    <string name="remote_button_already_mapped">Hierdie knoppie is reeds toegewys.</string>
     <string name="remote_remove_button">Verwyder knoppie</string>
     <string name="remote_remove_button_confirm">Verwyder %1$s en al sy kartering?</string>
     <string name="remote_add_vendor">Voeg verkoper by knoppie</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Stel die Couchy-metgesel op</string>
     <string name="fire_companion_guide_intro">Hou jou foon en Fire TV op dieselfde netwerk. Laat die Couchy-towenaar oop. Installeer die Couchy-metgesel en skakel ADB-ontfouting aan voordat u die opdrag uitvoer.</string>
     <string name="fire_companion_guide_finish">Kies Klaar op die TV. Wanneer Couchy die toestemming verifieer, kies Gebruik Couchy as die tuisskerm-toepassing.</string>
+    <string name="wallpaper_browse_internet">Blaai deur die internet</string>
+    <string name="wallpaper_online_landscapes">Landskappe</string>
+    <string name="wallpaper_online_cityscapes">Stadsgesigte</string>
+    <string name="wallpaper_online_sunsets">Sonsondergange</string>
+    <string name="wallpaper_online_clear">Vee keuse uit</string>
+    <string name="wallpaper_online_more">Laai meer</string>
+    <string name="wallpaper_online_downloading">Laai tans foto\'s af …</string>
+    <string name="wallpaper_online_limit">Jy kan tot %1$d foto\'s kies.</string>
+    <string name="mood_night_views">Nag uitsigte</string>
+    <string name="mood_space">Ruimte</string>
 </resources>

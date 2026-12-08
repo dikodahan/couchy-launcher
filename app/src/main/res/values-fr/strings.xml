@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Non mappé</string>
     <string name="remote_mapped_to">Action attribuée : %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Modifier le bouton</string>
+    <string name="remote_button_already_mapped">Ce bouton est déjà attribué.</string>
     <string name="remote_remove_button">Supprimer le bouton</string>
     <string name="remote_remove_button_confirm">Supprimer %1$s et tous ses mappages ?</string>
     <string name="remote_add_vendor">Bouton Ajouter un fournisseur</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Configurer le compagnon Couchy</string>
     <string name="fire_companion_guide_intro">Gardez votre téléphone et Fire TV sur le même réseau. Laissez l\'assistant Couchy ouvert. Installez le compagnon Couchy et activez le débogage ADB avant d\'exécuter la commande.</string>
     <string name="fire_companion_guide_finish">Sur le téléviseur, sélectionnez Terminé. Lorsque Couchy vérifie l\'autorisation, sélectionnez Utiliser Couchy comme accueil.</string>
+    <string name="wallpaper_browse_internet">Naviguer sur Internet</string>
+    <string name="wallpaper_online_landscapes">Paysages</string>
+    <string name="wallpaper_online_cityscapes">Paysages urbains</string>
+    <string name="wallpaper_online_sunsets">Couchers de soleil</string>
+    <string name="wallpaper_online_clear">Effacer la sélection</string>
+    <string name="wallpaper_online_more">Charger plus</string>
+    <string name="wallpaper_online_downloading">Téléchargement de photos…</string>
+    <string name="wallpaper_online_limit">Vous pouvez sélectionner jusqu\'à des photos %1$d.</string>
+    <string name="mood_night_views">Paysages nocturnes</string>
+    <string name="mood_space">Espace</string>
 </resources>

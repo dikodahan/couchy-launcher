@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nemapováno</string>
     <string name="remote_mapped_to">Mapováno na %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Upravit tlačítko</string>
+    <string name="remote_button_already_mapped">Toto tlačítko je již přiřazeno.</string>
     <string name="remote_remove_button">Tlačítko Odebrat</string>
     <string name="remote_remove_button_confirm">Odstranit %1$s a všechna jeho mapování?</string>
     <string name="remote_add_vendor">Tlačítko Přidat dodavatele</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Nastavte společníka Couchy</string>
     <string name="fire_companion_guide_intro">Udržujte svůj telefon a Fire TV ve stejné síti. Nechte průvodce Couchy otevřený. Před spuštěním příkazu nainstalujte společníka Couchy a zapněte ladění ADB.</string>
     <string name="fire_companion_guide_finish">Na televizoru vyberte Hotovo. Když Couchy ověří oprávnění, vyberte Použijte Couchy jako aplikaci na domovské obrazovce.</string>
+    <string name="wallpaper_browse_internet">Prohlížejte si internet</string>
+    <string name="wallpaper_online_landscapes">Krajiny</string>
+    <string name="wallpaper_online_cityscapes">Panoráma města</string>
+    <string name="wallpaper_online_sunsets">Západy slunce</string>
+    <string name="wallpaper_online_clear">Jasný výběr</string>
+    <string name="wallpaper_online_more">Načíst více</string>
+    <string name="wallpaper_online_downloading">Stahování fotek…</string>
+    <string name="wallpaper_online_limit">Můžete vybrat až %1$d fotografií.</string>
+    <string name="mood_night_views">Noční výhledy</string>
+    <string name="mood_space">Prostor</string>
 </resources>

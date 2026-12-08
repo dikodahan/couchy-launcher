@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Belum dipetakan</string>
     <string name="remote_mapped_to">Dipetakan ke %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Edit tombol</string>
+    <string name="remote_button_already_mapped">Tombol ini sudah ditetapkan.</string>
     <string name="remote_remove_button">Tombol hapus</string>
     <string name="remote_remove_button_confirm">Hapus %1$s dan semua pemetaannya?</string>
     <string name="remote_add_vendor">Tombol Tambahkan vendor</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Siapkan pendamping Couchy</string>
     <string name="fire_companion_guide_intro">Simpan ponsel Anda dan Fire TV di jaringan yang sama. Biarkan wizard Couchy terbuka. Instal pendamping Couchy dan aktifkan ADB Debugging sebelum menjalankan perintah.</string>
     <string name="fire_companion_guide_finish">Di TV, pilih Selesai. Saat Couchy memverifikasi izin, pilih Gunakan Couchy sebagai layar utama.</string>
+    <string name="wallpaper_browse_internet">Jelajahi internet</string>
+    <string name="wallpaper_online_landscapes">lanskap</string>
+    <string name="wallpaper_online_cityscapes">Pemandangan kota</string>
+    <string name="wallpaper_online_sunsets">Matahari terbenam</string>
+    <string name="wallpaper_online_clear">Hapus pilihan</string>
+    <string name="wallpaper_online_more">Muat lebih banyak</string>
+    <string name="wallpaper_online_downloading">Mengunduh foto…</string>
+    <string name="wallpaper_online_limit">Anda dapat memilih hingga foto %1$d.</string>
+    <string name="mood_night_views">Pemandangan malam</string>
+    <string name="mood_space">Luar angkasa</string>
 </resources>

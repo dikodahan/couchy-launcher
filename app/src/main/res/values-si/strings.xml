@@ -88,6 +88,8 @@
     <string name="remote_unassigned">සිතියම්ගත නොකළ</string>
     <string name="remote_mapped_to">%1$s වෙත සිතියම්ගත කර ඇත</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">බොත්තම සංස්කරණය කරන්න</string>
+    <string name="remote_button_already_mapped">මෙම බොත්තම දැනටමත් පවරා ඇත.</string>
     <string name="remote_remove_button">බොත්තම ඉවත් කරන්න</string>
     <string name="remote_remove_button_confirm">%1$s සහ එහි සියලුම සිතියම් ඉවත් කරන්නද?</string>
     <string name="remote_add_vendor">විකුණුම්කරු බොත්තම එක් කරන්න</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy සහකාරිය පිහිටුවන්න</string>
     <string name="fire_companion_guide_intro">ඔබගේ දුරකථනය සහ Fire TV එකම ජාලයක තබා ගන්න. Couchy විශාරදයා විවෘතව තබන්න. විධානය ක්‍රියාත්මක කිරීමට පෙර Couchy සහකාරිය ස්ථාපනය කර ADB නිදොස්කරණය ක්‍රියාත්මක කරන්න.</string>
     <string name="fire_companion_guide_finish">රූපවාහිනියේ, කළා තෝරන්න. Couchy අවසරය සත්‍යාපනය කරන විට, මුල් තිර යෙදුම ලෙස Couchy භාවිතා කරන්න තෝරන්න.</string>
+    <string name="wallpaper_browse_internet">අන්තර්ජාලය පිරික්සන්න</string>
+    <string name="wallpaper_online_landscapes">භූ දර්ශන</string>
+    <string name="wallpaper_online_cityscapes">නගර දර්ශන</string>
+    <string name="wallpaper_online_sunsets">හිරු බැස යෑම</string>
+    <string name="wallpaper_online_clear">පැහැදිලි තේරීම</string>
+    <string name="wallpaper_online_more">වැඩිපුර පටවන්න</string>
+    <string name="wallpaper_online_downloading">ඡායාරූප බාගත කරමින්...</string>
+    <string name="wallpaper_online_limit">ඔබට %1$d ඡායාරූප දක්වා තේරිය හැක.</string>
+    <string name="mood_night_views">රාත්රී දසුන්</string>
+    <string name="mood_space">අවකාශය</string>
 </resources>

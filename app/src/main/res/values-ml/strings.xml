@@ -88,6 +88,8 @@
     <string name="remote_unassigned">മാപ്പ് ചെയ്യാത്തത്</string>
     <string name="remote_mapped_to">%1$s-ലേക്ക് മാപ്പ് ചെയ്‌തു</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ബട്ടൺ എഡിറ്റ് ചെയ്യുക</string>
+    <string name="remote_button_already_mapped">ഈ ബട്ടൺ ഇതിനകം നിയോഗിച്ചിട്ടുണ്ട്.</string>
     <string name="remote_remove_button">നീക്കം ബട്ടൺ</string>
     <string name="remote_remove_button_confirm">%1$s ഉം അതിൻ്റെ എല്ലാ മാപ്പിംഗുകളും നീക്കം ചെയ്യണോ?</string>
     <string name="remote_add_vendor">വെണ്ടർ ബട്ടൺ ചേർക്കുക</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy കമ്പാനിയൻ സജ്ജീകരിക്കുക</string>
     <string name="fire_companion_guide_intro">നിങ്ങളുടെ ഫോണും Fire TV-ഉം ഒരേ നെറ്റ്‌വർക്കിൽ സൂക്ഷിക്കുക. Couchy വിസാർഡ് തുറന്നിടുക. കമാൻഡ് പ്രവർത്തിപ്പിക്കുന്നതിന് മുമ്പ് Couchy കമ്പാനിയൻ ഇൻസ്റ്റാൾ ചെയ്ത് ADB ഡീബഗ്ഗിംഗ് പ്രവർത്തനക്ഷമമാക്കുക ഓണാക്കുക.</string>
     <string name="fire_companion_guide_finish">ടിവിയിൽ, ചെയ്തു തിരഞ്ഞെടുക്കുക. Couchy അനുമതി സ്ഥിരീകരിക്കുമ്പോൾ, ഹോം സ്‌ക്രീൻ ആപ്പായി Couchy ഉപയോഗിക്കുക തിരഞ്ഞെടുക്കുക.</string>
+    <string name="wallpaper_browse_internet">ഇൻ്റർനെറ്റ് ബ്രൗസ് ചെയ്യുക</string>
+    <string name="wallpaper_online_landscapes">ലാൻഡ്സ്കേപ്പുകൾ</string>
+    <string name="wallpaper_online_cityscapes">നഗരദൃശ്യങ്ങൾ</string>
+    <string name="wallpaper_online_sunsets">സൂര്യാസ്തമയം</string>
+    <string name="wallpaper_online_clear">തിരഞ്ഞെടുപ്പ് മായ്‌ക്കുക</string>
+    <string name="wallpaper_online_more">കൂടുതൽ ലോഡ് ചെയ്യുക</string>
+    <string name="wallpaper_online_downloading">ഫോട്ടോകൾ ഡൗൺലോഡ് ചെയ്യുന്നു...</string>
+    <string name="wallpaper_online_limit">നിങ്ങൾക്ക് %1$d ഫോട്ടോകൾ വരെ തിരഞ്ഞെടുക്കാം.</string>
+    <string name="mood_night_views">രാത്രി കാഴ്ചകൾ</string>
+    <string name="mood_space">സ്ഥലം</string>
 </resources>

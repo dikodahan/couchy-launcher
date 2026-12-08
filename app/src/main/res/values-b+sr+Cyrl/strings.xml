@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Унмаппед</string>
     <string name="remote_mapped_to">Мапирано на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Уреди дугме</string>
+    <string name="remote_button_already_mapped">Ово дугме је већ додељено.</string>
     <string name="remote_remove_button">Уклони дугме</string>
     <string name="remote_remove_button_confirm">Уклонити %1$s и сва његова пресликавања?</string>
     <string name="remote_add_vendor">Дугме за додавање добављача</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Подесите пратиоца Couchy</string>
     <string name="fire_companion_guide_intro">Држите свој телефон и Fire TV на истој мрежи. Оставите чаробњака Couchy отвореним. Инсталирајте Couchy пратилац и укључите Омогући ADB Отклањање грешака пре него што покренете команду.</string>
     <string name="fire_companion_guide_finish">На ТВ-у изаберите Готово. Када Couchy потврди дозволу, изаберите Користите Couchy као апликацију за почетни екран.</string>
+    <string name="wallpaper_browse_internet">Претражујте интернет</string>
+    <string name="wallpaper_online_landscapes">Пејзажи</string>
+    <string name="wallpaper_online_cityscapes">Цитисцапес</string>
+    <string name="wallpaper_online_sunsets">Заласци сунца</string>
+    <string name="wallpaper_online_clear">Обриши избор</string>
+    <string name="wallpaper_online_more">Учитај више</string>
+    <string name="wallpaper_online_downloading">Преузимање фотографија…</string>
+    <string name="wallpaper_online_limit">Можете одабрати највише %1$d фотографија.</string>
+    <string name="mood_night_views">Ноћни погледи</string>
+    <string name="mood_space">Спаце</string>
 </resources>

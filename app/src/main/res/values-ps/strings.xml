@@ -88,6 +88,8 @@
     <string name="remote_unassigned">بې نقشه</string>
     <string name="remote_mapped_to">%1$s ته نقشه شوې</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">تڼۍ سمول</string>
+    <string name="remote_button_already_mapped">دا تڼۍ لا دمخه ټاکل شوې ده.</string>
     <string name="remote_remove_button">د لرې کولو تڼۍ</string>
     <string name="remote_remove_button_confirm">%1$s او د هغې ټولې نقشې لرې کړئ؟</string>
     <string name="remote_add_vendor">د پلورونکي تڼۍ اضافه کړئ</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">د Couchy ملګری تنظیم کړئ</string>
     <string name="fire_companion_guide_intro">خپل تلیفون او Fire TV په ورته شبکه کې وساتئ. د Couchy وزرډ خلاص پریږدئ. د Couchy ملګری نصب کړئ او د کمانډ چلولو دمخه ADB Debugging فعال کړئ چالان کړئ.</string>
     <string name="fire_companion_guide_finish">په تلویزیون کې، ترسره شو غوره کړئ. کله چې Couchy اجازه تایید کړي، د کور سکرین ایپ په توګه Couchy وکاروئ غوره کړئ.</string>
+    <string name="wallpaper_browse_internet">انټرنیټ وپلټئ</string>
+    <string name="wallpaper_online_landscapes">منظرې</string>
+    <string name="wallpaper_online_cityscapes">د ښار منظرې</string>
+    <string name="wallpaper_online_sunsets">لمرونه</string>
+    <string name="wallpaper_online_clear">روښانه انتخاب</string>
+    <string name="wallpaper_online_more">نور پورته کړئ</string>
+    <string name="wallpaper_online_downloading">عکسونه کښته کول…</string>
+    <string name="wallpaper_online_limit">تاسو کولی شئ تر %1$d عکسونه وټاکئ.</string>
+    <string name="mood_night_views">د شپې لیدونه</string>
+    <string name="mood_space">فضا</string>
 </resources>

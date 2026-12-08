@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Haijawekwa kwenye ramani</string>
     <string name="remote_mapped_to">Imechorwa kwa %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Hariri kitufe</string>
+    <string name="remote_button_already_mapped">Kitufe hiki tayari kimepewa kitendo.</string>
     <string name="remote_remove_button">Ondoa kitufe</string>
     <string name="remote_remove_button_confirm">Ungependa kuondoa %1$s na michoro zake zote?</string>
     <string name="remote_add_vendor">Ongeza kitufe cha muuzaji</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Weka mwenzi wa Couchy</string>
     <string name="fire_companion_guide_intro">Weka simu yako na Fire TV kwenye mtandao sawa. Acha mchawi wa Couchy wazi. Sakinisha mwenzi wa Couchy na uwashe Utatuzi wa ADB kabla ya kutekeleza amri.</string>
     <string name="fire_companion_guide_finish">Kwenye TV, chagua Imekamilika. Wakati Couchy inathibitisha ruhusa, chagua Tumia Couchy kama programu ya skrini ya kwanza.</string>
+    <string name="wallpaper_browse_internet">Vinjari mtandao</string>
+    <string name="wallpaper_online_landscapes">Mandhari</string>
+    <string name="wallpaper_online_cityscapes">Mandhari ya jiji</string>
+    <string name="wallpaper_online_sunsets">Machweo ya jua</string>
+    <string name="wallpaper_online_clear">Futa uteuzi</string>
+    <string name="wallpaper_online_more">Pakia zaidi</string>
+    <string name="wallpaper_online_downloading">Inapakua picha...</string>
+    <string name="wallpaper_online_limit">Unaweza kuchagua hadi picha za %1$d.</string>
+    <string name="mood_night_views">Maoni ya usiku</string>
+    <string name="mood_space">Nafasi</string>
 </resources>

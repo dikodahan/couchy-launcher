@@ -88,6 +88,8 @@
     <string name="remote_unassigned">რუქის გარეშე</string>
     <string name="remote_mapped_to">შედგენილია %1$s-ზე</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ღილაკის რედაქტირება</string>
+    <string name="remote_button_already_mapped">ეს ღილაკი უკვე მინიჭებულია.</string>
     <string name="remote_remove_button">ამოღების ღილაკი</string>
     <string name="remote_remove_button_confirm">წაშალოთ %1$s და ყველა მისი რუქა?</string>
     <string name="remote_add_vendor">გამყიდველის დამატება ღილაკი</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">დააყენეთ Couchy კომპანიონი</string>
     <string name="fire_companion_guide_intro">შეინახეთ თქვენი ტელეფონი და Fire TV ერთ ქსელში. დატოვე Couchy ოსტატი ღია. დააინსტალირეთ Couchy კომპანიონი და ჩართეთ ADB Debugging ბრძანების გაშვებამდე.</string>
     <string name="fire_companion_guide_finish">ტელევიზორზე აირჩიეთ შესრულებულია. როდესაც Couchy ადასტურებს ნებართვას, აირჩიეთ გამოიყენეთ Couchy, როგორც საწყისი ეკრანის აპი.</string>
+    <string name="wallpaper_browse_internet">დაათვალიერეთ ინტერნეტი</string>
+    <string name="wallpaper_online_landscapes">პეიზაჟები</string>
+    <string name="wallpaper_online_cityscapes">ქალაქის პეიზაჟები</string>
+    <string name="wallpaper_online_sunsets">მზის ჩასვლა</string>
+    <string name="wallpaper_online_clear">არჩევანის გასუფთავება</string>
+    <string name="wallpaper_online_more">მეტი ჩატვირთვა</string>
+    <string name="wallpaper_online_downloading">მიმდინარეობს ფოტოების ჩამოტვირთვა…</string>
+    <string name="wallpaper_online_limit">შეგიძლიათ აირჩიოთ მაქსიმუმ %1$d ფოტოები.</string>
+    <string name="mood_night_views">ღამის ხედები</string>
+    <string name="mood_space">სივრცე</string>
 </resources>

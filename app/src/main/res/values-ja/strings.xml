@@ -88,6 +88,8 @@
     <string name="remote_unassigned">マッピングされていない</string>
     <string name="remote_mapped_to">%1$sにマッピング</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ボタンを編集</string>
+    <string name="remote_button_already_mapped">このボタンは既に割り当てられています。</string>
     <string name="remote_remove_button">削除ボタン</string>
     <string name="remote_remove_button_confirm">%1$s とそのすべてのマッピングを削除しますか?</string>
     <string name="remote_add_vendor">ベンダーの追加ボタン</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy コンパニオンをセットアップする</string>
     <string name="fire_companion_guide_intro">携帯電話と Fire TV を同じネットワーク上に保ちます。 Couchy ウィザードは開いたままにしておきます。コマンドを実行する前に、Couchy コンパニオンをインストールし、ADB デバッグをオンにします。</string>
     <string name="fire_companion_guide_finish">テレビで「完了」を選択します。 Couchy が権限を確認する場合は、Couchyをホーム画面にする を選択します。</string>
+    <string name="wallpaper_browse_internet">インターネットを閲覧する</string>
+    <string name="wallpaper_online_landscapes">風景</string>
+    <string name="wallpaper_online_cityscapes">都市景観</string>
+    <string name="wallpaper_online_sunsets">夕日</string>
+    <string name="wallpaper_online_clear">選択をクリア</string>
+    <string name="wallpaper_online_more">さらにロードする</string>
+    <string name="wallpaper_online_downloading">写真をダウンロード中…</string>
+    <string name="wallpaper_online_limit">最大 %1$d 枚の写真を選択できます。</string>
+    <string name="mood_night_views">夜景</string>
+    <string name="mood_space">宇宙</string>
 </resources>

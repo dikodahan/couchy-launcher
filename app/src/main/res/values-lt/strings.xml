@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nepažymėta</string>
     <string name="remote_mapped_to">Susieta su %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redaguoti mygtuką</string>
+    <string name="remote_button_already_mapped">Šis mygtukas jau priskirtas.</string>
     <string name="remote_remove_button">Pašalinimo mygtukas</string>
     <string name="remote_remove_button_confirm">Pašalinti %1$s ir visus jo atvaizdus?</string>
     <string name="remote_add_vendor">Pridėti pardavėją mygtukas</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Nustatykite Couchy kompanioną</string>
     <string name="fire_companion_guide_intro">Laikykite savo telefoną ir „Fire TV“ tame pačiame tinkle. Palikite Couchy vedlį atidarytą. Prieš paleisdami komandą įdiekite „Couchy“ kompanioną ir įjunkite ADB derinimą.</string>
     <string name="fire_companion_guide_finish">Televizoriuje pasirinkite Atlikta. Kai Couchy patvirtina leidimą, pasirinkite Naudokite Couchy kaip pagrindinio ekrano programą.</string>
+    <string name="wallpaper_browse_internet">Naršyti internete</string>
+    <string name="wallpaper_online_landscapes">Peizažai</string>
+    <string name="wallpaper_online_cityscapes">Miesto vaizdai</string>
+    <string name="wallpaper_online_sunsets">Saulėlydžiai</string>
+    <string name="wallpaper_online_clear">Išvalyti pasirinkimą</string>
+    <string name="wallpaper_online_more">Įkelti daugiau</string>
+    <string name="wallpaper_online_downloading">Atsisiunčiamos nuotraukos…</string>
+    <string name="wallpaper_online_limit">Galite pasirinkti iki %1$d nuotraukų.</string>
+    <string name="mood_night_views">Naktiniai vaizdai</string>
+    <string name="mood_space">Erdvė</string>
 </resources>

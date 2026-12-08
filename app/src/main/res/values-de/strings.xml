@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nicht zugeordnet</string>
     <string name="remote_mapped_to">Zugeordnet zu %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Taste bearbeiten</string>
+    <string name="remote_button_already_mapped">Diese Taste ist bereits belegt.</string>
     <string name="remote_remove_button">Schaltfläche „Entfernen“.</string>
     <string name="remote_remove_button_confirm">%1$s und alle seine Zuordnungen entfernen?</string>
     <string name="remote_add_vendor">Schaltfläche „Anbieter hinzufügen“.</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Richten Sie den Couchy-Begleiter ein</string>
     <string name="fire_companion_guide_intro">Halten Sie Ihr Telefon und Fire TV im selben Netzwerk. Lassen Sie den Couchy-Assistenten geöffnet. Installieren Sie den Couchy-Begleiter und aktivieren Sie das ADB-Debugging, bevor Sie den Befehl ausführen.</string>
     <string name="fire_companion_guide_finish">Wählen Sie auf dem Fernseher Fertig. Wenn Couchy die Berechtigung überprüft, wählen Sie Couchy als Startbildschirm verwenden aus.</string>
+    <string name="wallpaper_browse_internet">Stöbern Sie im Internet</string>
+    <string name="wallpaper_online_landscapes">Landschaften</string>
+    <string name="wallpaper_online_cityscapes">Stadtansichten</string>
+    <string name="wallpaper_online_sunsets">Sonnenuntergänge</string>
+    <string name="wallpaper_online_clear">Klare Auswahl</string>
+    <string name="wallpaper_online_more">Mehr laden</string>
+    <string name="wallpaper_online_downloading">Fotos werden heruntergeladen…</string>
+    <string name="wallpaper_online_limit">Sie können bis zu %1$d Fotos auswählen.</string>
+    <string name="mood_night_views">Nachtansichten</string>
+    <string name="mood_space">Weltraum</string>
 </resources>

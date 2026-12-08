@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Μη χαρτογραφημένο</string>
     <string name="remote_mapped_to">Αντιστοιχίστηκε σε %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Επεξεργασία κουμπιού</string>
+    <string name="remote_button_already_mapped">Αυτό το κουμπί έχει ήδη αντιστοιχιστεί.</string>
     <string name="remote_remove_button">Κουμπί αφαίρεσης</string>
     <string name="remote_remove_button_confirm">Να καταργηθεί το %1$s και όλες οι αντιστοιχίσεις του;</string>
     <string name="remote_add_vendor">Κουμπί προσθήκης προμηθευτή</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Ρυθμίστε το συνοδευτικό Couchy</string>
     <string name="fire_companion_guide_intro">Διατηρήστε το τηλέφωνό σας και το Fire TV στο ίδιο δίκτυο. Αφήστε ανοιχτό τον οδηγό Couchy. Εγκαταστήστε το συνοδευτικό Couchy και ενεργοποιήστε το ADB Debugging πριν εκτελέσετε την εντολή.</string>
     <string name="fire_companion_guide_finish">Στην τηλεόραση, επιλέξτε Έγινε. Όταν το Couchy επαληθεύσει την άδεια, επιλέξτε Χρησιμοποιήστε το Couchy ως την εφαρμογή αρχικής οθόνης.</string>
+    <string name="wallpaper_browse_internet">Περιηγηθείτε στο διαδίκτυο</string>
+    <string name="wallpaper_online_landscapes">Τοπία</string>
+    <string name="wallpaper_online_cityscapes">Αστικά τοπία</string>
+    <string name="wallpaper_online_sunsets">Ηλιοβασιλέματα</string>
+    <string name="wallpaper_online_clear">Εκκαθάριση επιλογής</string>
+    <string name="wallpaper_online_more">Φορτώστε περισσότερα</string>
+    <string name="wallpaper_online_downloading">Λήψη φωτογραφιών…</string>
+    <string name="wallpaper_online_limit">Μπορείτε να επιλέξετε έως και %1$d φωτογραφίες.</string>
+    <string name="mood_night_views">Νυχτερινή θέα</string>
+    <string name="mood_space">Διάστημα</string>
 </resources>

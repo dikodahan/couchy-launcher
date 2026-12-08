@@ -88,6 +88,8 @@
     <string name="remote_unassigned">未映射</string>
     <string name="remote_mapped_to">映射到 %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">编辑按键</string>
+    <string name="remote_button_already_mapped">此按键已分配。</string>
     <string name="remote_remove_button">删除按钮</string>
     <string name="remote_remove_button_confirm">删除 %1$s 及其所有映射？</string>
     <string name="remote_add_vendor">添加供应商按钮</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">设置 Couchy 伴侣</string>
     <string name="fire_companion_guide_intro">让您的手机和 Fire TV 在同一网络上。让 Couchy 向导保持打开状态。在运行命令之前安装 Couchy 伴侣并打开 ADB 调试。</string>
     <string name="fire_companion_guide_finish">在电视上，选择 完成。当Couchy验证权限时，选择将 Couchy 设为主屏幕。</string>
+    <string name="wallpaper_browse_internet">浏览互联网</string>
+    <string name="wallpaper_online_landscapes">风景</string>
+    <string name="wallpaper_online_cityscapes">城市风光</string>
+    <string name="wallpaper_online_sunsets">日落</string>
+    <string name="wallpaper_online_clear">清除选择</string>
+    <string name="wallpaper_online_more">加载更多</string>
+    <string name="wallpaper_online_downloading">正在下载照片...</string>
+    <string name="wallpaper_online_limit">您最多可以选择 %1$d 张照片。</string>
+    <string name="mood_night_views">夜景</string>
+    <string name="mood_space">太空</string>
 </resources>

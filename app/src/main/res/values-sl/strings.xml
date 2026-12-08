@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Nepreslikano</string>
     <string name="remote_mapped_to">Preslikano v %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Uredi gumb</string>
+    <string name="remote_button_already_mapped">Ta gumb je že dodeljen.</string>
     <string name="remote_remove_button">Odstrani gumb</string>
     <string name="remote_remove_button_confirm">Odstraniti %1$s in vse njegove preslikave?</string>
     <string name="remote_add_vendor">Gumb za dodajanje prodajalca</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Nastavite spremljevalca Couchy</string>
     <string name="fire_companion_guide_intro">Telefon in Fire TV naj bosta v istem omrežju. Pustite čarovnika Couchy odprt. Namestite spremljevalca Couchy in vklopite odpravljanje napak ADB, preden zaženete ukaz.</string>
     <string name="fire_companion_guide_finish">Na televizorju izberite Končano. Ko Couchy preveri dovoljenje, izberite Uporabite Couchy kot aplikacijo za začetni zaslon.</string>
+    <string name="wallpaper_browse_internet">Pobrskajte po internetu</string>
+    <string name="wallpaper_online_landscapes">Pokrajine</string>
+    <string name="wallpaper_online_cityscapes">Mestne pokrajine</string>
+    <string name="wallpaper_online_sunsets">Sončni zahodi</string>
+    <string name="wallpaper_online_clear">Počisti izbiro</string>
+    <string name="wallpaper_online_more">Naloži več</string>
+    <string name="wallpaper_online_downloading">Prenašanje fotografij …</string>
+    <string name="wallpaper_online_limit">Izberete lahko največ %1$d fotografij.</string>
+    <string name="mood_night_views">Nočni pogledi</string>
+    <string name="mood_space">Vesolje</string>
 </resources>

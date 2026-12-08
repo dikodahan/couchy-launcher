@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Не зіставлений</string>
     <string name="remote_mapped_to">Зіставлено на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Редагувати кнопку</string>
+    <string name="remote_button_already_mapped">Цю кнопку вже призначено.</string>
     <string name="remote_remove_button">Видалити кнопку</string>
     <string name="remote_remove_button_confirm">Видалити %1$s і всі його зіставлення?</string>
     <string name="remote_add_vendor">Кнопка «Додати постачальника».</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Налаштуйте компаньйон Couchy</string>
     <string name="fire_companion_guide_intro">Тримайте ваш телефон і Fire TV в одній мережі. Залиште майстер Couchy відкритим. Встановіть компаньйон Couchy і ввімкніть ADB Debugging перед виконанням команди.</string>
     <string name="fire_companion_guide_finish">На телевізорі виберіть Готово. Коли Couchy перевірить дозвіл, виберіть Використовуйте Couchy як програму для головного екрана.</string>
+    <string name="wallpaper_browse_internet">Перегляньте Інтернет</string>
+    <string name="wallpaper_online_landscapes">Пейзажі</string>
+    <string name="wallpaper_online_cityscapes">Міські пейзажі</string>
+    <string name="wallpaper_online_sunsets">Захід сонця</string>
+    <string name="wallpaper_online_clear">Очистити вибір</string>
+    <string name="wallpaper_online_more">Завантажте більше</string>
+    <string name="wallpaper_online_downloading">Завантаження фотографій…</string>
+    <string name="wallpaper_online_limit">Ви можете вибрати до %1$d фотографій.</string>
+    <string name="mood_night_views">Нічні види</string>
+    <string name="mood_space">Простір</string>
 </resources>

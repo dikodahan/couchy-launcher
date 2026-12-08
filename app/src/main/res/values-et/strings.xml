@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Unmapped</string>
     <string name="remote_mapped_to">Mapped to %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Muuda nuppu</string>
+    <string name="remote_button_already_mapped">See nupp on juba määratud.</string>
     <string name="remote_remove_button">Remove button</string>
     <string name="remote_remove_button_confirm">Kas eemaldada %1$s ja kõik selle kaardid?</string>
     <string name="remote_add_vendor">Add vendor button</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Seadistage kaaslane Couchy</string>
     <string name="fire_companion_guide_intro">Hoidke oma telefon ja Fire TV samas võrgus. Jätke Couchy viisard avatuks. Installige Couchy kaaslane ja lülitage enne käsu käivitamist sisse ADB silumine.</string>
     <string name="fire_companion_guide_finish">Valige teleris Valmis. Kui Couchy luba kinnitab, valige Kasutage avakuva rakendusena Couchy.</string>
+    <string name="wallpaper_browse_internet">Sirvige Internetti</string>
+    <string name="wallpaper_online_landscapes">Maastikud</string>
+    <string name="wallpaper_online_cityscapes">Linnapildid</string>
+    <string name="wallpaper_online_sunsets">Päikeseloojangud</string>
+    <string name="wallpaper_online_clear">Tühjenda valik</string>
+    <string name="wallpaper_online_more">Laadige rohkem</string>
+    <string name="wallpaper_online_downloading">Fotode allalaadimine…</string>
+    <string name="wallpaper_online_limit">Saate valida kuni %1$d fotot.</string>
+    <string name="mood_night_views">Öised vaated</string>
+    <string name="mood_space">Kosmos</string>
 </resources>

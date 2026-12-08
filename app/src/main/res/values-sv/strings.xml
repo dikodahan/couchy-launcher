@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Okartad</string>
     <string name="remote_mapped_to">Mappad till %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Redigera knapp</string>
+    <string name="remote_button_already_mapped">Den här knappen är redan tilldelad.</string>
     <string name="remote_remove_button">Ta bort-knapp</string>
     <string name="remote_remove_button_confirm">Ta bort %1$s och alla dess mappningar?</string>
     <string name="remote_add_vendor">Knappen Lägg till leverantör</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Ställ in Couchy-kompanjonen</string>
     <string name="fire_companion_guide_intro">Håll din telefon och Fire TV på samma nätverk. Lämna Couchy-guiden öppen. Installera Couchy-kompanjonen och aktivera ADB Debugging innan du kör kommandot.</string>
     <string name="fire_companion_guide_finish">Välj Klart på TV:n. När Couchy verifierar behörigheten, välj Använd Couchy som startskärmsapp.</string>
+    <string name="wallpaper_browse_internet">Surfa på internet</string>
+    <string name="wallpaper_online_landscapes">Landskap</string>
+    <string name="wallpaper_online_cityscapes">Stadsbilder</string>
+    <string name="wallpaper_online_sunsets">Solnedgångar</string>
+    <string name="wallpaper_online_clear">Rensa val</string>
+    <string name="wallpaper_online_more">Ladda mer</string>
+    <string name="wallpaper_online_downloading">Laddar ner foton...</string>
+    <string name="wallpaper_online_limit">Du kan välja upp till %1$d-foton.</string>
+    <string name="mood_night_views">Nattutsikt</string>
+    <string name="mood_space">Utrymme</string>
 </resources>

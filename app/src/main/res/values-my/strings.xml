@@ -88,6 +88,8 @@
     <string name="remote_unassigned">မြေပုံမပြပါ။</string>
     <string name="remote_mapped_to">%1$s သို့ ပုံဖော်ထားသည်။</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">ခလုတ်ကို တည်းဖြတ်ရန်</string>
+    <string name="remote_button_already_mapped">ဤခလုတ်ကို သတ်မှတ်ထားပြီးဖြစ်သည်။</string>
     <string name="remote_remove_button">ခလုတ်ကို ဖြုတ်ပါ။</string>
     <string name="remote_remove_button_confirm">%1$s နှင့် ၎င်း၏မြေပုံများအားလုံးကို ဖယ်ရှားမလား။</string>
     <string name="remote_add_vendor">ရောင်းချသူ ခလုတ်ကို ထည့်ပါ။</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy အဖော်ကို သတ်မှတ်ပါ။</string>
     <string name="fire_companion_guide_intro">သင့်ဖုန်းနှင့် Fire TV ကို ကွန်ရက်တစ်ခုတည်းတွင် ထားပါ။ Couchy wizard ကိုဖွင့်ထားလိုက်ပါ။ Couchy တွဲဖက်ကို ထည့်သွင်းပြီး command ကိုမလုပ်ဆောင်မီ ADB Debugging ကိုဖွင့်ပါ။</string>
     <string name="fire_companion_guide_finish">TV တွင် ပြီးပြီ။ ကို ရွေးပါ။ Couchy ခွင့်ပြုချက်ကို အတည်ပြုသောအခါ၊ Couchy ကို ပင်မမျက်နှာပြင်အက်ပ်အဖြစ် အသုံးပြုပါ။ ကို ရွေးချယ်ပါ။</string>
+    <string name="wallpaper_browse_internet">အင်တာနက်ကိုရှာဖွေပါ။</string>
+    <string name="wallpaper_online_landscapes">ရှုခင်းများ</string>
+    <string name="wallpaper_online_cityscapes">မြို့ရှုခင်းများ</string>
+    <string name="wallpaper_online_sunsets">နေဝင်ချိန်</string>
+    <string name="wallpaper_online_clear">ရွေးချယ်မှုကို ရှင်းလင်းပါ။</string>
+    <string name="wallpaper_online_more">ပိုတင်ပါ။</string>
+    <string name="wallpaper_online_downloading">ဓာတ်ပုံများကို ဒေါင်းလုဒ်လုပ်နေသည်…</string>
+    <string name="wallpaper_online_limit">သင်သည် %1$d ဓာတ်ပုံများအထိ ရွေးချယ်နိုင်သည်။</string>
+    <string name="mood_night_views">ညမြင်ကွင်းများ</string>
+    <string name="mood_space">အာကာသ</string>
 </resources>

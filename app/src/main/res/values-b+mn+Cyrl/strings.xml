@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Зураглаагүй</string>
     <string name="remote_mapped_to">%1$s дээр зурагдсан</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Товчлуур засах</string>
+    <string name="remote_button_already_mapped">Энэ товчлуурт үйлдэл аль хэдийн оноосон.</string>
     <string name="remote_remove_button">Устгах товч</string>
     <string name="remote_remove_button_confirm">%1$s болон түүний бүх зураглалыг устгах уу?</string>
     <string name="remote_add_vendor">Борлуулагч нэмэх товч</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy хамтрагчийг тохируулна уу</string>
     <string name="fire_companion_guide_intro">Утас болон Fire TV-ээ нэг сүлжээнд байлга. Couchy шидтэнг нээлттэй орхи. Командыг ажиллуулахын өмнө Couchy хамтрагчийг суулгаад ADB дибаг хийхийг асаана уу.</string>
     <string name="fire_companion_guide_finish">ТВ дээр Дууслаа-г сонгоно уу. Couchy зөвшөөрлийг баталгаажуулах үед Couchy-г үндсэн дэлгэцийн програм болгон ашиглаарай-г сонгоно уу.</string>
+    <string name="wallpaper_browse_internet">Интернет үзэх</string>
+    <string name="wallpaper_online_landscapes">Ландшафтууд</string>
+    <string name="wallpaper_online_cityscapes">Хотын үзэмж</string>
+    <string name="wallpaper_online_sunsets">Нар жаргах</string>
+    <string name="wallpaper_online_clear">Сонголтыг арилгах</string>
+    <string name="wallpaper_online_more">Илүү их ачаална уу</string>
+    <string name="wallpaper_online_downloading">Зураг татаж байна...</string>
+    <string name="wallpaper_online_limit">Та %1$d хүртэлх зургийг сонгох боломжтой.</string>
+    <string name="mood_night_views">Шөнийн үзэл бодол</string>
+    <string name="mood_space">Орон зай</string>
 </resources>

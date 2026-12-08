@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Khariidad la\'aan</string>
     <string name="remote_mapped_to">Loo sameeyay %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Wax ka beddel badhanka</string>
+    <string name="remote_button_already_mapped">Badhankan hore ayaa loo qoondeeyay.</string>
     <string name="remote_remove_button">Ka saar badhanka</string>
     <string name="remote_remove_button_confirm">Ka saar %1$s iyo dhammaan khariidadaha?</string>
     <string name="remote_add_vendor">Ku dar badhanka iibiyaha</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Deji saaxiibka Couchy</string>
     <string name="fire_companion_guide_intro">Telefoonkaaga iyo Fire TV ku hay shabakad isku mid ah. U daa saaxir Couchy furan. Ku rakib saaxiibka Couchy oo shid Daar ADB Dejinta ka hor inta aanad bilaabin amarka.</string>
     <string name="fire_companion_guide_finish">TV-ga, dooro Waa la sameeyay. Marka Couchy uu xaqiijiyo ogolaanshaha, dooro Isticmaal Couchy sida guriga.</string>
+    <string name="wallpaper_browse_internet">Ka baadho internetka</string>
+    <string name="wallpaper_online_landscapes">Muuqaalo muuqaal ah</string>
+    <string name="wallpaper_online_cityscapes">Muuqaallada magaalada</string>
+    <string name="wallpaper_online_sunsets">Qorrax dhaca</string>
+    <string name="wallpaper_online_clear">Nadiifi xulashada</string>
+    <string name="wallpaper_online_more">Wax badan soo rar</string>
+    <string name="wallpaper_online_downloading">Soo dejinaya sawirada…</string>
+    <string name="wallpaper_online_limit">Waxaad dooran kartaa ilaa %1$d sawiro.</string>
+    <string name="mood_night_views">Muuqaallada habeenkii</string>
+    <string name="mood_space">Meel bannaan</string>
 </resources>

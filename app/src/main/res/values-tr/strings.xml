@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Eşlenmemiş</string>
     <string name="remote_mapped_to">%1$s ile eşlendi</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Düğmeyi düzenle</string>
+    <string name="remote_button_already_mapped">Bu düğme zaten atanmış.</string>
     <string name="remote_remove_button">Düğmeyi kaldır</string>
     <string name="remote_remove_button_confirm">%1$s ve tüm eşlemeleri kaldırılsın mı?</string>
     <string name="remote_add_vendor">Satıcı ekle düğmesi</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy tamamlayıcısını kurma</string>
     <string name="fire_companion_guide_intro">Telefonunuzu ve Fire TV\'nizi aynı ağda tutun. Couchy sihirbazını açık bırakın. Couchy tamamlayıcısını yükleyin ve komutu çalıştırmadan önce ADB Hata Ayıklamayı açın.</string>
     <string name="fire_companion_guide_finish">TV\'de Tamam\'yi seçin. Couchy izni doğruladığında Couchy’yi ana ekran olarak kullan\'yi seçin.</string>
+    <string name="wallpaper_browse_internet">İnternete göz atın</string>
+    <string name="wallpaper_online_landscapes">Manzaralar</string>
+    <string name="wallpaper_online_cityscapes">Şehir manzaraları</string>
+    <string name="wallpaper_online_sunsets">Gün batımı</string>
+    <string name="wallpaper_online_clear">Seçimi temizle</string>
+    <string name="wallpaper_online_more">Daha fazlasını yükle</string>
+    <string name="wallpaper_online_downloading">Fotoğraflar indiriliyor…</string>
+    <string name="wallpaper_online_limit">En fazla %1$d fotoğraf seçebilirsiniz.</string>
+    <string name="mood_night_views">Gece manzarası</string>
+    <string name="mood_space">Uzay</string>
 </resources>

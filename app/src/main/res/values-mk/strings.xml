@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Немапирано</string>
     <string name="remote_mapped_to">Картиран на %1$s</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Уреди копче</string>
+    <string name="remote_button_already_mapped">Ова копче е веќе доделено.</string>
     <string name="remote_remove_button">Копче за отстранување</string>
     <string name="remote_remove_button_confirm">Да се отстрани %1$s и сите негови мапирања?</string>
     <string name="remote_add_vendor">Копче за додавање продавач</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Поставете го придружникот Couchy</string>
     <string name="fire_companion_guide_intro">Чувајте ги телефонот и Fire TV на иста мрежа. Оставете го волшебникот Couchy отворен. Инсталирајте го придружникот Couchy и вклучете го ADB Debugging пред да ја извршите командата.</string>
     <string name="fire_companion_guide_finish">На ТВ, изберете Свршено. Кога Couchy ќе ја потврди дозволата, изберете Користете Couchy како дом.</string>
+    <string name="wallpaper_browse_internet">Прелистајте на интернет</string>
+    <string name="wallpaper_online_landscapes">Пејсажи</string>
+    <string name="wallpaper_online_cityscapes">Градски пејзажи</string>
+    <string name="wallpaper_online_sunsets">Зајдисонца</string>
+    <string name="wallpaper_online_clear">Исчистете го изборот</string>
+    <string name="wallpaper_online_more">Вчитај повеќе</string>
+    <string name="wallpaper_online_downloading">Се преземаат фотографии…</string>
+    <string name="wallpaper_online_limit">Можете да изберете до %1$d фотографии.</string>
+    <string name="mood_night_views">Ноќни погледи</string>
+    <string name="mood_space">Простор</string>
 </resources>

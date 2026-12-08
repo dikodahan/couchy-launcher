@@ -88,6 +88,8 @@
     <string name="remote_unassigned">매핑되지 않음</string>
     <string name="remote_mapped_to">%1$s에 매핑됨</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">버튼 편집</string>
+    <string name="remote_button_already_mapped">이 버튼은 이미 할당되어 있습니다.</string>
     <string name="remote_remove_button">버튼 제거</string>
     <string name="remote_remove_button_confirm">%1$s 및 모든 해당 매핑을 제거하시겠습니까?</string>
     <string name="remote_add_vendor">공급업체 추가 버튼</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy 컴패니언 설정</string>
     <string name="fire_companion_guide_intro">휴대폰과 Fire TV를 동일한 네트워크에 유지하세요. Couchy 마법사를 열어 두십시오. 명령을 실행하기 전에 Couchy 컴패니언을 설치하고 ADB 디버깅을 켜십시오.</string>
     <string name="fire_companion_guide_finish">TV에서 완료를 선택하세요. Couchy가 권한을 확인하면 Couchy를 홈으로 사용를 선택합니다.</string>
+    <string name="wallpaper_browse_internet">인터넷 검색</string>
+    <string name="wallpaper_online_landscapes">풍경</string>
+    <string name="wallpaper_online_cityscapes">도시 풍경</string>
+    <string name="wallpaper_online_sunsets">일몰</string>
+    <string name="wallpaper_online_clear">선택 취소</string>
+    <string name="wallpaper_online_more">더 로드하기</string>
+    <string name="wallpaper_online_downloading">사진 다운로드 중…</string>
+    <string name="wallpaper_online_limit">최대 %1$d 사진까지 선택할 수 있습니다.</string>
+    <string name="mood_night_views">야경</string>
+    <string name="mood_space">공간</string>
 </resources>

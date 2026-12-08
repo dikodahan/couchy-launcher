@@ -88,6 +88,8 @@
     <string name="remote_unassigned">வரைபடமாக்கப்படவில்லை</string>
     <string name="remote_mapped_to">%1$s க்கு வரைபடம்</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">பொத்தானைத் திருத்து</string>
+    <string name="remote_button_already_mapped">இந்தப் பொத்தான் ஏற்கனவே ஒதுக்கப்பட்டுள்ளது.</string>
     <string name="remote_remove_button">நீக்கு பொத்தான்</string>
     <string name="remote_remove_button_confirm">%1$s மற்றும் அதன் அனைத்து மேப்பிங்குகளையும் அகற்றவா?</string>
     <string name="remote_add_vendor">விற்பனையாளர் பொத்தானைச் சேர்க்கவும்</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy துணையை அமைக்கவும்</string>
     <string name="fire_companion_guide_intro">உங்கள் தொலைபேசி மற்றும் Fire TV ஆகியவற்றை ஒரே நெட்வொர்க்கில் வைத்திருங்கள். Couchy வழிகாட்டியைத் திறந்து விடவும். Couchy துணையை நிறுவி, கட்டளையை இயக்கும் முன் ADB பிழைத்திருத்தத்தை இயக்கு ஐ இயக்கவும்.</string>
     <string name="fire_companion_guide_finish">டிவியில், முடிந்தது என்பதைத் தேர்ந்தெடுக்கவும். Couchy அனுமதியைச் சரிபார்க்கும் போது, ​​முகப்புத் திரை பயன்பாடாக Couchy ஐப் பயன்படுத்தவும்ஐத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="wallpaper_browse_internet">இணையத்தில் உலாவவும்</string>
+    <string name="wallpaper_online_landscapes">இயற்கைக்காட்சிகள்</string>
+    <string name="wallpaper_online_cityscapes">நகரக் காட்சிகள்</string>
+    <string name="wallpaper_online_sunsets">சூரிய அஸ்தமனம்</string>
+    <string name="wallpaper_online_clear">தெளிவான தேர்வு</string>
+    <string name="wallpaper_online_more">மேலும் ஏற்றவும்</string>
+    <string name="wallpaper_online_downloading">புகைப்படங்களைப் பதிவிறக்குகிறது…</string>
+    <string name="wallpaper_online_limit">நீங்கள் %1$d புகைப்படங்கள் வரை தேர்ந்தெடுக்கலாம்.</string>
+    <string name="mood_night_views">இரவு காட்சிகள்</string>
+    <string name="mood_space">விண்வெளி</string>
 </resources>

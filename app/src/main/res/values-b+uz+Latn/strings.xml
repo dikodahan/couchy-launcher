@@ -88,6 +88,8 @@
     <string name="remote_unassigned">Xaritasiz</string>
     <string name="remote_mapped_to">%1$s uchun xaritada</string>
     <string name="remote_press_action">%1$s · %2$s</string>
+    <string name="remote_edit_button">Tugmani tahrirlash</string>
+    <string name="remote_button_already_mapped">Bu tugma allaqachon tayinlangan.</string>
     <string name="remote_remove_button">O\'chirish tugmasi</string>
     <string name="remote_remove_button_confirm">%1$s va uning barcha xaritalari olib tashlansinmi?</string>
     <string name="remote_add_vendor">Sotuvchini qo\'shish tugmasi</string>
@@ -736,4 +738,14 @@
     <string name="fire_companion_guide_heading">Couchy hamkorini sozlang</string>
     <string name="fire_companion_guide_intro">Telefoningiz va Fire TV-ni bitta tarmoqda saqlang. Couchy sehrgarini ochiq qoldiring. Buyruqni ishga tushirishdan oldin Couchy sherigini o\'rnating va ADB disk raskadrovka funksiyasini yoqing.</string>
     <string name="fire_companion_guide_finish">Televizorda Bajarildi ni tanlang. Couchy ruxsatni tekshirganda, Asosiy ekran ilovasi sifatida Couchy dan foydalaning ni tanlang.</string>
+    <string name="wallpaper_browse_internet">Internetni ko\'rib chiqing</string>
+    <string name="wallpaper_online_landscapes">Manzaralar</string>
+    <string name="wallpaper_online_cityscapes">Shahar manzaralari</string>
+    <string name="wallpaper_online_sunsets">Quyosh botishi</string>
+    <string name="wallpaper_online_clear">Tanlovni tozalash</string>
+    <string name="wallpaper_online_more">Ko\'proq yuklash</string>
+    <string name="wallpaper_online_downloading">Suratlar yuklab olinmoqda…</string>
+    <string name="wallpaper_online_limit">Siz %1$d gacha fotosuratlarni tanlashingiz mumkin.</string>
+    <string name="mood_night_views">Tungi ko\'rinishlar</string>
+    <string name="mood_space">Kosmos</string>
 </resources>
