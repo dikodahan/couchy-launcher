@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Gå tilbake til TV-ens originale startprogram</string>
     <string name="wizard_fire_confirm_home">Hvilken starter åpnes når du trykker på Hjem-knappen på fjernkontrollen?</string>
     <string name="wizard_fire_return_stock_help">Åpne Home on Fire og deaktiver Replace Home for å bruke TV-ens originale startprogram.</string>
-    <string name="remote_edit_button">Rediger knapp</string>
-    <string name="remote_button_already_mapped">Denne knappen er allerede tilordnet.</string>
     <string name="cloud_auth_use_phone">Bruk telefonnummer</string>
     <string name="cloud_auth_phone_body">Skriv inn Telegram-telefonnummeret ditt med landskode, med + først.</string>
     <string name="cloud_auth_code_body">Skriv inn innloggingskoden Telegram sendte deg. Sjekk Telegram-meldingene på telefonen.</string>

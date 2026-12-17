@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">टिभीको मूल लन्चरमा फर्कनुहोस्</string>
     <string name="wizard_fire_confirm_home">रिमोटमा होम बटन थिच्दा कुन लन्चर खुल्छ?</string>
     <string name="wizard_fire_return_stock_help">टिभीको मूल लन्चर प्रयोग गर्न Home on Fire खोल्नुहोस् र Replace Home असक्षम गर्नुहोस्।</string>
-    <string name="remote_edit_button">बटन सम्पादन गर्नुहोस्</string>
-    <string name="remote_button_already_mapped">यो बटन पहिले नै तोकिएको छ।</string>
     <string name="cloud_auth_use_phone">फोन नम्बर प्रयोग गर्नुहोस्</string>
     <string name="cloud_auth_phone_body">+ बाट सुरु गरेर देशको कोडसहित आफ्नो Telegram फोन नम्बर हाल्नुहोस्।</string>
     <string name="cloud_auth_code_body">Telegram ले पठाएको साइन-इन कोड हाल्नुहोस्। आफ्नो फोनमा Telegram का सन्देशहरू हेर्नुहोस्।</string>

@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Torna al launcher originale della TV</string>
     <string name="wizard_fire_confirm_home">Quale launcher si apre quando premi il pulsante Home sul telecomando?</string>
     <string name="wizard_fire_return_stock_help">Apri Home on Fire e disattiva Replace Home per utilizzare il launcher originale del televisore.</string>
-    <string name="remote_edit_button">Modifica pulsante</string>
-    <string name="remote_button_already_mapped">Questo pulsante è già assegnato.</string>
     <string name="cloud_auth_use_phone">Usa numero di telefono</string>
     <string name="cloud_auth_phone_body">Inserisci il tuo numero di telefono di Telegram con il prefisso internazionale, iniziando con +.</string>
     <string name="cloud_auth_code_body">Inserisci il codice di accesso inviato da Telegram. Controlla i messaggi di Telegram sul telefono.</string>

@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Vratite se na izvorni pokretač televizora</string>
     <string name="wizard_fire_confirm_home">Koji pokretač se otvara kada pritisnete tipku Home na daljinskom upravljaču?</string>
     <string name="wizard_fire_return_stock_help">Otvorite Home on Fire i onemogućite Replace Home da biste koristili originalni pokretač televizora.</string>
-    <string name="remote_edit_button">Uredi tipku</string>
-    <string name="remote_button_already_mapped">Ova je tipka već dodijeljena.</string>
     <string name="cloud_auth_use_phone">Upotrijebi telefonski broj</string>
     <string name="cloud_auth_phone_body">Unesite telefonski broj za Telegram s pozivnim brojem države, počevši znakom +.</string>
     <string name="cloud_auth_code_body">Unesite kôd za prijavu koji vam je Telegram poslao. Provjerite poruke u Telegramu na telefonu.</string>

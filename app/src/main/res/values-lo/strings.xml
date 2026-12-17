@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">ກັບຄືນໄປຫາຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ</string>
     <string name="wizard_fire_confirm_home">ຕົວເປີດໃຊ້ອັນໃດເປີດເມື່ອທ່ານກົດປຸ່ມຫນ້າທໍາອິດໃນຣີໂໝດ?</string>
     <string name="wizard_fire_return_stock_help">ເປີດ Home on Fire ແລະປິດ Replace Home ເພື່ອໃຊ້ຕົວເປີດຕົ້ນສະບັບຂອງໂທລະພາບ.</string>
-    <string name="remote_edit_button">ແກ້ໄຂປຸ່ມ</string>
-    <string name="remote_button_already_mapped">ປຸ່ມນີ້ຖືກກຳນົດແລ້ວ.</string>
     <string name="cloud_auth_use_phone">ໃຊ້ເບີໂທລະສັບ</string>
     <string name="cloud_auth_phone_body">ປ້ອນເບີໂທລະສັບ Telegram ພ້ອມລະຫັດປະເທດ ໂດຍເລີ່ມດ້ວຍ +.</string>
     <string name="cloud_auth_code_body">ປ້ອນລະຫັດເຂົ້າລະບົບທີ່ Telegram ສົ່ງມາ. ກວດເບິ່ງຂໍ້ຄວາມ Telegram ໃນໂທລະສັບຂອງທ່ານ.</string>

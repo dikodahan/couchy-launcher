@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Reveniți la lansatorul original al televizorului</string>
     <string name="wizard_fire_confirm_home">Ce lansator se deschide când apăsați butonul Acasă de pe telecomandă?</string>
     <string name="wizard_fire_return_stock_help">Deschideți Home on Fire și dezactivați Replace Home pentru a utiliza lansatorul original al televizorului.</string>
-    <string name="remote_edit_button">Editează butonul</string>
-    <string name="remote_button_already_mapped">Acest buton este deja alocat.</string>
     <string name="cloud_auth_use_phone">Folosește numărul de telefon</string>
     <string name="cloud_auth_phone_body">Introdu numărul de telefon Telegram cu prefixul țării, începând cu +.</string>
     <string name="cloud_auth_code_body">Introdu codul de autentificare trimis de Telegram. Verifică mesajele din Telegram pe telefon.</string>

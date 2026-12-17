@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">टीव्हीच्या मूळ लाँचरवर परत या</string>
     <string name="wizard_fire_confirm_home">रिमोटवरील होम बटण दाबल्यावर कोणता लाँचर उघडतो?</string>
     <string name="wizard_fire_return_stock_help">टीव्हीचा मूळ लाँचर वापरण्यासाठी Home on Fire उघडा आणि Replace Home अक्षम करा.</string>
-    <string name="remote_edit_button">बटण संपादित करा</string>
-    <string name="remote_button_already_mapped">हे बटण आधीच नियुक्त केले आहे.</string>
     <string name="cloud_auth_use_phone">फोन नंबर वापरा</string>
     <string name="cloud_auth_phone_body">+ ने सुरुवात करून देश कोडसह तुमचा Telegram फोन नंबर टाका.</string>
     <string name="cloud_auth_code_body">Telegram ने पाठवलेला साइन-इन कोड टाका. तुमच्या फोनवरील Telegram संदेश तपासा.</string>

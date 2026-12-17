@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">টিভির আসল লঞ্চারে ফিরে যান</string>
     <string name="wizard_fire_confirm_home">আপনি রিমোটে হোম বোতাম টিপলে কোন লঞ্চারটি খোলে?</string>
     <string name="wizard_fire_return_stock_help">টিভির আসল লঞ্চার ব্যবহার করতে Home on Fire খুলুন এবং Replace Home অক্ষম করুন।</string>
-    <string name="remote_edit_button">বোতাম সম্পাদনা করুন</string>
-    <string name="remote_button_already_mapped">এই বোতামটি ইতিমধ্যে নির্ধারিত হয়েছে।</string>
     <string name="cloud_auth_use_phone">ফোন নম্বর ব্যবহার করুন</string>
     <string name="cloud_auth_phone_body">+ দিয়ে শুরু করে দেশের কোডসহ আপনার Telegram ফোন নম্বর লিখুন।</string>
     <string name="cloud_auth_code_body">Telegram যে সাইন-ইন কোড পাঠিয়েছে তা লিখুন। আপনার ফোনে Telegram-এর বার্তাগুলো দেখুন।</string>

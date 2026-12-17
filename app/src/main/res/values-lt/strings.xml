@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Grįžkite į pradinę televizoriaus paleidimo priemonę</string>
     <string name="wizard_fire_confirm_home">Kuri paleidimo priemonė atsidaro paspaudus nuotolinio valdymo pulto mygtuką Pagrindinis?</string>
     <string name="wizard_fire_return_stock_help">Atidarykite Home on Fire ir išjunkite Replace Home, kad galėtumėte naudoti originalią televizoriaus paleidimo priemonę.</string>
-    <string name="remote_edit_button">Redaguoti mygtuką</string>
-    <string name="remote_button_already_mapped">Šis mygtukas jau priskirtas.</string>
     <string name="cloud_auth_use_phone">Naudoti telefono numerį</string>
     <string name="cloud_auth_phone_body">Įveskite „Telegram“ telefono numerį su šalies kodu, pradėdami ženklu +.</string>
     <string name="cloud_auth_code_body">Įveskite „Telegram“ atsiųstą prisijungimo kodą. Patikrinkite „Telegram“ žinutes telefone.</string>

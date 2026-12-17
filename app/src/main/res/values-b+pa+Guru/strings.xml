@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">ਟੀਵੀ ਦੇ ਅਸਲ ਲਾਂਚਰ \'ਤੇ ਵਾਪਸ ਜਾਓ</string>
     <string name="wizard_fire_confirm_home">ਜਦੋਂ ਤੁਸੀਂ ਰਿਮੋਟ \'ਤੇ ਹੋਮ ਬਟਨ ਦਬਾਉਂਦੇ ਹੋ ਤਾਂ ਕਿਹੜਾ ਲਾਂਚਰ ਖੁੱਲ੍ਹਦਾ ਹੈ?</string>
     <string name="wizard_fire_return_stock_help">ਟੀਵੀ ਦੇ ਅਸਲ ਲਾਂਚਰ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ Home on Fire ਖੋਲ੍ਹੋ ਅਤੇ Replace Home ਨੂੰ ਅਯੋਗ ਕਰੋ।</string>
-    <string name="remote_edit_button">ਬਟਨ ਸੋਧੋ</string>
-    <string name="remote_button_already_mapped">ਇਹ ਬਟਨ ਪਹਿਲਾਂ ਹੀ ਨਿਰਧਾਰਤ ਹੈ।</string>
     <string name="cloud_auth_use_phone">ਫ਼ੋਨ ਨੰਬਰ ਵਰਤੋ</string>
     <string name="cloud_auth_phone_body">+ ਨਾਲ ਸ਼ੁਰੂ ਕਰਕੇ ਦੇਸ਼ ਦੇ ਕੋਡ ਸਮੇਤ ਆਪਣਾ Telegram ਫ਼ੋਨ ਨੰਬਰ ਦਾਖ਼ਲ ਕਰੋ।</string>
     <string name="cloud_auth_code_body">Telegram ਵੱਲੋਂ ਭੇਜਿਆ ਸਾਈਨ-ਇਨ ਕੋਡ ਦਾਖ਼ਲ ਕਰੋ। ਆਪਣੇ ਫ਼ੋਨ ’ਤੇ Telegram ਸੁਨੇਹੇ ਦੇਖੋ।</string>

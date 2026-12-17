@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Вратете се на оригиналниот стартер на телевизорот</string>
     <string name="wizard_fire_confirm_home">Кој фрлач се отвора кога ќе го притиснете копчето Home на далечинскиот управувач?</string>
     <string name="wizard_fire_return_stock_help">Отворете Home on Fire и оневозможете го Replace Home за да го користите оригиналниот стартер на телевизорот.</string>
-    <string name="remote_edit_button">Уреди копче</string>
-    <string name="remote_button_already_mapped">Ова копче е веќе доделено.</string>
     <string name="cloud_auth_use_phone">Користете телефонски број</string>
     <string name="cloud_auth_phone_body">Внесете го вашиот телефонски број за Telegram со кодот на државата, почнувајќи со +.</string>
     <string name="cloud_auth_code_body">Внесете го кодот за најава што ви го испрати Telegram. Проверете ги пораките во Telegram на телефонот.</string>

@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Kembali ke pelancar asal TV</string>
     <string name="wizard_fire_confirm_home">Pelancar yang manakah dibuka apabila anda menekan butang Laman Utama pada alat kawalan jauh?</string>
     <string name="wizard_fire_return_stock_help">Buka Home on Fire dan lumpuhkan Replace Home untuk menggunakan pelancar asal TV.</string>
-    <string name="remote_edit_button">Edit butang</string>
-    <string name="remote_button_already_mapped">Butang ini sudah diperuntukkan.</string>
     <string name="cloud_auth_use_phone">Guna nombor telefon</string>
     <string name="cloud_auth_phone_body">Masukkan nombor telefon Telegram anda bersama kod negara, bermula dengan +.</string>
     <string name="cloud_auth_code_body">Masukkan kod log masuk yang dihantar oleh Telegram. Semak mesej Telegram pada telefon anda.</string>

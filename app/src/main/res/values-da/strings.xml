@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Vend tilbage til tv\'ets originale launcher</string>
     <string name="wizard_fire_confirm_home">Hvilken launcher åbner, når du trykker på Hjem-knappen på fjernbetjeningen?</string>
     <string name="wizard_fire_return_stock_help">Åbn Home on Fire og deaktiver Replace Home for at bruge tv\'ets originale launcher.</string>
-    <string name="remote_edit_button">Rediger knap</string>
-    <string name="remote_button_already_mapped">Denne knap er allerede tildelt.</string>
     <string name="cloud_auth_use_phone">Brug telefonnummer</string>
     <string name="cloud_auth_phone_body">Indtast dit Telegram-telefonnummer med landekode, startende med +.</string>
     <string name="cloud_auth_code_body">Indtast den loginkode, Telegram har sendt dig. Tjek dine Telegram-beskeder på telefonen.</string>

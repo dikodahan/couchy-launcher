@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">ТВ-ийн анхны эхлүүлэгч рүү буцна уу</string>
     <string name="wizard_fire_confirm_home">Алсын удирдлага дээрх Нүүр товчийг дарахад аль эхлүүлэгч нээгддэг вэ?</string>
     <string name="wizard_fire_return_stock_help">ТВ-ийн анхны эхлүүлэгчийг ашиглахын тулд Home on Fire-г нээж, Replace Home-г идэвхгүй болго.</string>
-    <string name="remote_edit_button">Товчлуур засах</string>
-    <string name="remote_button_already_mapped">Энэ товчлуурт үйлдэл аль хэдийн оноосон.</string>
     <string name="cloud_auth_use_phone">Утасны дугаар ашиглах</string>
     <string name="cloud_auth_phone_body">Telegram-ын утасны дугаараа улсын кодтой нь + тэмдгээр эхлүүлэн оруулна уу.</string>
     <string name="cloud_auth_code_body">Telegram-аас илгээсэн нэвтрэх кодыг оруулна уу. Утасныхаа Telegram зурвасыг шалгана уу.</string>

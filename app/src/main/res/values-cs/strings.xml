@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Vraťte se k původnímu spouštěči televizoru</string>
     <string name="wizard_fire_confirm_home">Který spouštěč se otevře, když stisknete tlačítko Domů na dálkovém ovládání?</string>
     <string name="wizard_fire_return_stock_help">Chcete-li použít původní spouštěč televizoru, otevřete Home on Fire a deaktivujte Replace Home.</string>
-    <string name="remote_edit_button">Upravit tlačítko</string>
-    <string name="remote_button_already_mapped">Toto tlačítko je již přiřazeno.</string>
     <string name="cloud_auth_use_phone">Použít telefonní číslo</string>
     <string name="cloud_auth_phone_body">Zadejte své telefonní číslo pro Telegram s předvolbou země začínající znakem +.</string>
     <string name="cloud_auth_code_body">Zadejte přihlašovací kód, který vám poslal Telegram. Zkontrolujte zprávy v Telegramu na telefonu.</string>

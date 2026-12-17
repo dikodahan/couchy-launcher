@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">TV ၏မူရင်း launcher သို့ ပြန်သွားရန်</string>
     <string name="wizard_fire_confirm_home">အဝေးထိန်းခလုတ်ပေါ်ရှိ ပင်မခလုတ်ကို နှိပ်သောအခါ မည်သည့် launcher ပွင့်လာသနည်း။</string>
     <string name="wizard_fire_return_stock_help">TV ၏မူရင်း launcher ကိုအသုံးပြုရန် Home on Fire ကိုဖွင့်ပြီး Replace Home ကိုပိတ်ပါ။</string>
-    <string name="remote_edit_button">ခလုတ်ကို တည်းဖြတ်ရန်</string>
-    <string name="remote_button_already_mapped">ဤခလုတ်ကို သတ်မှတ်ထားပြီးဖြစ်သည်။</string>
     <string name="cloud_auth_use_phone">ဖုန်းနံပါတ် အသုံးပြုရန်</string>
     <string name="cloud_auth_phone_body">+ သင်္ကေတဖြင့် စတင်ပြီး နိုင်ငံကုဒ်နှင့်အတူ သင့် Telegram ဖုန်းနံပါတ်ကို ထည့်ပါ။</string>
     <string name="cloud_auth_code_body">Telegram ပေးပို့သော အကောင့်ဝင်ကုဒ်ကို ထည့်ပါ။ သင့်ဖုန်းရှိ Telegram မက်ဆေ့ချ်များကို စစ်ဆေးပါ။</string>

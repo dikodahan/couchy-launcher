@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Quay lại trình khởi chạy ban đầu của TV</string>
     <string name="wizard_fire_confirm_home">Trình khởi chạy nào sẽ mở khi bạn nhấn nút Home trên điều khiển từ xa?</string>
     <string name="wizard_fire_return_stock_help">Mở Home on Fire và tắt Replace Home để sử dụng trình khởi chạy gốc của TV.</string>
-    <string name="remote_edit_button">Chỉnh sửa nút</string>
-    <string name="remote_button_already_mapped">Nút này đã được gán.</string>
     <string name="cloud_auth_use_phone">Dùng số điện thoại</string>
     <string name="cloud_auth_phone_body">Nhập số điện thoại Telegram cùng mã quốc gia, bắt đầu bằng dấu +.</string>
     <string name="cloud_auth_code_body">Nhập mã đăng nhập Telegram đã gửi. Kiểm tra tin nhắn Telegram trên điện thoại.</string>

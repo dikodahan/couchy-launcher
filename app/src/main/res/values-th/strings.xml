@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">กลับไปที่ตัวเรียกใช้งานดั้งเดิมของทีวี</string>
     <string name="wizard_fire_confirm_home">Launcher ตัวใดที่เปิดขึ้นเมื่อคุณกดปุ่มโฮมบนรีโมท</string>
     <string name="wizard_fire_return_stock_help">เปิด Home on Fire และปิดการใช้งาน Replace Home เพื่อใช้ Launcher ดั้งเดิมของทีวี</string>
-    <string name="remote_edit_button">แก้ไขปุ่ม</string>
-    <string name="remote_button_already_mapped">ปุ่มนี้ถูกกำหนดไว้แล้ว</string>
     <string name="cloud_auth_use_phone">ใช้หมายเลขโทรศัพท์</string>
     <string name="cloud_auth_phone_body">ป้อนหมายเลขโทรศัพท์ Telegram พร้อมรหัสประเทศ โดยเริ่มด้วยเครื่องหมาย +</string>
     <string name="cloud_auth_code_body">ป้อนรหัสเข้าสู่ระบบที่ Telegram ส่งให้ ตรวจสอบข้อความ Telegram บนโทรศัพท์ของคุณ</string>

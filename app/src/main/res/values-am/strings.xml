@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">ወደ ቴሌቪዥኑ የመጀመሪያ አስጀማሪ ይመለሱ</string>
     <string name="wizard_fire_confirm_home">በርቀት መቆጣጠሪያው ላይ ያለውን የመነሻ ቁልፍ ሲጫኑ የትኛው አስጀማሪ ይከፈታል?</string>
     <string name="wizard_fire_return_stock_help">የቲቪውን የመጀመሪያ አስጀማሪ ለመጠቀም Home on Fireን ይክፈቱ እና Replace Homeን ያሰናክሉ።</string>
-    <string name="remote_edit_button">አዝራር አርትዕ</string>
-    <string name="remote_button_already_mapped">ይህ አዝራር አስቀድሞ ተመድቧል።</string>
     <string name="cloud_auth_use_phone">ስልክ ቁጥር ይጠቀሙ</string>
     <string name="cloud_auth_phone_body">የTelegram ስልክ ቁጥርዎን በ+ ምልክት ጀምረው ከአገር ኮድ ጋር ያስገቡ።</string>
     <string name="cloud_auth_code_body">Telegram የላከውን የመግቢያ ኮድ ያስገቡ። በስልክዎ ላይ የTelegram መልእክቶችዎን ይመልከቱ።</string>

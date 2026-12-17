@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">د تلویزیون اصلي لانچر ته بیرته راشئ</string>
     <string name="wizard_fire_confirm_home">کوم لانچر خلاصیږي کله چې تاسو په ریموټ کې د کور تڼۍ فشاروئ؟</string>
     <string name="wizard_fire_return_stock_help">د تلویزیون اصلي لانچر کارولو لپاره Home on Fire خلاص کړئ او Replace Home غیر فعال کړئ.</string>
-    <string name="remote_edit_button">تڼۍ سمول</string>
-    <string name="remote_button_already_mapped">دا تڼۍ لا دمخه ټاکل شوې ده.</string>
     <string name="cloud_auth_use_phone">د تلیفون شمېره وکاروئ</string>
     <string name="cloud_auth_phone_body">د خپل Telegram تلیفون شمېره د هېواد له کوډ سره ولیکئ او له + نښې یې پیل کړئ.</string>
     <string name="cloud_auth_code_body">هغه د ننوتلو کوډ ولیکئ چې Telegram درلېږلی دی. په خپل تلیفون کې د Telegram پیغامونه وګورئ.</string>

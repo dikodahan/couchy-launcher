@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">ارجع إلى المشغل الأصلي للتلفزيون</string>
     <string name="wizard_fire_confirm_home">ما هو المشغل الذي يتم فتحه عند الضغط على زر الصفحة الرئيسية بجهاز التحكم عن بُعد؟</string>
     <string name="wizard_fire_return_stock_help">افتح Home on Fire وقم بتعطيل Replace Home لاستخدام المشغل الأصلي للتلفزيون.</string>
-    <string name="remote_edit_button">تعديل الزر</string>
-    <string name="remote_button_already_mapped">هذا الزر معيّن بالفعل.</string>
     <string name="cloud_auth_use_phone">استخدام رقم الهاتف</string>
     <string name="cloud_auth_phone_body">أدخل رقم هاتفك على Telegram مع رمز البلد، بدءًا بعلامة +.</string>
     <string name="cloud_auth_code_body">أدخل رمز تسجيل الدخول الذي أرسله Telegram. راجع رسائل Telegram على هاتفك.</string>

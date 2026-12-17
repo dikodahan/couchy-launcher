@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">టీవీ అసలు లాంచర్‌కి తిరిగి వెళ్లండి</string>
     <string name="wizard_fire_confirm_home">మీరు రిమోట్‌లోని హోమ్ బటన్‌ను నొక్కినప్పుడు ఏ లాంచర్ తెరవబడుతుంది?</string>
     <string name="wizard_fire_return_stock_help">టీవీ ఒరిజినల్ లాంచర్‌ని ఉపయోగించడానికి Home on Fire తెరిచి, Replace Homeని నిలిపివేయండి.</string>
-    <string name="remote_edit_button">బటన్‌ను సవరించండి</string>
-    <string name="remote_button_already_mapped">ఈ బటన్ ఇప్పటికే కేటాయించబడింది.</string>
     <string name="cloud_auth_use_phone">ఫోన్ నంబర్ ఉపయోగించండి</string>
     <string name="cloud_auth_phone_body">+ గుర్తుతో ప్రారంభించి, దేశ కోడ్‌తో పాటు మీ Telegram ఫోన్ నంబర్‌ను నమోదు చేయండి.</string>
     <string name="cloud_auth_code_body">Telegram పంపిన సైన్-ఇన్ కోడ్‌ను నమోదు చేయండి. మీ ఫోన్‌లో Telegram సందేశాలను చూడండి.</string>

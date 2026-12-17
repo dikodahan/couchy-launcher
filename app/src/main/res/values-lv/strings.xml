@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Atgriezieties pie televizora sākotnējā palaidēja</string>
     <string name="wizard_fire_confirm_home">Kura palaišanas programma tiek atvērta, nospiežot tālvadības pults pogu Sākums?</string>
     <string name="wizard_fire_return_stock_help">Atveriet Home on Fire un atspējojiet Replace Home, lai izmantotu televizora sākotnējo palaišanas programmu.</string>
-    <string name="remote_edit_button">Rediģēt pogu</string>
-    <string name="remote_button_already_mapped">Šī poga jau ir piešķirta.</string>
     <string name="cloud_auth_use_phone">Izmantot tālruņa numuru</string>
     <string name="cloud_auth_phone_body">Ievadiet savu Telegram tālruņa numuru ar valsts kodu, sākot ar +.</string>
     <string name="cloud_auth_code_body">Ievadiet Telegram nosūtīto pierakstīšanās kodu. Pārbaudiet Telegram ziņas savā tālrunī.</string>

@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Revenir au lanceur d\'origine du téléviseur</string>
     <string name="wizard_fire_confirm_home">Quel lanceur s\'ouvre lorsque vous appuyez sur le bouton Accueil de la télécommande ?</string>
     <string name="wizard_fire_return_stock_help">Ouvrez Home on Fire et désactivez Replace Home pour utiliser le lanceur d\'origine du téléviseur.</string>
-    <string name="remote_edit_button">Modifier le bouton</string>
-    <string name="remote_button_already_mapped">Ce bouton est déjà attribué.</string>
     <string name="cloud_auth_use_phone">Utiliser le numéro de téléphone</string>
     <string name="cloud_auth_phone_body">Saisissez votre numéro de téléphone Telegram avec l’indicatif du pays, en commençant par +.</string>
     <string name="cloud_auth_code_body">Saisissez le code de connexion envoyé par Telegram. Consultez vos messages Telegram sur votre téléphone.</string>

@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Vrnite se na prvotni zaganjalnik televizorja</string>
     <string name="wizard_fire_confirm_home">Kateri zaganjalnik se odpre, ko na daljinskem upravljalniku pritisnete gumb Domov?</string>
     <string name="wizard_fire_return_stock_help">Odprite Home on Fire in onemogočite Replace Home, če želite uporabiti originalni zaganjalnik televizorja.</string>
-    <string name="remote_edit_button">Uredi gumb</string>
-    <string name="remote_button_already_mapped">Ta gumb je že dodeljen.</string>
     <string name="cloud_auth_use_phone">Uporabi telefonsko številko</string>
     <string name="cloud_auth_phone_body">Vnesite telefonsko številko za Telegram s klicno številko države, ki se začne z znakom +.</string>
     <string name="cloud_auth_code_body">Vnesite prijavno kodo, ki vam jo je poslal Telegram. Preverite sporočila v Telegramu na telefonu.</string>

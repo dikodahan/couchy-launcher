@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Térjen vissza a TV eredeti indítójához</string>
     <string name="wizard_fire_confirm_home">Melyik indító nyílik meg, ha megnyomja a Kezdőlap gombot a távirányítón?</string>
     <string name="wizard_fire_return_stock_help">A tévé eredeti indítójának használatához nyissa meg a Home on Fire-t, és tiltsa le a Replace Home-et.</string>
-    <string name="remote_edit_button">Gomb szerkesztése</string>
-    <string name="remote_button_already_mapped">Ez a gomb már hozzá van rendelve.</string>
     <string name="cloud_auth_use_phone">Telefonszám használata</string>
     <string name="cloud_auth_phone_body">Add meg a Telegram-telefonszámodat az országkóddal együtt, + jellel kezdve.</string>
     <string name="cloud_auth_code_body">Add meg a Telegramtól kapott bejelentkezési kódot. Nézd meg a Telegram-üzeneteket a telefonodon.</string>

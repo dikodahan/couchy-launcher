@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Pada si ifilọlẹ atilẹba ti TV</string>
     <string name="wizard_fire_confirm_home">Iru ifilọlẹ wo ni o ṣii nigbati o tẹ bọtini Ile lori isakoṣo latọna jijin?</string>
     <string name="wizard_fire_return_stock_help">Ṣii Home on Fire ki o mu Replace Home ṣiṣẹ lati lo ifilọlẹ atilẹba ti TV.</string>
-    <string name="remote_edit_button">Ṣàtúnṣe bọ́tìnì</string>
-    <string name="remote_button_already_mapped">A ti yan iṣẹ́ fún bọ́tìnì yìí tẹ́lẹ̀.</string>
     <string name="cloud_auth_use_phone">Lo nọ́ńbà fóònù</string>
     <string name="cloud_auth_phone_body">Tẹ nọ́ńbà fóònù Telegram rẹ pẹ̀lú kóòdù orílẹ̀-èdè, níbẹ̀rẹ̀ pẹ̀lú +.</string>
     <string name="cloud_auth_code_body">Tẹ kóòdù ìwọlé tí Telegram rán sí ọ. Wo àwọn ìfiránṣẹ́ Telegram lórí fóònù rẹ.</string>

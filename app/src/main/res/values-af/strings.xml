@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Keer terug na die TV se oorspronklike lanseerder</string>
     <string name="wizard_fire_confirm_home">Watter lanseerder maak oop wanneer jy die Home-knoppie op die afstandbeheer druk?</string>
     <string name="wizard_fire_return_stock_help">Maak Home on Fire oop en deaktiveer Replace Home om die TV se oorspronklike lanseerder te gebruik.</string>
-    <string name="remote_edit_button">Redigeer knoppie</string>
-    <string name="remote_button_already_mapped">Hierdie knoppie is reeds toegewys.</string>
     <string name="cloud_auth_use_phone">Gebruik telefoonnommer</string>
     <string name="cloud_auth_phone_body">Voer jou Telegram-telefoonnommer met die landkode in, beginnend met +.</string>
     <string name="cloud_auth_code_body">Voer die aanmeldkode in wat Telegram gestuur het. Kyk na jou Telegram-boodskappe op jou foon.</string>

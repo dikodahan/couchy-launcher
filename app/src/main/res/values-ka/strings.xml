@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">დაუბრუნდით ტელევიზორის თავდაპირველ გამშვებს</string>
     <string name="wizard_fire_confirm_home">რომელი გამშვები იხსნება, როდესაც დისტანციურ პულტზე Home ღილაკს დააჭერთ?</string>
     <string name="wizard_fire_return_stock_help">გახსენით Home on Fire და გამორთეთ Replace Home ტელევიზორის ორიგინალური გამშვების გამოსაყენებლად.</string>
-    <string name="remote_edit_button">ღილაკის რედაქტირება</string>
-    <string name="remote_button_already_mapped">ეს ღილაკი უკვე მინიჭებულია.</string>
     <string name="cloud_auth_use_phone">ტელეფონის ნომრის გამოყენება</string>
     <string name="cloud_auth_phone_body">შეიყვანეთ თქვენი Telegram-ის ტელეფონის ნომერი ქვეყნის კოდით, + ნიშნით დაწყებული.</string>
     <string name="cloud_auth_code_body">შეიყვანეთ Telegram-ის მიერ გამოგზავნილი შესვლის კოდი. შეამოწმეთ Telegram-ის შეტყობინებები ტელეფონში.</string>

@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">テレビの元のランチャーに戻る</string>
     <string name="wizard_fire_confirm_home">リモコンのホームボタンを押すとどのランチャーが開きますか?</string>
     <string name="wizard_fire_return_stock_help">テレビのオリジナルランチャーを使用するには、Home on Fire を開いて Replace Home を無効にします。</string>
-    <string name="remote_edit_button">ボタンを編集</string>
-    <string name="remote_button_already_mapped">このボタンは既に割り当てられています。</string>
     <string name="cloud_auth_use_phone">電話番号を使う</string>
     <string name="cloud_auth_phone_body">Telegram に登録した電話番号を、+ で始まる国番号付きで入力してください。</string>
     <string name="cloud_auth_code_body">Telegram から届いたログインコードを入力してください。スマートフォンで Telegram のメッセージを確認してください。</string>

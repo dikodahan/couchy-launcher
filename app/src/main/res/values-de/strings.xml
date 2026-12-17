@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Kehren Sie zum ursprünglichen Launcher des Fernsehers zurück</string>
     <string name="wizard_fire_confirm_home">Welcher Launcher öffnet sich, wenn Sie die Home-Taste auf der Fernbedienung drücken?</string>
     <string name="wizard_fire_return_stock_help">Öffnen Sie Home on Fire und deaktivieren Sie Replace Home, um den Original-Launcher des Fernsehers zu verwenden.</string>
-    <string name="remote_edit_button">Taste bearbeiten</string>
-    <string name="remote_button_already_mapped">Diese Taste ist bereits belegt.</string>
     <string name="cloud_auth_use_phone">Telefonnummer verwenden</string>
     <string name="cloud_auth_phone_body">Gib deine Telegram-Telefonnummer mit Ländervorwahl ein. Beginne mit +.</string>
     <string name="cloud_auth_code_body">Gib den Anmeldecode ein, den Telegram dir gesendet hat. Prüfe deine Telegram-Nachrichten auf dem Handy.</string>

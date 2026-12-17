@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Torna al llançador original del televisor</string>
     <string name="wizard_fire_confirm_home">Quin llançador s\'obre quan premeu el botó d\'inici del comandament a distància?</string>
     <string name="wizard_fire_return_stock_help">Obriu Home on Fire i desactiveu Replace Home per utilitzar el llançador original del televisor.</string>
-    <string name="remote_edit_button">Edita el botó</string>
-    <string name="remote_button_already_mapped">Aquest botó ja està assignat.</string>
     <string name="cloud_auth_use_phone">Fes servir el número de telèfon</string>
     <string name="cloud_auth_phone_body">Introdueix el teu número de telèfon de Telegram amb el prefix del país, començant per +.</string>
     <string name="cloud_auth_code_body">Introdueix el codi d’inici de sessió que t’ha enviat Telegram. Revisa els missatges de Telegram al mòbil.</string>

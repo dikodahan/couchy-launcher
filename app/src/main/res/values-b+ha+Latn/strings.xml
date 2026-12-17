@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Koma zuwa asalin ƙaddamar da TV ɗin</string>
     <string name="wizard_fire_confirm_home">Wanne mai ƙaddamarwa ne ke buɗewa lokacin da kuka danna maɓallin Gida akan ramut?</string>
     <string name="wizard_fire_return_stock_help">Buɗe Home on Fire kuma a kashe Replace Home don amfani da ainihin ƙaddamar da TV ɗin.</string>
-    <string name="remote_edit_button">Gyara maɓalli</string>
-    <string name="remote_button_already_mapped">An riga an sanya aiki ga wannan maɓallin.</string>
     <string name="cloud_auth_use_phone">Yi amfani da lambar waya</string>
     <string name="cloud_auth_phone_body">Shigar da lambar wayarka ta Telegram tare da lambar ƙasa, daga alamar +.</string>
     <string name="cloud_auth_code_body">Shigar da lambar shiga da Telegram ya aiko. Duba saƙonnin Telegram a wayarka.</string>

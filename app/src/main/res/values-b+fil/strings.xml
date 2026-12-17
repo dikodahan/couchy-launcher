@@ -741,8 +741,6 @@
     <string name="wizard_return_stock">Bumalik sa orihinal na launcher ng TV</string>
     <string name="wizard_fire_confirm_home">Aling launcher ang bubukas kapag pinindot mo ang Home button sa remote?</string>
     <string name="wizard_fire_return_stock_help">Buksan ang Home on Fire at huwag paganahin ang Replace Home para magamit ang orihinal na launcher ng TV.</string>
-    <string name="remote_edit_button">I-edit ang button</string>
-    <string name="remote_button_already_mapped">Nakatalaga na ang button na ito.</string>
     <string name="cloud_auth_use_phone">Gamitin ang numero ng telepono</string>
     <string name="cloud_auth_phone_body">Ilagay ang numero ng telepono mo sa Telegram kasama ang country code, na nagsisimula sa +.</string>
     <string name="cloud_auth_code_body">Ilagay ang sign-in code na ipinadala ng Telegram. Tingnan ang mga mensahe mo sa Telegram sa iyong telepono.</string>
