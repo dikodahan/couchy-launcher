@@ -157,6 +157,12 @@
     <string name="cloud_disconnect_sub">Forget the Telegram login on this TV</string>
     <string name="cloud_auth_title">Connect Telegram</string>
     <string name="cloud_auth_body">On your phone open Telegram → Settings → Devices → Link Desktop Device, then scan this code.</string>
+    <string name="cloud_auth_use_phone">Use phone number</string>
+    <string name="cloud_auth_phone_body">Enter your Telegram phone number with its country code, starting with +.</string>
+    <string name="cloud_auth_code_body">Enter the sign-in code Telegram sent you. Check your Telegram messages on your phone.</string>
+    <string name="cloud_auth_email_body">Telegram requires an email address to verify this sign-in.</string>
+    <string name="cloud_auth_email_code_body">Enter the verification code Telegram sent to your email address.</string>
+    <string name="cloud_auth_entry_failed">Telegram could not verify this entry. Check it and try again.</string>
     <string name="cloud_auth_qr_cd">Telegram login QR code</string>
     <string name="cloud_auth_waiting">Waiting for Telegram…</string>
     <string name="cloud_auth_password_title">Two-step verification</string>
