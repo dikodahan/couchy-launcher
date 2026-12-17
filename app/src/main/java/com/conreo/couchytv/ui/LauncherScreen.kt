@@ -463,8 +463,7 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         LoadingScreen()
         return
     }
-    // flowOn(IO): the callbackFlow's initial compute() does ConnectivityManager
-    // binder calls — keep them off the main thread on the first real frame.
+    // Register the network callback off the main thread on the first frame.
     val net by remember { networkStatusFlow(context).flowOn(Dispatchers.IO) }
         .collectAsStateWithLifecycle(initialValue = NetStatus())
 

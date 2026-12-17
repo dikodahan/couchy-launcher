@@ -1,6 +1,7 @@
 package com.conreo.couchytv.ui
 
 import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.snap
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.core.updateTransition
@@ -95,6 +96,10 @@ internal fun FixedDockAppsTile(
     val squareShape = remember(squareRadius) { SmoothCornerShape(squareRadius) }
     val label = stringResource(R.string.cat_all_apps)
     var focused by remember { mutableStateOf(false) }
+    val focusScale by animateFloatAsState(
+        targetValue = if (focused) APP_CARD_FOCUSED_SCALE else 1f,
+        label = "Fixed dock Apps focus scale",
+    )
     Box(
         Modifier.width(glyphWidth).height(height)
             .then(modifier)
@@ -113,7 +118,13 @@ internal fun FixedDockAppsTile(
         contentAlignment = Alignment.Center,
     ) {
         val tint = Color.White.copy(alpha = if (focused || onClick == null) 1f else .75f)
-        Column(Modifier.size(glyphWidth), verticalArrangement = Arrangement.SpaceBetween) {
+        Column(
+            Modifier.size(glyphWidth).graphicsLayer {
+                scaleX = focusScale
+                scaleY = focusScale
+            },
+            verticalArrangement = Arrangement.SpaceBetween,
+        ) {
             repeat(3) {
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     repeat(3) {
