@@ -203,6 +203,9 @@
     <string name="mode_grid">ಗ್ರಿಡ್</string>
     <string name="mode_dock">ಡಾಕ್</string>
     <string name="mode_fixed_dock">ಸ್ಥಿರ ಡಾಕ್</string>
+    <string name="fixed_dock_shows_apps">ಆ್ಯಪ್‌ಗಳ ಬಟನ್ ತೋರಿಸಿ</string>
+    <string name="option_yes">ಹೌದು</string>
+    <string name="option_no">ಇಲ್ಲ</string>
     <string name="fixed_dock_overflow">ಸ್ಥಿರ ಡಾಕ್‌ನ ಪಕ್ಕದ ಸಾಲುಗಳ ಮುನ್ನೋಟ</string>
     <string name="mode_fixed_dock_desc">ಪರದೆಯ ಕೆಳಭಾಗದಲ್ಲಿರುವ ಅಪ್ಲಿಕೇಶನ್ ಸಾಲುಗಳ ಮೂಲಕ ಮೇಲಕ್ಕೆ ಅಥವಾ ಕೆಳಕ್ಕೆ ಸರಿಸಿ.</string>
     <string name="mode_carousel_desc">ಆಯ್ಕೆಯು ಸ್ಥಿರವಾಗಿರುತ್ತದೆ - ಐಕಾನ್‌ಗಳು ಅದರ ಅಡಿಯಲ್ಲಿ ಸ್ಕ್ರಾಲ್ ಆಗುತ್ತವೆ</string>

@@ -203,6 +203,9 @@
     <string name="mode_grid">ජාලකය</string>
     <string name="mode_dock">ඩොක් කරන්න</string>
     <string name="mode_fixed_dock">ස්ථාවර යෙදුම් තීරුව</string>
+    <string name="fixed_dock_shows_apps">යෙදුම් බොත්තම පෙන්වන්න</string>
+    <string name="option_yes">ඔව්</string>
+    <string name="option_no">නැහැ</string>
     <string name="fixed_dock_overflow">ස්ථාවර යෙදුම් තීරුවට යාබද පේළිවල පෙරදසුන</string>
     <string name="mode_fixed_dock_desc">තිරයේ පතුලේ ඇති යෙදුම් පේළි හරහා ඉහළට හෝ පහළට ගෙන යන්න.</string>
     <string name="mode_carousel_desc">තේරීම ස්ථිරව පවතී - අයිකන එය යටතේ අනුචලනය වේ</string>

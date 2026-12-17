@@ -203,6 +203,9 @@
     <string name="mode_grid">گرډ</string>
     <string name="mode_dock">ډاک</string>
     <string name="mode_fixed_dock">ثابت ډاک</string>
+    <string name="fixed_dock_shows_apps">د اپونو تڼۍ ښکاره کړئ</string>
+    <string name="option_yes">هو</string>
+    <string name="option_no">نه</string>
     <string name="fixed_dock_overflow">د ثابت ډاک د ګاونډیو کتارونو مخکتنه</string>
     <string name="mode_fixed_dock_desc">د سکرین په ښکته کې د ایپ قطارونو له لارې پورته یا ښکته حرکت وکړئ.</string>
     <string name="mode_carousel_desc">انتخاب ثابت پاتې کیږي - شبیهونه یې لاندې سکرول کوي</string>

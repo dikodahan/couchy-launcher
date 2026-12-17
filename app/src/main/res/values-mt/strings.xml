@@ -203,6 +203,9 @@
     <string name="mode_grid">Gradilja</string>
     <string name="mode_dock">Id-dokk</string>
     <string name="mode_fixed_dock">Dock fiss</string>
+    <string name="fixed_dock_shows_apps">Uri l-buttuna tal-apps</string>
+    <string name="option_yes">Iva</string>
+    <string name="option_no">Le</string>
     <string name="fixed_dock_overflow">Dehra minn qabel tar-ringieli maġenb id-dock fiss</string>
     <string name="mode_fixed_dock_desc">Nimxu \'l fuq jew \'l isfel permezz ta\' ringieli tal-app fil-qiegħ tal-iskrin.</string>
     <string name="mode_carousel_desc">Is- selezzjoni tibqa \' ffissata — l- ikoni rroll taħt tagħha</string>

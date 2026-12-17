@@ -203,6 +203,9 @@
     <string name="mode_grid">Cuadrícula</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fijo</string>
+    <string name="fixed_dock_shows_apps">Mostrar el botón de aplicaciones</string>
+    <string name="option_yes">Sí</string>
+    <string name="option_no">No</string>
     <string name="fixed_dock_overflow">Vista previa de filas del dock fijo</string>
     <string name="mode_fixed_dock_desc">Muévase hacia arriba o hacia abajo por las filas de aplicaciones en la parte inferior de la pantalla.</string>
     <string name="mode_carousel_desc">La selección permanece fija — los iconos se desplazan debajo</string>

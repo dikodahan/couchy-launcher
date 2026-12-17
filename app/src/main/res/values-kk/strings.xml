@@ -203,6 +203,9 @@
     <string name="mode_grid">Тор</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Бекітілген док</string>
+    <string name="fixed_dock_shows_apps">Қолданбалар түймесін көрсету</string>
+    <string name="option_yes">Иә</string>
+    <string name="option_no">Жоқ</string>
     <string name="fixed_dock_overflow">Бекітілген доктың көршілес қатарларын алдын ала қарау</string>
     <string name="mode_fixed_dock_desc">Экранның төменгі жағындағы қолданбалар қатарында жоғары немесе төмен жылжытыңыз.</string>
     <string name="mode_carousel_desc">Таңдау тұрақты болып қалады — белгішелер оның астында жылжиды</string>

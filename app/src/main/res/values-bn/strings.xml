@@ -203,6 +203,9 @@
     <string name="mode_grid">গ্রিড</string>
     <string name="mode_dock">ডক</string>
     <string name="mode_fixed_dock">স্থায়ী ডক</string>
+    <string name="fixed_dock_shows_apps">অ্যাপের বোতাম দেখান</string>
+    <string name="option_yes">হ্যাঁ</string>
+    <string name="option_no">না</string>
     <string name="fixed_dock_overflow">স্থায়ী ডকের পাশের সারিগুলোর প্রিভিউ</string>
     <string name="mode_fixed_dock_desc">স্ক্রিনের নীচে অ্যাপ সারিগুলির মাধ্যমে উপরে বা নীচে সরান।</string>
     <string name="mode_carousel_desc">নির্বাচন স্থির থাকে — আইকনগুলি এর নীচে স্ক্রোল করে</string>

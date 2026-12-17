@@ -203,6 +203,9 @@
     <string name="mode_grid">Akoj</string>
     <string name="mode_dock">Ibi iduro</string>
     <string name="mode_fixed_dock">Ọ̀pá àwọn ohun èlò tó dúró</string>
+    <string name="fixed_dock_shows_apps">Fi bọ́tìnì àwọn ohun èlò hàn</string>
+    <string name="option_yes">Bẹ́ẹ̀ni</string>
+    <string name="option_no">Rárá</string>
     <string name="fixed_dock_overflow">Àwòte àwọn ìlà tó tẹ̀ lé ọ̀pá àwọn ohun èlò tó dúró</string>
     <string name="mode_fixed_dock_desc">Gbe soke tabi isalẹ nipasẹ awọn ori ila app ni isalẹ iboju naa.</string>
     <string name="mode_carousel_desc">Aṣayan duro titi - awọn aami yi lọ labẹ rẹ</string>

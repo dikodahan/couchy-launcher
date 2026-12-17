@@ -203,6 +203,9 @@
     <string name="mode_grid">Rrjeti</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Dok i fiksuar</string>
+    <string name="fixed_dock_shows_apps">Shfaq butonin e aplikacioneve</string>
+    <string name="option_yes">Po</string>
+    <string name="option_no">Jo</string>
     <string name="fixed_dock_overflow">Pamje paraprake e rreshtave pranë dokut të fiksuar</string>
     <string name="mode_fixed_dock_desc">Lëvizni lart ose poshtë nëpër rreshtat e aplikacioneve në fund të ekranit.</string>
     <string name="mode_carousel_desc">Zgjedhja mbetet e fiksuar - ikonat lëvizin poshtë saj</string>

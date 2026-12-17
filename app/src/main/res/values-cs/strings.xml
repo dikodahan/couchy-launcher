@@ -203,6 +203,9 @@
     <string name="mode_grid">Mřížka</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Pevný Dock</string>
+    <string name="fixed_dock_shows_apps">Zobrazit tlačítko aplikací</string>
+    <string name="option_yes">Ano</string>
+    <string name="option_no">Ne</string>
     <string name="fixed_dock_overflow">Náhled sousedních řádků pevného Docku</string>
     <string name="mode_fixed_dock_desc">Pohyb nahoru nebo dolů po řádcích aplikací v dolní části obrazovky.</string>
     <string name="mode_carousel_desc">Výběr zůstane pevný – ikony se pod ním posouvají</string>

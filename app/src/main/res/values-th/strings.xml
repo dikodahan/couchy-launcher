@@ -203,6 +203,9 @@
     <string name="mode_grid">แบบตาราง</string>
     <string name="mode_dock">แบบ dock</string>
     <string name="mode_fixed_dock">Dock แบบตรึง</string>
+    <string name="fixed_dock_shows_apps">แสดงปุ่มแอป</string>
+    <string name="option_yes">ใช่</string>
+    <string name="option_no">ไม่</string>
     <string name="fixed_dock_overflow">ตัวอย่างแถวที่อยู่ติดกับ Dock แบบตรึง</string>
     <string name="mode_fixed_dock_desc">เลื่อนขึ้นหรือลงตามแถวแอพที่ด้านล่างของหน้าจอ</string>
     <string name="mode_carousel_desc">ตำแหน่งที่เลือกคงที่ — ไอคอนเลื่อนอยู่ข้างใต้</string>

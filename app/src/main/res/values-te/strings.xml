@@ -203,6 +203,9 @@
     <string name="mode_grid">గ్రిడ్</string>
     <string name="mode_dock">డాక్</string>
     <string name="mode_fixed_dock">స్థిర డాక్</string>
+    <string name="fixed_dock_shows_apps">యాప్‌ల బటన్‌ను చూపించు</string>
+    <string name="option_yes">అవును</string>
+    <string name="option_no">కాదు</string>
     <string name="fixed_dock_overflow">స్థిర డాక్‌కు పక్కన ఉన్న వరుసల ప్రివ్యూ</string>
     <string name="mode_fixed_dock_desc">స్క్రీన్ దిగువన ఉన్న యాప్ అడ్డు వరుసల ద్వారా పైకి లేదా క్రిందికి తరలించండి.</string>
     <string name="mode_carousel_desc">ఎంపిక స్థిరంగా ఉంటుంది - చిహ్నాలు దాని కింద స్క్రోల్ అవుతాయి</string>

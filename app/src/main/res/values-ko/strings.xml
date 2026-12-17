@@ -203,6 +203,9 @@
     <string name="mode_grid">그리드</string>
     <string name="mode_dock">독</string>
     <string name="mode_fixed_dock">고정 도크</string>
+    <string name="fixed_dock_shows_apps">앱 버튼 표시</string>
+    <string name="option_yes">예</string>
+    <string name="option_no">아니요</string>
     <string name="fixed_dock_overflow">고정 도크의 인접 행 표시 범위</string>
     <string name="mode_fixed_dock_desc">화면 하단의 앱 행을 위나 아래로 이동합니다.</string>
     <string name="mode_carousel_desc">선택 위치 고정 — 아이콘이 아래로 스크롤</string>

@@ -203,6 +203,9 @@
     <string name="mode_grid">To‘r</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Mahkamlangan dok</string>
+    <string name="fixed_dock_shows_apps">Ilovalar tugmasini ko‘rsatish</string>
+    <string name="option_yes">Ha</string>
+    <string name="option_no">Yo‘q</string>
     <string name="fixed_dock_overflow">Mahkamlangan dok yonidagi qatorlar ko‘rinishi</string>
     <string name="mode_fixed_dock_desc">Ekranning pastki qismidagi ilovalar qatorlari boʻylab yuqoriga yoki pastga siljiting.</string>
     <string name="mode_carousel_desc">Tanlov sobit bo\'lib qoladi - piktogrammalar uning ostida aylanadi</string>

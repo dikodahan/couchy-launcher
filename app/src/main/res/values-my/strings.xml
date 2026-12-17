@@ -203,6 +203,9 @@
     <string name="mode_grid">ဂရစ်</string>
     <string name="mode_dock">အထိုင်</string>
     <string name="mode_fixed_dock">ပုံသေအထိုင်</string>
+    <string name="fixed_dock_shows_apps">အက်ပ်များ ခလုတ်ကို ပြပါ</string>
+    <string name="option_yes">ဟုတ်ကဲ့</string>
+    <string name="option_no">မဟုတ်ပါ</string>
     <string name="fixed_dock_overflow">ပုံသေအထိုင်နှင့် ကပ်လျက်အတန်းများ အကြိုမြင်ကွင်း</string>
     <string name="mode_fixed_dock_desc">မျက်နှာပြင်အောက်ခြေရှိ အက်ပ်အတန်းများမှတစ်ဆင့် အပေါ် သို့မဟုတ် အောက်သို့ ရွှေ့ပါ။</string>
     <string name="mode_carousel_desc">ရွေးချယ်မှုမှာ တည်ငြိမ်နေပါသည် — အိုင်ကွန်များသည် ၎င်းအောက်ကို လှိမ့်သွားနိုင်သည်။</string>

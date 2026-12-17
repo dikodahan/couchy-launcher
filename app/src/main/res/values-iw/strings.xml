@@ -203,6 +203,9 @@
     <string name="mode_grid">רשת</string>
     <string name="mode_dock">סרגל אפליקציות</string>
     <string name="mode_fixed_dock">סרגל אפליקציות קבוע</string>
+    <string name="fixed_dock_shows_apps">הצגת לחצן האפליקציות</string>
+    <string name="option_yes">כן</string>
+    <string name="option_no">לא</string>
     <string name="fixed_dock_overflow">תצוגת השורות הסמוכות לסרגל האפליקציות הקבוע</string>
     <string name="mode_fixed_dock_desc">עברו למעלה או למטה בין שורות האפליקציה בתחתית המסך.</string>
     <string name="mode_carousel_desc">הבחירה נשארת במקום והסמלים נגללים מתחתיה</string>

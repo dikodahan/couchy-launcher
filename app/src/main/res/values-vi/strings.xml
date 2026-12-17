@@ -203,6 +203,9 @@
     <string name="mode_grid">Lưới</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock cố định</string>
+    <string name="fixed_dock_shows_apps">Hiện nút ứng dụng</string>
+    <string name="option_yes">Có</string>
+    <string name="option_no">Không</string>
     <string name="fixed_dock_overflow">Xem trước các hàng cạnh dock cố định</string>
     <string name="mode_fixed_dock_desc">Di chuyển lên hoặc xuống qua các hàng ứng dụng ở cuối màn hình.</string>
     <string name="mode_carousel_desc">Lựa chọn cố định — biểu tượng cuộn bên dưới</string>

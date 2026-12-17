@@ -203,6 +203,9 @@
     <string name="mode_grid">ក្រឡាចត្រង្គ</string>
     <string name="mode_dock">ចត</string>
     <string name="mode_fixed_dock">របារកម្មវិធីថេរ</string>
+    <string name="fixed_dock_shows_apps">បង្ហាញប៊ូតុងកម្មវិធី</string>
+    <string name="option_yes">បាទ/ចាស</string>
+    <string name="option_no">ទេ</string>
     <string name="fixed_dock_overflow">មើលជាមុនជួរដែលនៅជាប់របារកម្មវិធីថេរ</string>
     <string name="mode_fixed_dock_desc">ផ្លាស់ទីឡើងលើ ឬចុះក្រោមតាមជួរកម្មវិធីនៅខាងក្រោមអេក្រង់។</string>
     <string name="mode_carousel_desc">ការជ្រើសរើសនៅតែថេរ — រូបតំណាងរមូរនៅក្រោមវា។</string>

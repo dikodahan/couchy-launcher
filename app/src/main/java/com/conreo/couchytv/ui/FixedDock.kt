@@ -6,6 +6,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.core.updateTransition
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -53,6 +54,10 @@ import androidx.compose.ui.input.key.key
 import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
@@ -68,6 +73,57 @@ import kotlin.math.floor
 import kotlin.math.roundToInt
 
 internal val HomeLayoutLabels = listOf(R.string.mode_carousel, R.string.mode_grid, R.string.mode_dock, R.string.mode_fixed_dock)
+
+@Composable
+internal fun FixedDockAppsSeparator(cardWidth: Dp) {
+    Spacer(
+        Modifier.width(2.dp).height(cardWidth * 9f / 16f)
+            .background(Color.White.copy(alpha = .35f)),
+    )
+}
+
+@Composable
+internal fun FixedDockAppsTile(
+    cardWidth: Dp,
+    modifier: Modifier = Modifier,
+    onClick: (() -> Unit)? = null,
+) {
+    val height = cardWidth * 9f / 16f
+    val glyphWidth = height * .64f
+    val squareSize = glyphWidth / 4
+    val squareRadius = LocalCornerRadius.current * (squareSize / height)
+    val squareShape = remember(squareRadius) { SmoothCornerShape(squareRadius) }
+    val label = stringResource(R.string.cat_all_apps)
+    var focused by remember { mutableStateOf(false) }
+    Box(
+        Modifier.width(glyphWidth).height(height)
+            .then(modifier)
+            .semantics { contentDescription = label }
+            .then(
+                if (onClick != null) {
+                    Modifier.onFocusChanged { focused = it.isFocused }
+                        .clickable(
+                            interactionSource = null,
+                            indication = null,
+                            role = Role.Button,
+                            onClick = onClick,
+                        )
+                } else Modifier,
+            ),
+        contentAlignment = Alignment.Center,
+    ) {
+        val tint = Color.White.copy(alpha = if (focused || onClick == null) 1f else .75f)
+        Column(Modifier.size(glyphWidth), verticalArrangement = Arrangement.SpaceBetween) {
+            repeat(3) {
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                    repeat(3) {
+                        Box(Modifier.size(squareSize).background(tint, squareShape))
+                    }
+                }
+            }
+        }
+    }
+}
 
 @Composable
 internal fun FixedDockArea(

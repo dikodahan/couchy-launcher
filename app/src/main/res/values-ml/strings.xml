@@ -203,6 +203,9 @@
     <string name="mode_grid">ഗ്രിഡ്</string>
     <string name="mode_dock">ഡോക്ക്</string>
     <string name="mode_fixed_dock">ഫിക്സഡ് ഡോക്ക്</string>
+    <string name="fixed_dock_shows_apps">ആപ്പുകളുടെ ബട്ടൺ കാണിക്കുക</string>
+    <string name="option_yes">അതെ</string>
+    <string name="option_no">ഇല്ല</string>
     <string name="fixed_dock_overflow">ഫിക്സഡ് ഡോക്കിന് തൊട്ടടുത്ത വരികളുടെ പ്രിവ്യൂ</string>
     <string name="mode_fixed_dock_desc">സ്ക്രീനിൻ്റെ താഴെയുള്ള ആപ്പ് വരികളിലൂടെ മുകളിലേക്കോ താഴേക്കോ നീക്കുക.</string>
     <string name="mode_carousel_desc">തിരഞ്ഞെടുക്കൽ സ്ഥിരമായി തുടരുന്നു - ഐക്കണുകൾ അതിനടിയിൽ സ്ക്രോൾ ചെയ്യുന്നു</string>

@@ -203,6 +203,9 @@
     <string name="mode_grid">Rutenett</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Fast dock</string>
+    <string name="fixed_dock_shows_apps">Vis apper-knappen</string>
+    <string name="option_yes">Ja</string>
+    <string name="option_no">Nei</string>
     <string name="fixed_dock_overflow">Forhåndsvisning av rader ved den faste docken</string>
     <string name="mode_fixed_dock_desc">Flytt opp eller ned gjennom apprader nederst på skjermen.</string>
     <string name="mode_carousel_desc">Valget forblir fast – ikonene ruller under det</string>

@@ -203,6 +203,9 @@
     <string name="mode_grid">ग्रिड</string>
     <string name="mode_dock">डक</string>
     <string name="mode_fixed_dock">स्थिर डक</string>
+    <string name="fixed_dock_shows_apps">एपहरूको बटन देखाउनुहोस्</string>
+    <string name="option_yes">हो</string>
+    <string name="option_no">होइन</string>
     <string name="fixed_dock_overflow">स्थिर डकको छेउका पङ्क्तिहरूको पूर्वावलोकन</string>
     <string name="mode_fixed_dock_desc">स्क्रिनको तल एप पङ्क्तिहरू मार्फत माथि वा तल सार्नुहोस्।</string>
     <string name="mode_carousel_desc">चयन स्थिर रहन्छ - आइकनहरू यसको मुनि स्क्रोल</string>

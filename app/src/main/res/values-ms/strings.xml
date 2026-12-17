@@ -203,6 +203,9 @@
     <string name="mode_grid">Grid</string>
     <string name="mode_dock">dok</string>
     <string name="mode_fixed_dock">Dok tetap</string>
+    <string name="fixed_dock_shows_apps">Tunjukkan butang aplikasi</string>
+    <string name="option_yes">Ya</string>
+    <string name="option_no">Tidak</string>
     <string name="fixed_dock_overflow">Pratonton baris bersebelahan dok tetap</string>
     <string name="mode_fixed_dock_desc">Bergerak ke atas atau ke bawah melalui baris apl di bahagian bawah skrin.</string>
     <string name="mode_carousel_desc">Pemilihan kekal tetap — ikon tatal di bawahnya</string>

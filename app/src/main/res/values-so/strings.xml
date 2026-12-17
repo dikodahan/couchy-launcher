@@ -203,6 +203,9 @@
     <string name="mode_grid">Shabakadda</string>
     <string name="mode_dock">Dekedda</string>
     <string name="mode_fixed_dock">Saf barnaamij oo go’an</string>
+    <string name="fixed_dock_shows_apps">Muuji badhanka ababka</string>
+    <string name="option_yes">Haa</string>
+    <string name="option_no">Maya</string>
     <string name="fixed_dock_overflow">Muuqaalka safafka ku xiga safka barnaamijyada ee go’an</string>
     <string name="mode_fixed_dock_desc">Kor ama hoos ugu dhaqaaq safafka abka ee hoose ee shaashadda.</string>
     <string name="mode_carousel_desc">Xulashada waa la xalliyaa — calaamadaha hoos u scroll</string>

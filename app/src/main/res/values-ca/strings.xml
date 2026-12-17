@@ -203,6 +203,9 @@
     <string name="mode_grid">Quadrícula</string>
     <string name="mode_dock">Moll</string>
     <string name="mode_fixed_dock">Barra d’aplicacions fixa</string>
+    <string name="fixed_dock_shows_apps">Mostra el botó d’aplicacions</string>
+    <string name="option_yes">Sí</string>
+    <string name="option_no">No</string>
     <string name="fixed_dock_overflow">Vista prèvia de les files adjacents a la barra fixa</string>
     <string name="mode_fixed_dock_desc">Mou-te cap amunt o cap avall per les files d\'aplicacions a la part inferior de la pantalla.</string>
     <string name="mode_carousel_desc">La selecció es manté fixa: les icones es desplacen per sota</string>

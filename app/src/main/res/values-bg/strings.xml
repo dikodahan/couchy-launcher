@@ -203,6 +203,9 @@
     <string name="mode_grid">Решетка</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Фиксиран док</string>
+    <string name="fixed_dock_shows_apps">Показване на бутона за приложения</string>
+    <string name="option_yes">Да</string>
+    <string name="option_no">Не</string>
     <string name="fixed_dock_overflow">Видимост на съседните редове на фиксирания док</string>
     <string name="mode_fixed_dock_desc">Придвижвайте се нагоре или надолу през редовете с приложения в долната част на екрана.</string>
     <string name="mode_carousel_desc">Изборът остава фиксиран — иконите се превъртат под него</string>

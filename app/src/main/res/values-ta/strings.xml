@@ -203,6 +203,9 @@
     <string name="mode_grid">கட்டம்</string>
     <string name="mode_dock">கப்பல்துறை</string>
     <string name="mode_fixed_dock">நிலையான பயன்பாட்டுப் பட்டை</string>
+    <string name="fixed_dock_shows_apps">ஆப்ஸ் பொத்தானைக் காட்டு</string>
+    <string name="option_yes">ஆம்</string>
+    <string name="option_no">இல்லை</string>
     <string name="fixed_dock_overflow">நிலையான பயன்பாட்டுப் பட்டையின் அருகிலுள்ள வரிசைகளின் முன்னோட்டம்</string>
     <string name="mode_fixed_dock_desc">திரையின் அடிப்பகுதியில் உள்ள பயன்பாட்டு வரிசைகள் வழியாக மேலே அல்லது கீழ் நோக்கி நகர்த்தவும்.</string>
     <string name="mode_carousel_desc">தேர்வு நிலையாக இருக்கும் - ஐகான்கள் அதன் கீழ் உருளும்</string>

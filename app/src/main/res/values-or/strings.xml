@@ -203,6 +203,9 @@
     <string name="mode_grid">ଗ୍ରୀଡ୍</string>
     <string name="mode_dock">ଡକ୍ |</string>
     <string name="mode_fixed_dock">ସ୍ଥିର ଡକ୍</string>
+    <string name="fixed_dock_shows_apps">ଆପ୍ ବଟନ୍ ଦେଖାନ୍ତୁ</string>
+    <string name="option_yes">ହଁ</string>
+    <string name="option_no">ନା</string>
     <string name="fixed_dock_overflow">ସ୍ଥିର ଡକ୍‌ର ପାଖ ଧାଡ଼ିଗୁଡ଼ିକର ପୂର୍ବାବଲୋକନ</string>
     <string name="mode_fixed_dock_desc">ସ୍କ୍ରିନ୍ ତଳେ ଥିବା ଆପ୍ ଧାଡି ମାଧ୍ୟମରେ ଉପରକୁ କିମ୍ବା ତଳକୁ ଯାଆନ୍ତୁ |</string>
     <string name="mode_carousel_desc">ଚୟନ ସ୍ଥିର ରହିଥାଏ - ଆଇକନ୍ଗୁଡ଼ିକ ଏହା ତଳେ ସ୍କ୍ରୋଲ୍ କରେ |</string>

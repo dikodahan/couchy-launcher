@@ -203,6 +203,9 @@
     <string name="mode_grid">Mriežka</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Pevný dok</string>
+    <string name="fixed_dock_shows_apps">Zobraziť tlačidlo aplikácií</string>
+    <string name="option_yes">Áno</string>
+    <string name="option_no">Nie</string>
     <string name="fixed_dock_overflow">Náhľad susedných riadkov pevného doku</string>
     <string name="mode_fixed_dock_desc">Pohybujte sa nahor alebo nadol po riadkoch aplikácií v spodnej časti obrazovky.</string>
     <string name="mode_carousel_desc">Výber zostane pevný – ikony sa pod ním posúvajú</string>

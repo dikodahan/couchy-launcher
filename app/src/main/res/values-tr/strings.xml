@@ -203,6 +203,9 @@
     <string name="mode_grid">Izgara</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Sabit Dock</string>
+    <string name="fixed_dock_shows_apps">Uygulamalar düğmesini göster</string>
+    <string name="option_yes">Evet</string>
+    <string name="option_no">Hayır</string>
     <string name="fixed_dock_overflow">Sabit Dock yanındaki satırların önizlemesi</string>
     <string name="mode_fixed_dock_desc">Ekranın altındaki uygulama satırlarında yukarı veya aşağı hareket edin.</string>
     <string name="mode_carousel_desc">Seçim sabit kalır — simgeler altında kayar</string>

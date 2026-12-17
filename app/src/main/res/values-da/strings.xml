@@ -203,6 +203,9 @@
     <string name="mode_grid">Gitter</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Fast dock</string>
+    <string name="fixed_dock_shows_apps">Vis knappen Apps</string>
+    <string name="option_yes">Ja</string>
+    <string name="option_no">Nej</string>
     <string name="fixed_dock_overflow">Visning af rækker ved den faste dock</string>
     <string name="mode_fixed_dock_desc">Flyt op eller ned gennem app-rækkerne nederst på skærmen.</string>
     <string name="mode_carousel_desc">Valget forbliver fast - ikonerne ruller under det</string>

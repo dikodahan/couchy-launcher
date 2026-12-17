@@ -203,6 +203,9 @@
     <string name="mode_grid">Сүлжээ</string>
     <string name="mode_dock">Док</string>
     <string name="mode_fixed_dock">Суурин док</string>
+    <string name="fixed_dock_shows_apps">Аппын товчийг харуулах</string>
+    <string name="option_yes">Тийм</string>
+    <string name="option_no">Үгүй</string>
     <string name="fixed_dock_overflow">Суурин докийн зэргэлдээ мөрийн харагдац</string>
     <string name="mode_fixed_dock_desc">Дэлгэцийн доод хэсэгт байрлах програмын мөрүүдээр дээш эсвэл доош хөдөлнө үү.</string>
     <string name="mode_carousel_desc">Сонголт тогтмол хэвээр байна - дүрсүүд нь доор нь гүйлгэдэг</string>

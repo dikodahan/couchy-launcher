@@ -203,6 +203,9 @@
     <string name="mode_grid">Mreža</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Fiksni dok</string>
+    <string name="fixed_dock_shows_apps">Prikaži gumb za aplikacije</string>
+    <string name="option_yes">Da</string>
+    <string name="option_no">Ne</string>
     <string name="fixed_dock_overflow">Pregled susjednih redaka fiksnog doka</string>
     <string name="mode_fixed_dock_desc">Krećite se gore ili dolje kroz retke aplikacija na dnu zaslona.</string>
     <string name="mode_carousel_desc">Odabir ostaje fiksan — ikone se pomiču ispod njega</string>

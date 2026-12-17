@@ -203,6 +203,9 @@
     <string name="mode_grid">Griglia</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fisso</string>
+    <string name="fixed_dock_shows_apps">Mostra il pulsante delle app</string>
+    <string name="option_yes">Sì</string>
+    <string name="option_no">No</string>
     <string name="fixed_dock_overflow">Anteprima delle righe accanto al dock fisso</string>
     <string name="mode_fixed_dock_desc">Spostati verso l\'alto o verso il basso tra le righe delle app nella parte inferiore dello schermo.</string>
     <string name="mode_carousel_desc">La selezione rimane fissa — le icone scorrono sotto</string>

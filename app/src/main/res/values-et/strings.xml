@@ -203,6 +203,9 @@
     <string name="mode_grid">Võre</string>
     <string name="mode_dock">Dokk</string>
     <string name="mode_fixed_dock">Fikseeritud dokk</string>
+    <string name="fixed_dock_shows_apps">Kuva rakenduste nupp</string>
+    <string name="option_yes">Jah</string>
+    <string name="option_no">Ei</string>
     <string name="fixed_dock_overflow">Fikseeritud doki naaberridade eelvaade</string>
     <string name="mode_fixed_dock_desc">Liikuge ekraani allosas olevate rakenduste ridade kaudu üles või alla.</string>
     <string name="mode_carousel_desc">Valik jääb fikseerituks – ikoonid kerivad selle all</string>

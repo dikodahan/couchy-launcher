@@ -203,6 +203,9 @@
     <string name="mode_grid">Grade</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fixo</string>
+    <string name="fixed_dock_shows_apps">Mostrar o botão de aplicações</string>
+    <string name="option_yes">Sim</string>
+    <string name="option_no">Não</string>
     <string name="fixed_dock_overflow">Pré-visualização das filas adjacentes à dock fixa</string>
     <string name="mode_fixed_dock_desc">Mova para cima ou para baixo nas linhas da aplicação na parte inferior do ecrã.</string>
     <string name="mode_carousel_desc">A seleção permanece fixa — os ícones deslizam por baixo</string>

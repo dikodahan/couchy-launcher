@@ -203,6 +203,9 @@
     <string name="mode_grid">Grille</string>
     <string name="mode_dock">Dock</string>
     <string name="mode_fixed_dock">Dock fixe</string>
+    <string name="fixed_dock_shows_apps">Afficher le bouton des applications</string>
+    <string name="option_yes">Oui</string>
+    <string name="option_no">Non</string>
     <string name="fixed_dock_overflow">Aperçu des rangées autour du dock fixe</string>
     <string name="mode_fixed_dock_desc">Déplacez-vous vers le haut ou vers le bas dans les lignes d’applications en bas de l’écran.</string>
     <string name="mode_carousel_desc">La sélection reste fixe — les icônes défilent dessous</string>

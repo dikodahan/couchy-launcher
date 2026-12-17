@@ -203,6 +203,9 @@
     <string name="mode_grid">Ruudukko</string>
     <string name="mode_dock">Telakka</string>
     <string name="mode_fixed_dock">Kiinteä telakka</string>
+    <string name="fixed_dock_shows_apps">Näytä sovelluspainike</string>
+    <string name="option_yes">Kyllä</string>
+    <string name="option_no">Ei</string>
     <string name="fixed_dock_overflow">Kiinteän telakan viereisten rivien esikatselu</string>
     <string name="mode_fixed_dock_desc">Siirry ylös- tai alaspäin sovellusriveillä näytön alareunassa.</string>
     <string name="mode_carousel_desc">Valinta pysyy kiinteänä - kuvakkeet vierivät sen alla</string>

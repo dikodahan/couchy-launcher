@@ -203,6 +203,9 @@
     <string name="mode_grid">Siatka</string>
     <string name="mode_dock">Dok</string>
     <string name="mode_fixed_dock">Stały dok</string>
+    <string name="fixed_dock_shows_apps">Pokaż przycisk aplikacji</string>
+    <string name="option_yes">Tak</string>
+    <string name="option_no">Nie</string>
     <string name="fixed_dock_overflow">Podgląd sąsiednich rzędów stałego doku</string>
     <string name="mode_fixed_dock_desc">Poruszaj się w górę lub w dół po wierszach aplikacji u dołu ekranu.</string>
     <string name="mode_carousel_desc">Wybór pozostaje stały — ikony przewijają się pod nim</string>

@@ -203,6 +203,9 @@
     <string name="mode_grid">شبکه</string>
     <string name="mode_dock">بارانداز</string>
     <string name="mode_fixed_dock">داک ثابت</string>
+    <string name="fixed_dock_shows_apps">نمایش دکمه برنامه‌ها</string>
+    <string name="option_yes">بله</string>
+    <string name="option_no">خیر</string>
     <string name="fixed_dock_overflow">پیش‌نمایش ردیف‌های مجاور داک ثابت</string>
     <string name="mode_fixed_dock_desc">در ردیف های برنامه در پایین صفحه به بالا یا پایین حرکت کنید.</string>
     <string name="mode_carousel_desc">انتخاب ثابت می ماند - نمادها در زیر آن حرکت می کنند</string>
