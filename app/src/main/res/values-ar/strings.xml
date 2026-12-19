@@ -147,6 +147,12 @@
     <string name="cloud_disconnect_sub">إزالة تسجيل دخول Telegram من التلفزيون</string>
     <string name="cloud_auth_title">ربط Telegram</string>
     <string name="cloud_auth_body">افتح Telegram على الهاتف ← الإعدادات ← الأجهزة ← ربط جهاز كمبيوتر، ثم امسح الرمز.</string>
+    <string name="cloud_auth_use_phone">استخدام رقم الهاتف</string>
+    <string name="cloud_auth_phone_body">أدخل رقم هاتفك على Telegram مع رمز البلد، بدءًا بعلامة +.</string>
+    <string name="cloud_auth_code_body">أدخل رمز تسجيل الدخول الذي أرسله Telegram. راجع رسائل Telegram على هاتفك.</string>
+    <string name="cloud_auth_email_body">يتطلب Telegram عنوان بريد إلكتروني للتحقق من تسجيل الدخول هذا.</string>
+    <string name="cloud_auth_email_code_body">أدخل رمز التحقق الذي أرسله Telegram إلى عنوان بريدك الإلكتروني.</string>
+    <string name="cloud_auth_entry_failed">تعذّر على Telegram التحقق مما أدخلته. راجعه وحاول مجددًا.</string>
     <string name="cloud_auth_qr_cd">رمز QR لتسجيل الدخول إلى Telegram</string>
     <string name="cloud_auth_waiting">بانتظار Telegram…</string>
     <string name="cloud_auth_password_title">التحقق بخطوتين</string>
@@ -289,6 +295,14 @@
     <string name="wallpaper_folder_no_videos">لا يحتوي هذا المجلد على فيديوهات مدعومة.</string>
     <string name="wallpaper_video_access_failed">تعذّر على Couchy الوصول إلى الفيديوهات المحددة.</string>
     <string name="pick_photo">اختيار صورة…</string>
+    <string name="wallpaper_browse_internet">تصفح الإنترنت</string>
+    <string name="wallpaper_online_landscapes">المناظر الطبيعية</string>
+    <string name="wallpaper_online_cityscapes">مناظر المدينة</string>
+    <string name="wallpaper_online_sunsets">غروب الشمس</string>
+    <string name="wallpaper_online_clear">مسح التحديد</string>
+    <string name="wallpaper_online_more">تحميل المزيد</string>
+    <string name="wallpaper_online_downloading">جارٍ تنزيل الصور…</string>
+    <string name="wallpaper_online_limit">يمكنك تحديد ما يصل إلى صور %1$d.</string>
     <string name="wallpaper_photo_access">السماح بالوصول إلى الصور</string>
     <string name="wallpaper_photos_empty">لم يتم العثور على صور.</string>
     <string name="wallpaper_photo_failed">تعذر على Couchy فتح الصورة المحددة.</string>
@@ -333,6 +347,8 @@
     <string name="mood_forest">تيارات الغابات</string>
     <string name="mood_aurora">الأضواء الشمالية</string>
     <string name="mood_snow">تساقط الثلوج</string>
+    <string name="mood_night_views">مناظر ليلية</string>
+    <string name="mood_space">الفضاء</string>
     <string name="mood_birds">طيور الفناء الخلفي</string>
     <string name="mood_playback_unavailable">تعذّر تشغيل أي فيديو لهذه الأجواء.</string>
     <string name="show_vpn_button">إظهار زر VPN</string>
@@ -741,20 +757,4 @@
     <string name="wizard_return_stock">ارجع إلى المشغل الأصلي للتلفزيون</string>
     <string name="wizard_fire_confirm_home">ما هو المشغل الذي يتم فتحه عند الضغط على زر الصفحة الرئيسية بجهاز التحكم عن بُعد؟</string>
     <string name="wizard_fire_return_stock_help">افتح Home on Fire وقم بتعطيل Replace Home لاستخدام المشغل الأصلي للتلفزيون.</string>
-    <string name="cloud_auth_use_phone">استخدام رقم الهاتف</string>
-    <string name="cloud_auth_phone_body">أدخل رقم هاتفك على Telegram مع رمز البلد، بدءًا بعلامة +.</string>
-    <string name="cloud_auth_code_body">أدخل رمز تسجيل الدخول الذي أرسله Telegram. راجع رسائل Telegram على هاتفك.</string>
-    <string name="cloud_auth_email_body">يتطلب Telegram عنوان بريد إلكتروني للتحقق من تسجيل الدخول هذا.</string>
-    <string name="cloud_auth_email_code_body">أدخل رمز التحقق الذي أرسله Telegram إلى عنوان بريدك الإلكتروني.</string>
-    <string name="cloud_auth_entry_failed">تعذّر على Telegram التحقق مما أدخلته. راجعه وحاول مجددًا.</string>
-    <string name="wallpaper_browse_internet">تصفح الإنترنت</string>
-    <string name="wallpaper_online_landscapes">المناظر الطبيعية</string>
-    <string name="wallpaper_online_cityscapes">مناظر المدينة</string>
-    <string name="wallpaper_online_sunsets">غروب الشمس</string>
-    <string name="wallpaper_online_clear">مسح التحديد</string>
-    <string name="wallpaper_online_more">تحميل المزيد</string>
-    <string name="wallpaper_online_downloading">جارٍ تنزيل الصور…</string>
-    <string name="wallpaper_online_limit">يمكنك تحديد ما يصل إلى صور %1$d.</string>
-    <string name="mood_night_views">مناظر ليلية</string>
-    <string name="mood_space">الفضاء</string>
 </resources>
