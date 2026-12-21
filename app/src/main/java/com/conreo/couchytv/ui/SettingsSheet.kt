@@ -1485,6 +1485,7 @@ private fun LauncherSettingsSubscreen(
                     leadingContent = { Icon(AppIcons.Download, contentDescription = null) },
                 )
             }
+            EncryptedDnsSetting()
             SettingsItem(
                 onClick = { openPane(LauncherPane.Smb) },
                 modifier = focusFor(LauncherPane.Smb),
