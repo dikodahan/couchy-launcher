@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Maaari kang pumili ng hanggang %1$d na mga larawan.</string>
     <string name="mood_night_views">Mga tanawin sa gabi</string>
     <string name="mood_space">kalawakan</string>
+    <string name="encrypted_dns_enable">I-on ang naka-encrypt na DNS</string>
+    <string name="encrypted_dns_disable">I-off ang naka-encrypt na DNS</string>
+    <string name="encrypted_dns_description">Gamitin ang pribadong DNS ng Cloudflare sa device na ito.</string>
+    <string name="encrypted_dns_applying">Ina-update ang mga setting ng DNS…</string>
+    <string name="encrypted_dns_unreachable">Hindi maabot ang pribadong DNS ng Cloudflare sa network na ito. Hindi binago ang mga setting ng DNS.</string>
+    <string name="encrypted_dns_failed">Hindi mabago ang mga setting ng pribadong DNS ng device.</string>
+    <string name="encrypted_dns_restore_failed">Hindi naibalik ang dating mga setting ng pribadong DNS. Suriin ang mga setting ng network ng device.</string>
 </resources>

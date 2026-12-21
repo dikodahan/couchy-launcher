@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Можете да изберете до %1$d фотографии.</string>
     <string name="mood_night_views">Ноќни погледи</string>
     <string name="mood_space">Простор</string>
+    <string name="encrypted_dns_enable">Вклучи шифриран DNS</string>
+    <string name="encrypted_dns_disable">Исклучи шифриран DNS</string>
+    <string name="encrypted_dns_description">Користи приватен DNS од Cloudflare на овој уред.</string>
+    <string name="encrypted_dns_applying">Се ажурираат поставките за DNS…</string>
+    <string name="encrypted_dns_unreachable">Приватниот DNS на Cloudflare не е достапен на оваа мрежа. Поставките за DNS останаа непроменети.</string>
+    <string name="encrypted_dns_failed">Не може да се променат поставките за приватен DNS на уредот.</string>
+    <string name="encrypted_dns_restore_failed">Не може да се вратат претходните поставки за приватен DNS. Проверете ги мрежните поставки на уредот.</string>
 </resources>

@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">אפשר לבחור עד %1$d תמונות.</string>
     <string name="mood_night_views">נופי לילה</string>
     <string name="mood_space">חלל</string>
+    <string name="encrypted_dns_enable">הפעלת DNS מוצפן</string>
+    <string name="encrypted_dns_disable">כיבוי DNS מוצפן</string>
+    <string name="encrypted_dns_description">שימוש ב-DNS הפרטי של Cloudflare במכשיר הזה.</string>
+    <string name="encrypted_dns_applying">מעדכן את הגדרות ה-DNS…</string>
+    <string name="encrypted_dns_unreachable">לא ניתן להתחבר ל-DNS הפרטי של Cloudflare ברשת הזו. הגדרות ה-DNS נשמרו ללא שינוי.</string>
+    <string name="encrypted_dns_failed">לא ניתן לשנות את הגדרות ה-DNS הפרטי של המכשיר.</string>
+    <string name="encrypted_dns_restore_failed">לא ניתן לשחזר את ההגדרות הקודמות של ה-DNS הפרטי. יש לבדוק את הגדרות הרשת של המכשיר.</string>
 </resources>

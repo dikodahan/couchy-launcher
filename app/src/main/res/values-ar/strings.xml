@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">يمكنك تحديد ما يصل إلى صور %1$d.</string>
     <string name="mood_night_views">مناظر ليلية</string>
     <string name="mood_space">الفضاء</string>
+    <string name="encrypted_dns_enable">تفعيل DNS المشفّر</string>
+    <string name="encrypted_dns_disable">إيقاف DNS المشفّر</string>
+    <string name="encrypted_dns_description">استخدم خدمة DNS الخاص من Cloudflare لهذا الجهاز.</string>
+    <string name="encrypted_dns_applying">جارٍ تحديث إعدادات DNS…</string>
+    <string name="encrypted_dns_unreachable">تعذّر الاتصال بخدمة DNS الخاص من Cloudflare عبر هذه الشبكة. لم تتغير إعدادات DNS.</string>
+    <string name="encrypted_dns_failed">تعذّر تغيير إعدادات DNS الخاص على الجهاز.</string>
+    <string name="encrypted_dns_restore_failed">تعذّرت استعادة إعدادات DNS الخاص السابقة. تحقّق من إعدادات الشبكة على الجهاز.</string>
 </resources>

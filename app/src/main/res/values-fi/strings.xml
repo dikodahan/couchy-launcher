@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Voit valita enintään %1$d-valokuvaa.</string>
     <string name="mood_night_views">Yönäkymät</string>
     <string name="mood_space">Avaruus</string>
+    <string name="encrypted_dns_enable">Ota salattu DNS käyttöön</string>
+    <string name="encrypted_dns_disable">Poista salattu DNS käytöstä</string>
+    <string name="encrypted_dns_description">Käytä Cloudflaren yksityistä DNS:ää tällä laitteella.</string>
+    <string name="encrypted_dns_applying">Päivitetään DNS-asetuksia…</string>
+    <string name="encrypted_dns_unreachable">Cloudflaren yksityiseen DNS:ään ei saatu yhteyttä tässä verkossa. DNS-asetukset säilytettiin.</string>
+    <string name="encrypted_dns_failed">Laitteen yksityisen DNS:n asetuksia ei voitu muuttaa.</string>
+    <string name="encrypted_dns_restore_failed">Yksityisen DNS:n aiempia asetuksia ei voitu palauttaa. Tarkista laitteen verkkoasetukset.</string>
 </resources>

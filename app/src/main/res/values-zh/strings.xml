@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">您最多可以选择 %1$d 张照片。</string>
     <string name="mood_night_views">夜景</string>
     <string name="mood_space">太空</string>
+    <string name="encrypted_dns_enable">启用加密 DNS</string>
+    <string name="encrypted_dns_disable">停用加密 DNS</string>
+    <string name="encrypted_dns_description">在此设备上使用 Cloudflare 私人 DNS。</string>
+    <string name="encrypted_dns_applying">正在更新 DNS 设置…</string>
+    <string name="encrypted_dns_unreachable">无法在此网络上连接 Cloudflare 私人 DNS。DNS 设置未更改。</string>
+    <string name="encrypted_dns_failed">无法更改设备的私人 DNS 设置。</string>
+    <string name="encrypted_dns_restore_failed">无法恢复此前的私人 DNS 设置。请检查设备的网络设置。</string>
 </resources>

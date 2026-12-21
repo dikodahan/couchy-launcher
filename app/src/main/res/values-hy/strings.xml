@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Դուք կարող եք ընտրել մինչև %1$d լուսանկարներ:</string>
     <string name="mood_night_views">Գիշերային տեսարաններ</string>
     <string name="mood_space">Տիեզերք</string>
+    <string name="encrypted_dns_enable">Միացնել գաղտնագրված DNS-ը</string>
+    <string name="encrypted_dns_disable">Անջատել գաղտնագրված DNS-ը</string>
+    <string name="encrypted_dns_description">Այս սարքում օգտագործեք Cloudflare-ի մասնավոր DNS-ը։</string>
+    <string name="encrypted_dns_applying">DNS-ի կարգավորումները թարմացվում են…</string>
+    <string name="encrypted_dns_unreachable">Այս ցանցում չհաջողվեց միանալ Cloudflare-ի մասնավոր DNS-ին։ DNS-ի կարգավորումները չեն փոխվել։</string>
+    <string name="encrypted_dns_failed">Չհաջողվեց փոխել սարքի մասնավոր DNS-ի կարգավորումները։</string>
+    <string name="encrypted_dns_restore_failed">Չհաջողվեց վերականգնել մասնավոր DNS-ի նախկին կարգավորումները։ Ստուգեք սարքի ցանցի կարգավորումները։</string>
 </resources>

@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Μπορείτε να επιλέξετε έως και %1$d φωτογραφίες.</string>
     <string name="mood_night_views">Νυχτερινή θέα</string>
     <string name="mood_space">Διάστημα</string>
+    <string name="encrypted_dns_enable">Ενεργοποίηση κρυπτογραφημένου DNS</string>
+    <string name="encrypted_dns_disable">Απενεργοποίηση κρυπτογραφημένου DNS</string>
+    <string name="encrypted_dns_description">Χρήση του ιδιωτικού DNS της Cloudflare σε αυτήν τη συσκευή.</string>
+    <string name="encrypted_dns_applying">Ενημέρωση ρυθμίσεων DNS…</string>
+    <string name="encrypted_dns_unreachable">Δεν ήταν δυνατή η σύνδεση με το ιδιωτικό DNS της Cloudflare σε αυτό το δίκτυο. Οι ρυθμίσεις DNS διατηρήθηκαν.</string>
+    <string name="encrypted_dns_failed">Δεν ήταν δυνατή η αλλαγή των ρυθμίσεων ιδιωτικού DNS της συσκευής.</string>
+    <string name="encrypted_dns_restore_failed">Δεν ήταν δυνατή η επαναφορά των προηγούμενων ρυθμίσεων ιδιωτικού DNS. Ελέγξτε τις ρυθμίσεις δικτύου της συσκευής.</string>
 </resources>

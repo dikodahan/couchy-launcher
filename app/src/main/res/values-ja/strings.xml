@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">最大 %1$d 枚の写真を選択できます。</string>
     <string name="mood_night_views">夜景</string>
     <string name="mood_space">宇宙</string>
+    <string name="encrypted_dns_enable">暗号化 DNS を有効にする</string>
+    <string name="encrypted_dns_disable">暗号化 DNS を無効にする</string>
+    <string name="encrypted_dns_description">この端末で Cloudflare のプライベート DNS を使用します。</string>
+    <string name="encrypted_dns_applying">DNS 設定を更新中…</string>
+    <string name="encrypted_dns_unreachable">このネットワークでは Cloudflare のプライベート DNS に接続できませんでした。DNS 設定は変更されていません。</string>
+    <string name="encrypted_dns_failed">端末のプライベート DNS 設定を変更できませんでした。</string>
+    <string name="encrypted_dns_restore_failed">以前のプライベート DNS 設定を復元できませんでした。端末のネットワーク設定を確認してください。</string>
 </resources>

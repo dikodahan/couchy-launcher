@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Môžete vybrať až %1$d fotografií.</string>
     <string name="mood_night_views">Nočné výhľady</string>
     <string name="mood_space">Priestor</string>
+    <string name="encrypted_dns_enable">Zapnúť šifrovaný DNS</string>
+    <string name="encrypted_dns_disable">Vypnúť šifrovaný DNS</string>
+    <string name="encrypted_dns_description">Používať súkromný DNS od Cloudflare na tomto zariadení.</string>
+    <string name="encrypted_dns_applying">Aktualizujú sa nastavenia DNS…</string>
+    <string name="encrypted_dns_unreachable">Súkromný DNS od Cloudflare nie je v tejto sieti dostupný. Nastavenia DNS sa nezmenili.</string>
+    <string name="encrypted_dns_failed">Nastavenia súkromného DNS na zariadení sa nepodarilo zmeniť.</string>
+    <string name="encrypted_dns_restore_failed">Predchádzajúce nastavenia súkromného DNS sa nepodarilo obnoviť. Skontrolujte sieťové nastavenia zariadenia.</string>
 </resources>

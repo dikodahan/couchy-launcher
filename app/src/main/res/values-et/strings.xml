@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Saate valida kuni %1$d fotot.</string>
     <string name="mood_night_views">Öised vaated</string>
     <string name="mood_space">Kosmos</string>
+    <string name="encrypted_dns_enable">Luba krüpteeritud DNS</string>
+    <string name="encrypted_dns_disable">Keela krüpteeritud DNS</string>
+    <string name="encrypted_dns_description">Kasuta selles seadmes Cloudflare’i privaatset DNS-i.</string>
+    <string name="encrypted_dns_applying">DNS-i seadete uuendamine…</string>
+    <string name="encrypted_dns_unreachable">Selles võrgus ei õnnestunud ühenduda Cloudflare’i privaatse DNS-iga. DNS-i seadeid ei muudetud.</string>
+    <string name="encrypted_dns_failed">Seadme privaatse DNS-i seadeid ei õnnestunud muuta.</string>
+    <string name="encrypted_dns_restore_failed">Privaatse DNS-i varasemaid seadeid ei õnnestunud taastada. Kontrolli seadme võrguseadeid.</string>
 </resources>

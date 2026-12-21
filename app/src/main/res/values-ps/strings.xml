@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">تاسو کولی شئ تر %1$d عکسونه وټاکئ.</string>
     <string name="mood_night_views">د شپې لیدونه</string>
     <string name="mood_space">فضا</string>
+    <string name="encrypted_dns_enable">کوډ شوی DNS فعال کړئ</string>
+    <string name="encrypted_dns_disable">کوډ شوی DNS غیرفعال کړئ</string>
+    <string name="encrypted_dns_description">په دې وسیله کې د Cloudflare شخصي DNS وکاروئ.</string>
+    <string name="encrypted_dns_applying">د DNS امستنې تازه کېږي…</string>
+    <string name="encrypted_dns_unreachable">په دې شبکه کې د Cloudflare شخصي DNS ته لاسرسی ونه شو. د DNS امستنې بدلې نه شوې.</string>
+    <string name="encrypted_dns_failed">د وسیلې د شخصي DNS امستنې بدلې نه شوې.</string>
+    <string name="encrypted_dns_restore_failed">د شخصي DNS پخوانۍ امستنې بېرته راونه ګرځېدې. د وسیلې د شبکې امستنې وګورئ.</string>
 </resources>

@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">మీరు గరిష్టంగా %1$d ఫోటోలను ఎంచుకోవచ్చు.</string>
     <string name="mood_night_views">రాత్రి వీక్షణలు</string>
     <string name="mood_space">స్పేస్</string>
+    <string name="encrypted_dns_enable">గుప్తీకరించిన DNS‌ను ఆన్ చేయండి</string>
+    <string name="encrypted_dns_disable">గుప్తీకరించిన DNS‌ను ఆఫ్ చేయండి</string>
+    <string name="encrypted_dns_description">ఈ పరికరంలో Cloudflare ప్రైవేట్ DNS‌ను ఉపయోగించండి.</string>
+    <string name="encrypted_dns_applying">DNS సెట్టింగ్‌లు నవీకరించబడుతున్నాయి…</string>
+    <string name="encrypted_dns_unreachable">ఈ నెట్‌వర్క్‌లో Cloudflare ప్రైవేట్ DNS‌కు కనెక్ట్ కాలేదు. DNS సెట్టింగ్‌లు మారలేదు.</string>
+    <string name="encrypted_dns_failed">పరికరంలోని ప్రైవేట్ DNS సెట్టింగ్‌లను మార్చలేకపోయాము.</string>
+    <string name="encrypted_dns_restore_failed">మునుపటి ప్రైవేట్ DNS సెట్టింగ్‌లను పునరుద్ధరించలేకపోయాము. పరికరంలోని నెట్‌వర్క్ సెట్టింగ్‌లను తనిఖీ చేయండి.</string>
 </resources>

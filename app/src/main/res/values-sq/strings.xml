@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Mund të zgjidhni deri në foto %1$d.</string>
     <string name="mood_night_views">Pamje të natës</string>
     <string name="mood_space">Hapësirë</string>
+    <string name="encrypted_dns_enable">Aktivizo DNS-in e enkriptuar</string>
+    <string name="encrypted_dns_disable">Çaktivizo DNS-in e enkriptuar</string>
+    <string name="encrypted_dns_description">Përdor DNS-in privat të Cloudflare në këtë pajisje.</string>
+    <string name="encrypted_dns_applying">Po përditësohen cilësimet e DNS-it…</string>
+    <string name="encrypted_dns_unreachable">Nuk u arrit lidhja me DNS-in privat të Cloudflare në këtë rrjet. Cilësimet e DNS-it nuk u ndryshuan.</string>
+    <string name="encrypted_dns_failed">Nuk u arrit të ndryshoheshin cilësimet e DNS-it privat të pajisjes.</string>
+    <string name="encrypted_dns_restore_failed">Nuk u arrit të riktheheshin cilësimet e mëparshme të DNS-it privat. Kontrollo cilësimet e rrjetit të pajisjes.</string>
 </resources>

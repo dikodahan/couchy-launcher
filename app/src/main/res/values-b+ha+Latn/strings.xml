@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Kuna iya zaɓar hotuna har zuwa %1$d.</string>
     <string name="mood_night_views">Ra\'ayin dare</string>
     <string name="mood_space">sarari</string>
+    <string name="encrypted_dns_enable">Kunna DNS mai ɓoye bayanai</string>
+    <string name="encrypted_dns_disable">Kashe DNS mai ɓoye bayanai</string>
+    <string name="encrypted_dns_description">Yi amfani da DNS mai zaman kansa na Cloudflare a wannan na’ura.</string>
+    <string name="encrypted_dns_applying">Ana sabunta saitunan DNS…</string>
+    <string name="encrypted_dns_unreachable">Ba a iya haɗuwa da DNS mai zaman kansa na Cloudflare a wannan hanyar sadarwa ba. Ba a canza saitunan DNS ba.</string>
+    <string name="encrypted_dns_failed">Ba a iya canza saitunan DNS mai zaman kansa na na’urar ba.</string>
+    <string name="encrypted_dns_restore_failed">Ba a iya dawo da tsoffin saitunan DNS mai zaman kansa ba. Duba saitunan hanyar sadarwa na na’urar.</string>
 </resources>

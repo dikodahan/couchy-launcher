@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Вы можете выбрать до %1$d фотографий.</string>
     <string name="mood_night_views">Ночные виды</string>
     <string name="mood_space">Космос</string>
+    <string name="encrypted_dns_enable">Включить шифрованный DNS</string>
+    <string name="encrypted_dns_disable">Выключить шифрованный DNS</string>
+    <string name="encrypted_dns_description">Использовать частный DNS Cloudflare на этом устройстве.</string>
+    <string name="encrypted_dns_applying">Обновление настроек DNS…</string>
+    <string name="encrypted_dns_unreachable">Не удалось подключиться к частному DNS Cloudflare в этой сети. Настройки DNS не изменены.</string>
+    <string name="encrypted_dns_failed">Не удалось изменить настройки частного DNS на устройстве.</string>
+    <string name="encrypted_dns_restore_failed">Не удалось восстановить прежние настройки частного DNS. Проверьте настройки сети на устройстве.</string>
 </resources>

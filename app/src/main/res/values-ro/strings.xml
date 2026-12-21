@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Puteți selecta până la fotografii %1$d.</string>
     <string name="mood_night_views">Vederi de noapte</string>
     <string name="mood_space">Spațiu</string>
+    <string name="encrypted_dns_enable">Activează DNS criptat</string>
+    <string name="encrypted_dns_disable">Dezactivează DNS criptat</string>
+    <string name="encrypted_dns_description">Folosește DNS privat de la Cloudflare pe acest dispozitiv.</string>
+    <string name="encrypted_dns_applying">Se actualizează setările DNS…</string>
+    <string name="encrypted_dns_unreachable">Nu s-a putut accesa serviciul DNS privat de la Cloudflare în această rețea. Setările DNS au rămas neschimbate.</string>
+    <string name="encrypted_dns_failed">Nu s-au putut modifica setările DNS privat ale dispozitivului.</string>
+    <string name="encrypted_dns_restore_failed">Nu s-au putut restabili setările anterioare de DNS privat. Verifică setările de rețea ale dispozitivului.</string>
 </resources>

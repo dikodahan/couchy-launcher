@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Anda dapat memilih hingga foto %1$d.</string>
     <string name="mood_night_views">Pemandangan malam</string>
     <string name="mood_space">Luar angkasa</string>
+    <string name="encrypted_dns_enable">Aktifkan DNS terenkripsi</string>
+    <string name="encrypted_dns_disable">Nonaktifkan DNS terenkripsi</string>
+    <string name="encrypted_dns_description">Gunakan DNS Pribadi Cloudflare pada perangkat ini.</string>
+    <string name="encrypted_dns_applying">Memperbarui setelan DNS…</string>
+    <string name="encrypted_dns_unreachable">DNS Pribadi Cloudflare tidak dapat dijangkau melalui jaringan ini. Setelan DNS tetap sama.</string>
+    <string name="encrypted_dns_failed">Setelan DNS Pribadi perangkat tidak dapat diubah.</string>
+    <string name="encrypted_dns_restore_failed">Setelan DNS Pribadi sebelumnya tidak dapat dipulihkan. Periksa setelan jaringan perangkat.</string>
 </resources>

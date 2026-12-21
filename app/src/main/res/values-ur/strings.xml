@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">آپ %1$d تک تصاویر منتخب کر سکتے ہیں۔</string>
     <string name="mood_night_views">رات کے نظارے۔</string>
     <string name="mood_space">خلا</string>
+    <string name="encrypted_dns_enable">خفیہ کردہ DNS فعال کریں</string>
+    <string name="encrypted_dns_disable">خفیہ کردہ DNS بند کریں</string>
+    <string name="encrypted_dns_description">اس ڈیوائس پر Cloudflare کا نجی DNS استعمال کریں۔</string>
+    <string name="encrypted_dns_applying">DNS کی ترتیبات اپ ڈیٹ ہو رہی ہیں…</string>
+    <string name="encrypted_dns_unreachable">اس نیٹ ورک پر Cloudflare کے نجی DNS سے رابطہ نہیں ہو سکا۔ DNS کی ترتیبات تبدیل نہیں ہوئیں۔</string>
+    <string name="encrypted_dns_failed">ڈیوائس کی نجی DNS ترتیبات تبدیل نہیں کی جا سکیں۔</string>
+    <string name="encrypted_dns_restore_failed">نجی DNS کی پچھلی ترتیبات بحال نہیں ہو سکیں۔ ڈیوائس کی نیٹ ورک ترتیبات چیک کریں۔</string>
 </resources>

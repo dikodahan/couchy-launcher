@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">អ្នកអាចជ្រើសរើសរូបថតរហូតដល់ %1$d ។</string>
     <string name="mood_night_views">ទិដ្ឋភាពពេលយប់</string>
     <string name="mood_space">លំហ</string>
+    <string name="encrypted_dns_enable">បើក DNS ដែលបានអ៊ិនគ្រីប</string>
+    <string name="encrypted_dns_disable">បិទ DNS ដែលបានអ៊ិនគ្រីប</string>
+    <string name="encrypted_dns_description">ប្រើ DNS ឯកជនរបស់ Cloudflare សម្រាប់ឧបករណ៍នេះ។</string>
+    <string name="encrypted_dns_applying">កំពុងធ្វើបច្ចុប្បន្នភាពការកំណត់ DNS…</string>
+    <string name="encrypted_dns_unreachable">មិនអាចភ្ជាប់ទៅ DNS ឯកជនរបស់ Cloudflare តាមបណ្ដាញនេះបានទេ។ ការកំណត់ DNS នៅដដែល។</string>
+    <string name="encrypted_dns_failed">មិនអាចប្ដូរការកំណត់ DNS ឯកជនរបស់ឧបករណ៍បានទេ។</string>
+    <string name="encrypted_dns_restore_failed">មិនអាចស្ដារការកំណត់ DNS ឯកជនពីមុនបានទេ។ សូមពិនិត្យការកំណត់បណ្ដាញរបស់ឧបករណ៍។</string>
 </resources>

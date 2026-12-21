@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">તમે %1$d જેટલા ફોટા પસંદ કરી શકો છો.</string>
     <string name="mood_night_views">રાત્રિના દૃશ્યો</string>
     <string name="mood_space">અવકાશ</string>
+    <string name="encrypted_dns_enable">એન્ક્રિપ્ટેડ DNS ચાલુ કરો</string>
+    <string name="encrypted_dns_disable">એન્ક્રિપ્ટેડ DNS બંધ કરો</string>
+    <string name="encrypted_dns_description">આ ઉપકરણ પર Cloudflareનું ખાનગી DNS વાપરો.</string>
+    <string name="encrypted_dns_applying">DNS સેટિંગ્સ અપડેટ થઈ રહી છે…</string>
+    <string name="encrypted_dns_unreachable">આ નેટવર્ક પર Cloudflareના ખાનગી DNS સાથે જોડાઈ શકાયું નહીં. DNS સેટિંગ્સ બદલાઈ નથી.</string>
+    <string name="encrypted_dns_failed">ઉપકરણની ખાનગી DNS સેટિંગ્સ બદલી શકાઈ નહીં.</string>
+    <string name="encrypted_dns_restore_failed">ખાનગી DNSની અગાઉની સેટિંગ્સ પાછી લાવી શકાઈ નહીં. ઉપકરણની નેટવર્ક સેટિંગ્સ તપાસો.</string>
 </resources>

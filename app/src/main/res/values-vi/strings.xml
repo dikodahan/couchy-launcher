@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Bạn có thể chọn tối đa ảnh %1$d.</string>
     <string name="mood_night_views">Cảnh đêm</string>
     <string name="mood_space">không gian</string>
+    <string name="encrypted_dns_enable">Bật DNS mã hóa</string>
+    <string name="encrypted_dns_disable">Tắt DNS mã hóa</string>
+    <string name="encrypted_dns_description">Dùng DNS riêng tư của Cloudflare trên thiết bị này.</string>
+    <string name="encrypted_dns_applying">Đang cập nhật tùy chọn DNS…</string>
+    <string name="encrypted_dns_unreachable">Không thể truy cập DNS riêng tư của Cloudflare trên mạng này. Các tùy chọn DNS được giữ nguyên.</string>
+    <string name="encrypted_dns_failed">Không thể thay đổi tùy chọn DNS riêng tư của thiết bị.</string>
+    <string name="encrypted_dns_restore_failed">Không thể khôi phục tùy chọn DNS riêng tư trước đó. Hãy kiểm tra cài đặt mạng của thiết bị.</string>
 </resources>

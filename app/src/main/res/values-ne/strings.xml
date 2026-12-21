@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">तपाईं %1$d फोटोहरू चयन गर्न सक्नुहुन्छ।</string>
     <string name="mood_night_views">राती दृश्यहरू</string>
     <string name="mood_space">स्पेस</string>
+    <string name="encrypted_dns_enable">इन्क्रिप्ट गरिएको DNS सक्रिय गर्नुहोस्</string>
+    <string name="encrypted_dns_disable">इन्क्रिप्ट गरिएको DNS निष्क्रिय गर्नुहोस्</string>
+    <string name="encrypted_dns_description">यस यन्त्रमा Cloudflare को निजी DNS प्रयोग गर्नुहोस्।</string>
+    <string name="encrypted_dns_applying">DNS सेटिङ अद्यावधिक हुँदै छ…</string>
+    <string name="encrypted_dns_unreachable">यो नेटवर्कमा Cloudflare को निजी DNS मा जडान गर्न सकिएन। DNS सेटिङ परिवर्तन भएन।</string>
+    <string name="encrypted_dns_failed">यन्त्रको निजी DNS सेटिङ परिवर्तन गर्न सकिएन।</string>
+    <string name="encrypted_dns_restore_failed">पहिलेको निजी DNS सेटिङ पुनर्स्थापना गर्न सकिएन। यन्त्रको नेटवर्क सेटिङ जाँच्नुहोस्।</string>
 </resources>

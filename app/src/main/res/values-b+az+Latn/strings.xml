@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Siz %1$d-ə qədər fotoşəkil seçə bilərsiniz.</string>
     <string name="mood_night_views">Gecə mənzərələri</string>
     <string name="mood_space">Kosmos</string>
+    <string name="encrypted_dns_enable">Şifrələnmiş DNS-i aktiv et</string>
+    <string name="encrypted_dns_disable">Şifrələnmiş DNS-i söndür</string>
+    <string name="encrypted_dns_description">Bu cihaz üçün Cloudflare Məxfi DNS xidmətindən istifadə et.</string>
+    <string name="encrypted_dns_applying">DNS ayarları yenilənir…</string>
+    <string name="encrypted_dns_unreachable">Bu şəbəkədə Cloudflare Məxfi DNS xidmətinə qoşulmaq mümkün olmadı. DNS ayarları dəyişmədi.</string>
+    <string name="encrypted_dns_failed">Cihazın Məxfi DNS ayarlarını dəyişmək mümkün olmadı.</string>
+    <string name="encrypted_dns_restore_failed">Əvvəlki Məxfi DNS ayarlarını bərpa etmək mümkün olmadı. Cihazın şəbəkə ayarlarını yoxla.</string>
 </resources>

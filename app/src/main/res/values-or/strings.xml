@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">ଆପଣ %1$d ଫଟୋ ଚୟନ କରିପାରିବେ |</string>
     <string name="mood_night_views">ରାତିର ଦୃଶ୍ୟ |</string>
     <string name="mood_space">ସ୍ଥାନ</string>
+    <string name="encrypted_dns_enable">ଏନକ୍ରିପ୍ଟ ହୋଇଥିବା DNS ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="encrypted_dns_disable">ଏନକ୍ରିପ୍ଟ ହୋଇଥିବା DNS ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="encrypted_dns_description">ଏହି ଡିଭାଇସରେ Cloudflare ର ବ୍ୟକ୍ତିଗତ DNS ବ୍ୟବହାର କରନ୍ତୁ।</string>
+    <string name="encrypted_dns_applying">DNS ସେଟିଂସ୍ ଅପଡେଟ୍ ହେଉଛି…</string>
+    <string name="encrypted_dns_unreachable">ଏହି ନେଟୱର୍କରେ Cloudflare ର ବ୍ୟକ୍ତିଗତ DNS ସହ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ। DNS ସେଟିଂସ୍ ବଦଳି ନାହିଁ।</string>
+    <string name="encrypted_dns_failed">ଡିଭାଇସର ବ୍ୟକ୍ତିଗତ DNS ସେଟିଂସ୍ ବଦଳାଇ ହେଲା ନାହିଁ।</string>
+    <string name="encrypted_dns_restore_failed">ପୂର୍ବ ବ୍ୟକ୍ତିଗତ DNS ସେଟିଂସ୍ ଫେରାଇ ହେଲା ନାହିଁ। ଡିଭାଇସର ନେଟୱର୍କ ସେଟିଂସ୍ ଯାଞ୍ଚ କରନ୍ତୁ।</string>
 </resources>

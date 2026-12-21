@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Та %1$d хүртэлх зургийг сонгох боломжтой.</string>
     <string name="mood_night_views">Шөнийн үзэл бодол</string>
     <string name="mood_space">Орон зай</string>
+    <string name="encrypted_dns_enable">Шифрлэсэн DNS-г идэвхжүүлэх</string>
+    <string name="encrypted_dns_disable">Шифрлэсэн DNS-г идэвхгүй болгох</string>
+    <string name="encrypted_dns_description">Энэ төхөөрөмжид Cloudflare-ийн хувийн DNS-г ашиглана.</string>
+    <string name="encrypted_dns_applying">DNS тохиргоог шинэчилж байна…</string>
+    <string name="encrypted_dns_unreachable">Энэ сүлжээнээс Cloudflare-ийн хувийн DNS-д холбогдож чадсангүй. DNS тохиргоо өөрчлөгдөөгүй.</string>
+    <string name="encrypted_dns_failed">Төхөөрөмжийн хувийн DNS тохиргоог өөрчилж чадсангүй.</string>
+    <string name="encrypted_dns_restore_failed">Өмнөх хувийн DNS тохиргоог сэргээж чадсангүй. Төхөөрөмжийн сүлжээний тохиргоог шалгана уу.</string>
 </resources>

@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">သင်သည် %1$d ဓာတ်ပုံများအထိ ရွေးချယ်နိုင်သည်။</string>
     <string name="mood_night_views">ညမြင်ကွင်းများ</string>
     <string name="mood_space">အာကာသ</string>
+    <string name="encrypted_dns_enable">ကုဒ်ဝှက်ထားသော DNS ကို ဖွင့်ရန်</string>
+    <string name="encrypted_dns_disable">ကုဒ်ဝှက်ထားသော DNS ကို ပိတ်ရန်</string>
+    <string name="encrypted_dns_description">ဤစက်တွင် Cloudflare ၏ သီးသန့် DNS ကို သုံးပါ။</string>
+    <string name="encrypted_dns_applying">DNS ဆက်တင်များကို အပ်ဒိတ်လုပ်နေသည်…</string>
+    <string name="encrypted_dns_unreachable">ဤကွန်ရက်တွင် Cloudflare ၏ သီးသန့် DNS ကို ချိတ်ဆက်၍ မရပါ။ DNS ဆက်တင်များ မပြောင်းလဲပါ။</string>
+    <string name="encrypted_dns_failed">စက်၏ သီးသန့် DNS ဆက်တင်များကို ပြောင်းလဲ၍ မရပါ။</string>
+    <string name="encrypted_dns_restore_failed">ယခင် သီးသန့် DNS ဆက်တင်များကို ပြန်မရနိုင်ပါ။ စက်၏ ကွန်ရက်ဆက်တင်များကို စစ်ဆေးပါ။</string>
 </resources>

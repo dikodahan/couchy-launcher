@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Galite pasirinkti iki %1$d nuotraukų.</string>
     <string name="mood_night_views">Naktiniai vaizdai</string>
     <string name="mood_space">Erdvė</string>
+    <string name="encrypted_dns_enable">Įjungti šifruotą DNS</string>
+    <string name="encrypted_dns_disable">Išjungti šifruotą DNS</string>
+    <string name="encrypted_dns_description">Šiame įrenginyje naudoti „Cloudflare“ privatų DNS.</string>
+    <string name="encrypted_dns_applying">Atnaujinami DNS nustatymai…</string>
+    <string name="encrypted_dns_unreachable">Šiame tinkle nepavyko pasiekti „Cloudflare“ privataus DNS. DNS nustatymai nepakeisti.</string>
+    <string name="encrypted_dns_failed">Nepavyko pakeisti įrenginio privataus DNS nustatymų.</string>
+    <string name="encrypted_dns_restore_failed">Nepavyko atkurti ankstesnių privataus DNS nustatymų. Patikrinkite įrenginio tinklo nustatymus.</string>
 </resources>
