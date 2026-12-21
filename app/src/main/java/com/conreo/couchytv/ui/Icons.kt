@@ -167,6 +167,9 @@ object AppIcons {
     val Lock by lazy {
         icon("Lock", "M18 8h-1V6a5 5 0 0 0-10 0v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zM9 6a3 3 0 0 1 6 0v2H9V6zm3 11a2 2 0 1 1 0-4 2 2 0 0 1 0 4z")
     }
+    val LockOpen by lazy {
+        icon("LockOpen", "M5 9h8V6a5 5 0 0 1 10 0v1h-2.5V6a2.5 2.5 0 0 0-5 0v3H17a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2zm6 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4z")
+    }
     val Stop by lazy {
         icon("Stop", "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4 14H8V8h8v8z")
     }
