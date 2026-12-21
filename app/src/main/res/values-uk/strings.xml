@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Ви можете вибрати до %1$d фотографій.</string>
     <string name="mood_night_views">Нічні види</string>
     <string name="mood_space">Простір</string>
+    <string name="encrypted_dns_enable">Увімкнути зашифрований DNS</string>
+    <string name="encrypted_dns_disable">Вимкнути зашифрований DNS</string>
+    <string name="encrypted_dns_description">Використовуйте приватний DNS Cloudflare на цьому пристрої.</string>
+    <string name="encrypted_dns_applying">Оновлення налаштувань DNS…</string>
+    <string name="encrypted_dns_unreachable">Не вдалося підключитися до приватного DNS Cloudflare у цій мережі. Налаштування DNS не змінилися.</string>
+    <string name="encrypted_dns_failed">Не вдалося змінити налаштування приватного DNS на пристрої.</string>
+    <string name="encrypted_dns_restore_failed">Не вдалося відновити попередні налаштування приватного DNS. Перевірте налаштування мережі пристрою.</string>
 </resources>

@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Puoi selezionare fino a %1$d foto.</string>
     <string name="mood_night_views">Viste notturne</string>
     <string name="mood_space">Spazio</string>
+    <string name="encrypted_dns_enable">Attiva il DNS crittografato</string>
+    <string name="encrypted_dns_disable">Disattiva il DNS crittografato</string>
+    <string name="encrypted_dns_description">Usa il DNS privato di Cloudflare su questo dispositivo.</string>
+    <string name="encrypted_dns_applying">Aggiornamento delle impostazioni DNS…</string>
+    <string name="encrypted_dns_unreachable">Impossibile raggiungere il DNS privato di Cloudflare su questa rete. Le impostazioni DNS sono rimaste invariate.</string>
+    <string name="encrypted_dns_failed">Impossibile modificare le impostazioni del DNS privato del dispositivo.</string>
+    <string name="encrypted_dns_restore_failed">Impossibile ripristinare le impostazioni precedenti del DNS privato. Controlla le impostazioni di rete del dispositivo.</string>
 </resources>

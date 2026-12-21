@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Izberete lahko največ %1$d fotografij.</string>
     <string name="mood_night_views">Nočni pogledi</string>
     <string name="mood_space">Vesolje</string>
+    <string name="encrypted_dns_enable">Vklopi šifrirani DNS</string>
+    <string name="encrypted_dns_disable">Izklopi šifrirani DNS</string>
+    <string name="encrypted_dns_description">V tej napravi uporabi zasebni DNS ponudnika Cloudflare.</string>
+    <string name="encrypted_dns_applying">Posodabljanje nastavitev DNS…</string>
+    <string name="encrypted_dns_unreachable">Zasebni DNS ponudnika Cloudflare v tem omrežju ni dosegljiv. Nastavitve DNS so ostale nespremenjene.</string>
+    <string name="encrypted_dns_failed">Nastavitev zasebnega DNS v napravi ni bilo mogoče spremeniti.</string>
+    <string name="encrypted_dns_restore_failed">Prejšnjih nastavitev zasebnega DNS ni bilo mogoče obnoviti. Preveri omrežne nastavitve naprave.</string>
 </resources>

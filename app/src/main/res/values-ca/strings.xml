@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Podeu seleccionar fins a fotografies %1$d.</string>
     <string name="mood_night_views">Vistes nocturnes</string>
     <string name="mood_space">Espai</string>
+    <string name="encrypted_dns_enable">Activa el DNS xifrat</string>
+    <string name="encrypted_dns_disable">Desactiva el DNS xifrat</string>
+    <string name="encrypted_dns_description">Fes servir el DNS privat de Cloudflare en aquest dispositiu.</string>
+    <string name="encrypted_dns_applying">S’està actualitzant la configuració del DNS…</string>
+    <string name="encrypted_dns_unreachable">No s’ha pogut contactar amb el DNS privat de Cloudflare en aquesta xarxa. S’ha mantingut la configuració del DNS.</string>
+    <string name="encrypted_dns_failed">No s’ha pogut canviar la configuració del DNS privat del dispositiu.</string>
+    <string name="encrypted_dns_restore_failed">No s’ha pogut restaurar la configuració anterior del DNS privat. Comprova la configuració de xarxa del dispositiu.</string>
 </resources>

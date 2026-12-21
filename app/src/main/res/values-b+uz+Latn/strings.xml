@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Siz %1$d gacha fotosuratlarni tanlashingiz mumkin.</string>
     <string name="mood_night_views">Tungi ko\'rinishlar</string>
     <string name="mood_space">Kosmos</string>
+    <string name="encrypted_dns_enable">Shifrlangan DNS’ni yoqish</string>
+    <string name="encrypted_dns_disable">Shifrlangan DNS’ni o‘chirish</string>
+    <string name="encrypted_dns_description">Bu qurilmada Cloudflare maxfiy DNS xizmatidan foydalaning.</string>
+    <string name="encrypted_dns_applying">DNS sozlamalari yangilanmoqda…</string>
+    <string name="encrypted_dns_unreachable">Bu tarmoqda Cloudflare maxfiy DNS xizmatiga ulanib bo‘lmadi. DNS sozlamalari o‘zgarmadi.</string>
+    <string name="encrypted_dns_failed">Qurilmaning maxfiy DNS sozlamalarini o‘zgartirib bo‘lmadi.</string>
+    <string name="encrypted_dns_restore_failed">Avvalgi maxfiy DNS sozlamalarini tiklab bo‘lmadi. Qurilmaning tarmoq sozlamalarini tekshiring.</string>
 </resources>

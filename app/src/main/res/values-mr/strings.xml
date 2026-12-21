@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">तुम्ही %1$d पर्यंत फोटो निवडू शकता.</string>
     <string name="mood_night_views">रात्रीची दृश्ये</string>
     <string name="mood_space">जागा</string>
+    <string name="encrypted_dns_enable">एन्क्रिप्ट केलेले DNS सुरू करा</string>
+    <string name="encrypted_dns_disable">एन्क्रिप्ट केलेले DNS बंद करा</string>
+    <string name="encrypted_dns_description">या डिव्हाइसवर Cloudflare चे खाजगी DNS वापरा.</string>
+    <string name="encrypted_dns_applying">DNS सेटिंग्ज अपडेट होत आहेत…</string>
+    <string name="encrypted_dns_unreachable">या नेटवर्कवर Cloudflare च्या खाजगी DNS शी संपर्क साधता आला नाही. DNS सेटिंग्ज बदलल्या नाहीत.</string>
+    <string name="encrypted_dns_failed">डिव्हाइसची खाजगी DNS सेटिंग्ज बदलता आली नाहीत.</string>
+    <string name="encrypted_dns_restore_failed">पूर्वीची खाजगी DNS सेटिंग्ज पुनर्संचयित करता आली नाहीत. डिव्हाइसची नेटवर्क सेटिंग्ज तपासा.</string>
 </resources>

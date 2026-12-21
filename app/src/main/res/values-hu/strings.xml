@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Legfeljebb %1$d fényképet választhat ki.</string>
     <string name="mood_night_views">Éjszakai kilátás</string>
     <string name="mood_space">Tér</string>
+    <string name="encrypted_dns_enable">Titkosított DNS bekapcsolása</string>
+    <string name="encrypted_dns_disable">Titkosított DNS kikapcsolása</string>
+    <string name="encrypted_dns_description">A Cloudflare privát DNS-ének használata ezen az eszközön.</string>
+    <string name="encrypted_dns_applying">A DNS-beállítások frissítése…</string>
+    <string name="encrypted_dns_unreachable">A Cloudflare privát DNS-e nem érhető el ezen a hálózaton. A DNS-beállítások változatlanok maradtak.</string>
+    <string name="encrypted_dns_failed">Nem sikerült módosítani az eszköz privát DNS-beállításait.</string>
+    <string name="encrypted_dns_restore_failed">Nem sikerült visszaállítani a korábbi privát DNS-beállításokat. Ellenőrizze az eszköz hálózati beállításait.</string>
 </resources>

@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Varat atlasīt līdz pat %1$d fotoattēliem.</string>
     <string name="mood_night_views">Nakts skati</string>
     <string name="mood_space">Kosmoss</string>
+    <string name="encrypted_dns_enable">Ieslēgt šifrētu DNS</string>
+    <string name="encrypted_dns_disable">Izslēgt šifrētu DNS</string>
+    <string name="encrypted_dns_description">Izmantot Cloudflare privāto DNS šajā ierīcē.</string>
+    <string name="encrypted_dns_applying">Notiek DNS iestatījumu atjaunināšana…</string>
+    <string name="encrypted_dns_unreachable">Šajā tīklā neizdevās sazināties ar Cloudflare privāto DNS. DNS iestatījumi nav mainīti.</string>
+    <string name="encrypted_dns_failed">Neizdevās mainīt ierīces privātā DNS iestatījumus.</string>
+    <string name="encrypted_dns_restore_failed">Neizdevās atjaunot iepriekšējos privātā DNS iestatījumus. Pārbaudiet ierīces tīkla iestatījumus.</string>
 </resources>

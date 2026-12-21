@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">ඔබට %1$d ඡායාරූප දක්වා තේරිය හැක.</string>
     <string name="mood_night_views">රාත්රී දසුන්</string>
     <string name="mood_space">අවකාශය</string>
+    <string name="encrypted_dns_enable">සංකේතනය කළ DNS සක්‍රිය කරන්න</string>
+    <string name="encrypted_dns_disable">සංකේතනය කළ DNS අක්‍රිය කරන්න</string>
+    <string name="encrypted_dns_description">මෙම උපාංගය සඳහා Cloudflare පෞද්ගලික DNS භාවිත කරන්න.</string>
+    <string name="encrypted_dns_applying">DNS සැකසුම් යාවත්කාලීන වෙමින් පවතී…</string>
+    <string name="encrypted_dns_unreachable">මෙම ජාලය හරහා Cloudflare පෞද්ගලික DNS වෙත සම්බන්ධ විය නොහැකි විය. DNS සැකසුම් වෙනස් නොවීය.</string>
+    <string name="encrypted_dns_failed">උපාංගයේ පෞද්ගලික DNS සැකසුම් වෙනස් කළ නොහැකි විය.</string>
+    <string name="encrypted_dns_restore_failed">පෙර පෞද්ගලික DNS සැකසුම් ප්‍රතිසාධනය කළ නොහැකි විය. උපාංගයේ ජාල සැකසුම් පරීක්ෂා කරන්න.</string>
 </resources>

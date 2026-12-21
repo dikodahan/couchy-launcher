@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">می توانید حداکثر عکس %1$d را انتخاب کنید.</string>
     <string name="mood_night_views">نماهای شبانه</string>
     <string name="mood_space">فضا</string>
+    <string name="encrypted_dns_enable">فعال کردن DNS رمزگذاری‌شده</string>
+    <string name="encrypted_dns_disable">غیرفعال کردن DNS رمزگذاری‌شده</string>
+    <string name="encrypted_dns_description">برای این دستگاه از DNS خصوصی Cloudflare استفاده کنید.</string>
+    <string name="encrypted_dns_applying">در حال به‌روزرسانی تنظیمات DNS…</string>
+    <string name="encrypted_dns_unreachable">دسترسی به DNS خصوصی Cloudflare در این شبکه ممکن نبود. تنظیمات DNS تغییر نکرد.</string>
+    <string name="encrypted_dns_failed">تغییر تنظیمات DNS خصوصی دستگاه ممکن نبود.</string>
+    <string name="encrypted_dns_restore_failed">بازیابی تنظیمات قبلی DNS خصوصی ممکن نبود. تنظیمات شبکهٔ دستگاه را بررسی کنید.</string>
 </resources>

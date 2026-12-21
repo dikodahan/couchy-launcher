@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">En fazla %1$d fotoğraf seçebilirsiniz.</string>
     <string name="mood_night_views">Gece manzarası</string>
     <string name="mood_space">Uzay</string>
+    <string name="encrypted_dns_enable">Şifreli DNS’i etkinleştir</string>
+    <string name="encrypted_dns_disable">Şifreli DNS’i devre dışı bırak</string>
+    <string name="encrypted_dns_description">Bu cihazda Cloudflare Özel DNS’i kullan.</string>
+    <string name="encrypted_dns_applying">DNS ayarları güncelleniyor…</string>
+    <string name="encrypted_dns_unreachable">Bu ağ üzerinden Cloudflare Özel DNS’e ulaşılamadı. DNS ayarları değiştirilmedi.</string>
+    <string name="encrypted_dns_failed">Cihazın Özel DNS ayarları değiştirilemedi.</string>
+    <string name="encrypted_dns_restore_failed">Önceki Özel DNS ayarları geri yüklenemedi. Cihazın ağ ayarlarını kontrol et.</string>
 </resources>

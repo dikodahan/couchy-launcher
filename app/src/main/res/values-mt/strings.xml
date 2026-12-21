@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Tista\' tagħżel sa ritratti %1$d.</string>
     <string name="mood_night_views">Veduti bil-lejl</string>
     <string name="mood_space">L-ispazju</string>
+    <string name="encrypted_dns_enable">Ixgħel id-DNS kriptat</string>
+    <string name="encrypted_dns_disable">Itfi d-DNS kriptat</string>
+    <string name="encrypted_dns_description">Uża d-DNS privat ta’ Cloudflare fuq dan l-apparat.</string>
+    <string name="encrypted_dns_applying">Is-settings tad-DNS qed jiġu aġġornati…</string>
+    <string name="encrypted_dns_unreachable">Ma setgħetx issir konnessjoni mad-DNS privat ta’ Cloudflare fuq dan in-netwerk. Is-settings tad-DNS baqgħu kif kienu.</string>
+    <string name="encrypted_dns_failed">Ma setgħux jinbidlu s-settings tad-DNS privat tal-apparat.</string>
+    <string name="encrypted_dns_restore_failed">Ma setgħux jiġu rrestawrati s-settings preċedenti tad-DNS privat. Iċċekkja s-settings tan-netwerk tal-apparat.</string>
 </resources>

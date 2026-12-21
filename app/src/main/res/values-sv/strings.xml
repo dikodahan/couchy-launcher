@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Du kan välja upp till %1$d-foton.</string>
     <string name="mood_night_views">Nattutsikt</string>
     <string name="mood_space">Utrymme</string>
+    <string name="encrypted_dns_enable">Aktivera krypterad DNS</string>
+    <string name="encrypted_dns_disable">Inaktivera krypterad DNS</string>
+    <string name="encrypted_dns_description">Använd Cloudflares privata DNS på den här enheten.</string>
+    <string name="encrypted_dns_applying">Uppdaterar DNS-inställningarna…</string>
+    <string name="encrypted_dns_unreachable">Det gick inte att nå Cloudflares privata DNS på det här nätverket. DNS-inställningarna behölls.</string>
+    <string name="encrypted_dns_failed">Det gick inte att ändra enhetens inställningar för privat DNS.</string>
+    <string name="encrypted_dns_restore_failed">Det gick inte att återställa de tidigare inställningarna för privat DNS. Kontrollera enhetens nätverksinställningar.</string>
 </resources>

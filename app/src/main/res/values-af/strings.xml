@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Jy kan tot %1$d foto\'s kies.</string>
     <string name="mood_night_views">Nag uitsigte</string>
     <string name="mood_space">Ruimte</string>
+    <string name="encrypted_dns_enable">Aktiveer geënkripteerde DNS</string>
+    <string name="encrypted_dns_disable">Deaktiveer geënkripteerde DNS</string>
+    <string name="encrypted_dns_description">Gebruik Cloudflare se private DNS vir hierdie toestel.</string>
+    <string name="encrypted_dns_applying">Dateer DNS-instellings op…</string>
+    <string name="encrypted_dns_unreachable">Cloudflare se private DNS is nie op hierdie netwerk bereikbaar nie. Die DNS-instellings bly dieselfde.</string>
+    <string name="encrypted_dns_failed">Kon nie die toestel se private DNS-instellings verander nie.</string>
+    <string name="encrypted_dns_restore_failed">Kon nie die vorige private DNS-instellings herstel nie. Gaan die toestel se netwerkinstellings na.</string>
 </resources>

@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">შეგიძლიათ აირჩიოთ მაქსიმუმ %1$d ფოტოები.</string>
     <string name="mood_night_views">ღამის ხედები</string>
     <string name="mood_space">სივრცე</string>
+    <string name="encrypted_dns_enable">დაშიფრული DNS-ის ჩართვა</string>
+    <string name="encrypted_dns_disable">დაშიფრული DNS-ის გამორთვა</string>
+    <string name="encrypted_dns_description">ამ მოწყობილობაზე გამოიყენეთ Cloudflare-ის პირადი DNS.</string>
+    <string name="encrypted_dns_applying">DNS-ის პარამეტრები ახლდება…</string>
+    <string name="encrypted_dns_unreachable">ამ ქსელში Cloudflare-ის პირად DNS-თან დაკავშირება ვერ მოხერხდა. DNS-ის პარამეტრები უცვლელია.</string>
+    <string name="encrypted_dns_failed">მოწყობილობის პირადი DNS-ის პარამეტრები ვერ შეიცვალა.</string>
+    <string name="encrypted_dns_restore_failed">პირადი DNS-ის წინა პარამეტრები ვერ აღდგა. შეამოწმეთ მოწყობილობის ქსელის პარამეტრები.</string>
 </resources>

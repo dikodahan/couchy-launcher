@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">እስከ %1$d ፎቶዎችን መምረጥ ትችላለህ።</string>
     <string name="mood_night_views">የምሽት እይታዎች</string>
     <string name="mood_space">ክፍተት</string>
+    <string name="encrypted_dns_enable">የተመሰጠረ DNS አንቃ</string>
+    <string name="encrypted_dns_disable">የተመሰጠረ DNS አሰናክል</string>
+    <string name="encrypted_dns_description">ለዚህ መሣሪያ የCloudflare የግል DNS ተጠቀም።</string>
+    <string name="encrypted_dns_applying">የDNS ቅንብሮች በመዘመን ላይ…</string>
+    <string name="encrypted_dns_unreachable">በዚህ አውታረ መረብ የCloudflare የግል DNS ማግኘት አልተቻለም። የDNS ቅንብሮች አልተቀየሩም።</string>
+    <string name="encrypted_dns_failed">የመሣሪያውን የግል DNS ቅንብሮች መቀየር አልተቻለም።</string>
+    <string name="encrypted_dns_restore_failed">የቀድሞውን የግል DNS ቅንብሮች መመለስ አልተቻለም። የመሣሪያውን የአውታረ መረብ ቅንብሮች ያረጋግጡ።</string>
 </resources>

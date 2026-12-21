@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">O le yan to awọn fọto %1$d.</string>
     <string name="mood_night_views">Awọn iwo alẹ</string>
     <string name="mood_space">Aaye</string>
+    <string name="encrypted_dns_enable">Tan DNS tí a fi ìpamọ́ kóòdù dáàbò bo</string>
+    <string name="encrypted_dns_disable">Pa DNS tí a fi ìpamọ́ kóòdù dáàbò bo</string>
+    <string name="encrypted_dns_description">Lo DNS àdáni Cloudflare lórí ẹ̀rọ yìí.</string>
+    <string name="encrypted_dns_applying">A ń ṣe àtúnṣe sí àwọn ètò DNS…</string>
+    <string name="encrypted_dns_unreachable">A kò lè sopọ̀ mọ́ DNS àdáni Cloudflare lórí nẹ́tíwọ́ọ̀kì yìí. Àwọn ètò DNS kò yí padà.</string>
+    <string name="encrypted_dns_failed">A kò lè yí àwọn ètò DNS àdáni ẹ̀rọ náà padà.</string>
+    <string name="encrypted_dns_restore_failed">A kò lè mú àwọn ètò DNS àdáni ti tẹ́lẹ̀ padà. Ṣàyẹ̀wò àwọn ètò nẹ́tíwọ́ọ̀kì ẹ̀rọ náà.</string>
 </resources>

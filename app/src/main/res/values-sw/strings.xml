@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Unaweza kuchagua hadi picha za %1$d.</string>
     <string name="mood_night_views">Maoni ya usiku</string>
     <string name="mood_space">Nafasi</string>
+    <string name="encrypted_dns_enable">Washa DNS iliyosimbwa kwa njia fiche</string>
+    <string name="encrypted_dns_disable">Zima DNS iliyosimbwa kwa njia fiche</string>
+    <string name="encrypted_dns_description">Tumia DNS ya faragha ya Cloudflare kwenye kifaa hiki.</string>
+    <string name="encrypted_dns_applying">Inasasisha mipangilio ya DNS…</string>
+    <string name="encrypted_dns_unreachable">Haikuwezekana kuunganisha kwenye DNS ya faragha ya Cloudflare kupitia mtandao huu. Mipangilio ya DNS haijabadilishwa.</string>
+    <string name="encrypted_dns_failed">Haikuwezekana kubadilisha mipangilio ya DNS ya faragha kwenye kifaa.</string>
+    <string name="encrypted_dns_restore_failed">Haikuwezekana kurejesha mipangilio ya awali ya DNS ya faragha. Angalia mipangilio ya mtandao ya kifaa.</string>
 </resources>

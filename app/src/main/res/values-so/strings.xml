@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">Waxaad dooran kartaa ilaa %1$d sawiro.</string>
     <string name="mood_night_views">Muuqaallada habeenkii</string>
     <string name="mood_space">Meel bannaan</string>
+    <string name="encrypted_dns_enable">Daar DNS-ka sirgaxan</string>
+    <string name="encrypted_dns_disable">Dami DNS-ka sirgaxan</string>
+    <string name="encrypted_dns_description">Qalabkan ku isticmaal DNS-ka gaarka ah ee Cloudflare.</string>
+    <string name="encrypted_dns_applying">Dejimaha DNS-ka waa la cusboonaysiinayaa…</string>
+    <string name="encrypted_dns_unreachable">DNS-ka gaarka ah ee Cloudflare lagama heli karo shabakaddan. Dejimaha DNS-ka lama beddelin.</string>
+    <string name="encrypted_dns_failed">Lama beddeli karin dejimaha DNS-ka gaarka ah ee qalabka.</string>
+    <string name="encrypted_dns_restore_failed">Lama soo celin karin dejimihii hore ee DNS-ka gaarka ah. Hubi dejimaha shabakadda ee qalabka.</string>
 </resources>

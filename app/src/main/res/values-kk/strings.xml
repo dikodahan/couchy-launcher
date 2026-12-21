@@ -757,4 +757,11 @@
     <string name="wallpaper_online_limit">%1$d фотосуретке дейін таңдауға болады.</string>
     <string name="mood_night_views">Түнгі көріністер</string>
     <string name="mood_space">Ғарыш</string>
+    <string name="encrypted_dns_enable">Шифрланған DNS-ті қосу</string>
+    <string name="encrypted_dns_disable">Шифрланған DNS-ті өшіру</string>
+    <string name="encrypted_dns_description">Осы құрылғыда Cloudflare жеке DNS қызметін пайдаланыңыз.</string>
+    <string name="encrypted_dns_applying">DNS параметрлері жаңартылуда…</string>
+    <string name="encrypted_dns_unreachable">Осы желіде Cloudflare жеке DNS қызметіне қосылу мүмкін болмады. DNS параметрлері өзгерген жоқ.</string>
+    <string name="encrypted_dns_failed">Құрылғының жеке DNS параметрлерін өзгерту мүмкін болмады.</string>
+    <string name="encrypted_dns_restore_failed">Жеке DNS-тің алдыңғы параметрлерін қалпына келтіру мүмкін болмады. Құрылғының желі параметрлерін тексеріңіз.</string>
 </resources>
