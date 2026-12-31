@@ -1,5 +1,6 @@
 package com.conreo.couchytv
 
+import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.net.Uri
@@ -20,6 +21,17 @@ import java.util.Locale
 @RunWith(AndroidJUnit4::class)
 class CompatibilityDeviceTest {
     private val context get() = InstrumentationRegistry.getInstrumentation().targetContext
+
+    @Test fun archiveVerificationCollectsCurrentSigningCertificates() {
+        val pm = context.packageManager
+        val installed = pm.getPackageInfo(context.packageName, PackageManager.GET_SIGNING_CERTIFICATES)
+        val apk = File(context.applicationInfo.sourceDir)
+        val archive = checkNotNull(pm.getSignedPackageArchiveInfo(apk))
+
+        assertEquals(context.packageName, archive.packageName)
+        assertTrue(installed.signerDigests().isNotEmpty())
+        assertEquals(installed.signerDigests(), archive.signerDigests())
+    }
 
     @Test fun selectedLanguagesLoadTheirResourcesAndPreserveScriptAndDirection() {
         val originalLocale = Locale.getDefault()
