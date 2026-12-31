@@ -121,7 +121,7 @@ internal fun SetupWizard(
         home = stage == WizardStage.Home,
         preview = if (stage.preview) ({
             val display = if (stage == WizardStage.Weather) {
-                weatherDraft?.takeIf { it.canContinue(config) }?.applyTo(config)
+                weatherDraft?.takeIf { it.canContinue(config) }?.applyTo(config, preview = true)
                     ?: config.copy(weatherEnabled = false)
             } else config
             WizardHomePreview(display, apps, stage, isAppLocked)
@@ -176,7 +176,7 @@ internal fun SetupWizard(
             WizardStage.Weather -> WizardWeatherStep(
                 config, useInitialIpLocation, ::back,
                 onSave = { choice ->
-                    store.saveSetupWeather(choice.enabled && choice.unit != null, choice::applyTo)
+                    store.saveSetupWeather(choice.enabled && choice.unit != null) { choice.applyTo(it) }
                 },
                 draft = weatherDraft, onPreview = { weatherDraft = it },
             ) { next(WizardStage.Content) }

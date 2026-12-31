@@ -58,19 +58,22 @@ internal data class WizardWeatherDraft(
             else -> null
         }
 
-    fun applyTo(config: LauncherConfig): LauncherConfig {
+    fun applyTo(config: LauncherConfig, preview: Boolean = false): LauncherConfig {
         if (!enabled) return config.copy(weatherEnabled = false)
         val updated = config.copy(
             weatherEnabled = true,
             weatherLocationSource = source,
+            weatherGeoJsEnabled = config.weatherGeoJsEnabled || source == WEATHER_SRC_GEOIP,
             weatherCityLabel = if (source == WEATHER_SRC_ZIP) "" else config.weatherCityLabel,
             weatherZip = zip,
             weatherCountry = country,
             weatherDisplay = display,
             weatherUnit = unit ?: config.weatherUnit,
         )
-        // An IP lookup supplies a confirmed fixed location for subsequent forecast requests.
-        return location?.let(updated::withWeatherLocation) ?: updated
+        // Use the candidate coordinates for the live preview without saving an IP location.
+        return if (source == WEATHER_SRC_LATLONG || preview) {
+            location?.let(updated::withWeatherLocation) ?: updated
+        } else updated
     }
 
     fun canContinue(config: LauncherConfig): Boolean = !enabled || when (source) {
@@ -126,7 +129,7 @@ internal fun WizardWeatherStep(
     LaunchedEffect(selection) { onPreview(selection) }
     LaunchedEffect(lookupIp) {
         if (lookupIp) {
-            val detected = withContext(Dispatchers.IO) { WeatherRepository.previewIpLocation() }
+            val detected = withContext(Dispatchers.IO) { WeatherRepository.previewIpLocation(context) }
             selection = selection.copy(ipLocation = detected, ipFailed = detected == null)
         }
     }
@@ -139,14 +142,14 @@ internal fun WizardWeatherStep(
             Text(stringResource(R.string.weather_geoip_notice), style = MaterialTheme.typography.bodyMedium, color = Color.White)
         }
         WizardOption(R.string.weather_enable, selection.enabled, Modifier.focusRequester(focus)) {
-            if (!saving) selection = selection.copy(enabled = !selection.enabled)
+            if (!saving) selection = selection.copy(enabled = !selection.enabled, ipFailed = false)
         }
         if (selection.enabled) {
             WizardSelector(
                 R.string.weather_source,
                 listOf(R.string.weather_src_geoip, R.string.weather_src_latlong, R.string.weather_src_zip),
                 selection.source,
-            ) { if (!saving) selection = selection.copy(source = it) }
+            ) { if (!saving) selection = selection.copy(source = it, ipFailed = false) }
             SettingsItem(
                 onClick = { findingCity = true },
                 enabled = !saving,

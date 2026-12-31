@@ -51,6 +51,34 @@ fun networkStatusFlow(context: Context): Flow<NetStatus> = callbackFlow {
     awaitClose { cm.unregisterNetworkCallback(callback) }
 }.distinctUntilChanged()
 
+internal data class DefaultNetworkState(val handle: Long, val internetValidated: Boolean)
+
+internal fun defaultNetworkState(context: Context): DefaultNetworkState? {
+    val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+    val network = cm.activeNetwork ?: return null
+    val validated = cm.getNetworkCapabilities(network)?.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED) == true
+    return DefaultNetworkState(network.networkHandle, validated)
+}
+
+/** Emits for changes to the app's default route and when that route gains internet access. */
+internal fun defaultNetworkFlow(context: Context): Flow<DefaultNetworkState?> = callbackFlow {
+    val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+    val callback = object : ConnectivityManager.NetworkCallback() {
+        override fun onCapabilitiesChanged(network: Network, capabilities: NetworkCapabilities) {
+            trySend(DefaultNetworkState(
+                network.networkHandle,
+                capabilities.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED),
+            ))
+        }
+
+        override fun onLost(network: Network) {
+            trySend(null)
+        }
+    }
+    cm.registerDefaultNetworkCallback(callback)
+    awaitClose { cm.unregisterNetworkCallback(callback) }
+}.distinctUntilChanged()
+
 internal fun networkDiagnosticSnapshot(context: Context): String = runCatching {
     val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
     @Suppress("DEPRECATION")

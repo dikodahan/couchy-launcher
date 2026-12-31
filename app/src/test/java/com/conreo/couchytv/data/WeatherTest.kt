@@ -208,35 +208,39 @@ class WeatherTest {
         })
     }
 
-    @Test fun successfulIpSearchRunsOnceAcrossForecastRefreshesAndUnits() {
+    @Test fun successfulIpSearchExpiresAndReplacesTheSavedCity() {
         var time = 1_000L
         var ipCalls = 0
         var forecastCalls = 0
         var saved: WeatherLocation? = null
+        var moved = false
         val client = WeatherClient(get = {
             if (it.startsWith("https://get.geojs.io")) {
                 ipCalls++
-                WeatherHttpResponse(
-                    """{"latitude":"52.52","longitude":"13.41","city":"Berlin","region":"Berlin","country":"Germany","ip":"192.0.2.1"}""",
-                    200,
-                )
+                val body = if (moved) """{"latitude":"48.85","longitude":"2.35","city":"Paris"}"""
+                    else """{"latitude":"52.52","longitude":"13.41","city":"Berlin","region":"Berlin","country":"Germany"}"""
+                WeatherHttpResponse(body, 200)
             } else {
-                assertTrue(it.contains("latitude=52.52&longitude=13.41"))
+                assertTrue(it.contains(if (moved) "latitude=48.85&longitude=2.35" else "latitude=52.52&longitude=13.41"))
                 forecastCalls++
                 WeatherHttpResponse(response, 200)
             }
         }, now = { time })
         val ip = WeatherRequest.from(enabled.copy(weatherLocationSource = WEATHER_SRC_GEOIP, weatherGeoJsEnabled = true))!!
         assertEquals("Berlin, Germany", client.fetch(ip, saveIpLocation = { saved = it }).ipLocationLabel)
-        time += 8 * 60 * 60 * 1000
         assertNotNull(client.fetch(ip.copy(unit = 1)).data)
-        assertNotNull(client.fetch(ip).data)
         assertEquals(WeatherLocation(52.52, 13.41, "Berlin, Germany"), saved)
         assertEquals(1, ipCalls)
+
+        time += 30 * 60_000L
+        moved = true
+        assertEquals("Paris", client.fetch(ip, saveIpLocation = { saved = it }).ipLocationLabel)
+        assertEquals(WeatherLocation(48.85, 2.35, "Paris"), saved)
+        assertEquals(2, ipCalls)
         assertEquals(3, forecastCalls)
     }
 
-    @Test fun failedIpSearchRunsOncePerLaunchAndCanUseSavedCity() {
+    @Test fun rateLimitedIpSearchCanUseSavedCityAndRespectsBackoff() {
         val ip = WeatherRequest.from(enabled.copy(weatherLocationSource = WEATHER_SRC_GEOIP, weatherGeoJsEnabled = true))!!
         var ipCalls = 0
         val transport: (String) -> WeatherHttpResponse = {
@@ -248,16 +252,67 @@ class WeatherTest {
                 WeatherHttpResponse(response)
             }
         }
-        val firstLaunch = WeatherClient(get = transport)
-        repeat(3) { assertEquals(WeatherFailure.IpRateLimited, firstLaunch.fetch(ip).failure) }
-        assertEquals(1, ipCalls)
-        val secondLaunch = WeatherClient(get = transport)
-        val result = secondLaunch.fetch(ip, loadIpLocation = { WeatherLocation(52.52, 13.41, "Berlin") })
+        var time = 1_000L
+        val client = WeatherClient(get = transport, now = { time })
+        val saved = { WeatherLocation(52.52, 13.41, "Berlin") }
+        val result = client.fetch(ip, loadIpLocation = saved, network = DefaultNetworkState(1, true))
+        assertEquals(WeatherFailure.IpRateLimited, result.failure)
         assertTrue(result.usingSavedIpLocation)
         assertEquals("Berlin", result.ipLocationLabel)
         assertNotNull(result.data)
-        assertNotNull(secondLaunch.fetch(ip.copy(unit = 1)).data)
+        assertNotNull(client.fetch(ip.copy(unit = 1), loadIpLocation = saved, network = DefaultNetworkState(2, true), refreshIp = true).data)
+        assertEquals(1, ipCalls)
+        time += 30 * 60_000L
+        assertEquals(WeatherFailure.IpRateLimited, client.fetch(ip, loadIpLocation = saved, network = DefaultNetworkState(2, true)).failure)
         assertEquals(2, ipCalls)
+    }
+
+    @Test fun retriesTransientIpFailureAndRechecksOnNetworkChangeWithoutShowingOldForecast() {
+        val ip = WeatherRequest.from(enabled.copy(weatherLocationSource = WEATHER_SRC_GEOIP, weatherGeoJsEnabled = true))!!
+        var time = 1_000L
+        var geo = WeatherHttpResponse(status = 503)
+        var forecast = WeatherHttpResponse(response, 200)
+        var ipCalls = 0
+        val client = WeatherClient(get = { url ->
+            if (url.startsWith("https://get.geojs.io")) {
+                ipCalls++
+                geo
+            } else forecast
+        }, now = { time })
+        val saved = { WeatherLocation(52.52, 13.41, "Berlin") }
+        assertTrue(client.fetch(ip, loadIpLocation = saved, network = DefaultNetworkState(1, true)).usingSavedIpLocation)
+        assertEquals(1, ipCalls)
+
+        time += 60_000L
+        geo = WeatherHttpResponse("""{"latitude":48.85,"longitude":2.35,"city":"Paris"}""", 200)
+        assertEquals("Paris", client.fetch(ip, network = DefaultNetworkState(1, true)).ipLocationLabel)
+        assertEquals(2, ipCalls)
+
+        geo = WeatherHttpResponse("""{"latitude":51.5,"longitude":-0.12,"city":"London"}""", 200)
+        forecast = WeatherHttpResponse(status = 503)
+        val moved = client.fetch(ip, network = DefaultNetworkState(2, true))
+        assertEquals(3, ipCalls)
+        assertEquals("London", moved.ipLocationLabel)
+        assertEquals(WeatherFailure.ForecastUnavailable, moved.failure)
+        assertNull(moved.data)
+    }
+
+    @Test fun networkValidationRetriesTheInitialIpFailureWithoutWaitingForTheCache() {
+        val ip = WeatherRequest.from(enabled.copy(weatherLocationSource = WEATHER_SRC_GEOIP, weatherGeoJsEnabled = true))!!
+        var online = false
+        fun fetch(url: String) = when {
+            !online -> WeatherHttpResponse()
+            url.startsWith("https://get.geojs.io") ->
+                WeatherHttpResponse("""{"latitude":48.85,"longitude":2.35,"city":"Paris"}""", 200)
+            else -> WeatherHttpResponse(response, 200)
+        }
+        val client = WeatherClient(get = ::fetch, now = { 1_000L })
+        assertEquals(WeatherFailure.LocationUnavailable, client.fetch(ip, network = DefaultNetworkState(1, false)).failure)
+        online = true
+        val recovered = client.fetch(ip, network = DefaultNetworkState(1, true))
+        assertEquals("Paris", recovered.ipLocationLabel)
+        assertNotNull(recovered.data)
+        assertNull(recovered.failure)
     }
 
     @Test fun hourlyForecastUsesLocalTimeSkipsPastAndMissingValuesAndKeepsDaily() {
@@ -291,7 +346,7 @@ class WeatherTest {
     }
 
 
-    @Test fun confirmedIpPreviewUsesSavedCoordinatesWithoutAnotherIpLookup() {
+    @Test fun wizardKeepsIpModeAndCanReuseThePreviewLookup() {
         val requests = mutableListOf<String>()
         val client = WeatherClient(get = { url ->
             requests += url
@@ -302,10 +357,14 @@ class WeatherTest {
         val location = client.previewIpLocation()!!
         assertEquals("Berlin", location.label)
         assertEquals(location, client.previewIpLocation())
-        val config = LauncherConfig().withWeatherLocation(location).copy(weatherEnabled = true)
-        assertEquals(WEATHER_SRC_LATLONG, config.weatherLocationSource)
-        assertEquals("Berlin", config.weatherCityLabel)
-        assertNotNull(client.fetch(WeatherRequest.from(config)!!).data)
+        val draft = WizardWeatherDraft.from(enabled, useInitialIpLocation = false).copy(
+            source = WEATHER_SRC_GEOIP, ipLocation = location,
+        )
+        assertEquals(WEATHER_SRC_LATLONG, draft.applyTo(enabled, preview = true).weatherLocationSource)
+        val config = draft.applyTo(enabled)
+        assertTrue(config.weatherGeoJsEnabled)
+        assertEquals(WEATHER_SRC_GEOIP, config.weatherLocationSource)
+        assertEquals("Berlin", client.fetch(WeatherRequest.from(config)!!).ipLocationLabel)
         assertEquals(2, requests.size)
         assertTrue(requests.last().contains("latitude=52.52&longitude=13.41"))
     }

@@ -1,6 +1,7 @@
 package com.conreo.couchytv.data
 
 import android.content.Context
+import android.os.SystemClock
 import android.util.AtomicFile
 import com.conreo.couchytv.BuildConfig
 import kotlinx.serialization.SerialName
@@ -75,6 +76,8 @@ data class WeatherData(
 )
 
 private val json = Json { ignoreUnknownKeys = true }
+private const val IP_LOCATION_REFRESH_MS = 30 * 60_000L
+private const val IP_LOCATION_RETRY_MS = 60_000L
 private const val GEOJS_ENDPOINT = "https://get.geojs.io/v1/ip/geo.json"
 private val fahrenheitCountries = setOf("US", "PW", "MH", "FM", "AS", "GU", "MP", "PR", "UM", "VI")
 
@@ -200,6 +203,7 @@ private fun getWeatherText(url: String): WeatherHttpResponse = runCatching {
         if (url == GEOJS_ENDPOINT) {
             conn.setRequestProperty("User-Agent", "CouchyLauncher/${BuildConfig.VERSION_NAME}")
             conn.setRequestProperty("Accept", "application/json")
+            conn.useCaches = false
             conn.instanceFollowRedirects = false
         }
         val status = conn.responseCode
@@ -223,33 +227,47 @@ private fun getWeatherText(url: String): WeatherHttpResponse = runCatching {
 internal class WeatherClient(
     private val get: (String) -> WeatherHttpResponse = ::getWeatherText,
     private val now: () -> Long = System::currentTimeMillis,
+    elapsed: (() -> Long)? = null,
 ) {
-    private var lastForecastZone: Pair<String, ZoneId>? = null
+    private val cacheClock = elapsed ?: now
+    private var lastForecastZone: Pair<Pair<Double, Double>, ZoneId>? = null
     private var cachedLocationKey: String? = null
     private var cachedLocation: WeatherLocation? = null
     private var locationFetchedAt = 0L
     private var lastRequest: WeatherRequest? = null
     private var lastGood: WeatherData? = null
     private var lastGoodLocation: WeatherLocation? = null
-    private var ipAttempt: IpLocationAttempt? = null
+    private var lastSavedIpLocation: WeatherLocation? = null
 
     private data class IpLocationAttempt(
         val location: WeatherLocation?,
         val failure: WeatherFailure?,
         val countryCode: String?,
+        val network: DefaultNetworkState?,
+        val checkedAt: Long,
     )
 
     private var providerIpAttempt: IpLocationAttempt? = null
 
-    /** A preview uses the same per-launch lookup as the forecast without saving an unconfirmed choice. */
+    /** Preview and unit detection share the lookup without saving an unconfirmed choice. */
     @Synchronized
-    fun previewIpLocation(): WeatherLocation? = lookupIpOnce().location
+    fun previewIpLocation(network: DefaultNetworkState? = null): WeatherLocation? = lookupIp(network).location
 
     @Synchronized
-    fun initialWeatherUnit(): Int =
-        if (lookupIpOnce().countryCode?.trim()?.uppercase(Locale.ROOT) in fahrenheitCountries) 1 else 0
+    fun initialWeatherUnit(network: DefaultNetworkState? = null): Int =
+        if (lookupIp(network).countryCode?.trim()?.uppercase(Locale.ROOT) in fahrenheitCountries) 1 else 0
 
-    private fun lookupIpOnce(): IpLocationAttempt = providerIpAttempt ?: run {
+    private fun lookupIp(network: DefaultNetworkState?, refresh: Boolean = false): IpLocationAttempt {
+        providerIpAttempt?.let { previous ->
+            val age = cacheClock() - previous.checkedAt
+            val rateLimited = previous.failure == WeatherFailure.IpRateLimited
+            val expiry = if (previous.failure == WeatherFailure.LocationUnavailable) IP_LOCATION_RETRY_MS
+                else IP_LOCATION_REFRESH_MS
+            // A manual retry or route change must still respect the provider's rate limit.
+            if (age in 0 until expiry && (rateLimited || (!refresh && previous.network == network))) {
+                return previous
+            }
+        }
         val response = get(GEOJS_ENDPOINT)
         val decoded = response.body?.let { runCatching { json.decodeFromString<GeoJsResponse>(it) }.getOrNull() }
         val latitude = decoded?.latitude?.doubleOrNull
@@ -265,20 +283,24 @@ internal class WeatherClient(
             response.status == 429 -> WeatherFailure.IpRateLimited
             else -> WeatherFailure.LocationUnavailable
         }
-        IpLocationAttempt(fresh, failure, decoded?.countryCode)
-    }.also { providerIpAttempt = it }
+        return IpLocationAttempt(fresh, failure, decoded?.countryCode, network, cacheClock())
+            .also { providerIpAttempt = it }
+    }
 
-    private fun locateIpOnce(
+    private fun locateIp(
+        network: DefaultNetworkState?,
+        refresh: Boolean,
         load: () -> WeatherLocation?,
         save: (WeatherLocation) -> Unit,
-    ): IpLocationAttempt = ipAttempt ?: run {
-        val attempt = lookupIpOnce()
+    ): IpLocationAttempt {
+        val attempt = lookupIp(network, refresh)
         val fresh = attempt.location
-        if (fresh != null) {
-            runCatching { save(fresh) }
-            attempt
-        } else attempt.copy(location = runCatching(load).getOrNull()?.takeIf(WeatherLocation::isValid))
-    }.also { ipAttempt = it }
+            ?: return attempt.copy(location = runCatching(load).getOrNull()?.takeIf(WeatherLocation::isValid))
+        if (fresh != lastSavedIpLocation && runCatching { save(fresh) }.isSuccess) {
+            lastSavedIpLocation = fresh
+        }
+        return attempt
+    }
 
     private fun resolveLocation(request: WeatherRequest): WeatherLocation? {
         cachedLocation?.let {
@@ -312,23 +334,27 @@ internal class WeatherClient(
         loadIpLocation: () -> WeatherLocation? = { null },
         saveIpLocation: (WeatherLocation) -> Unit = {},
         metForecast: ((Double, Double, Int, Long, ZoneId) -> WeatherData?)? = null,
+        network: DefaultNetworkState? = null,
+        refreshIp: Boolean = false,
     ): WeatherResult {
-        val ip = if (request.source == WEATHER_SRC_GEOIP) locateIpOnce(loadIpLocation, saveIpLocation) else null
+        val ip = if (request.source == WEATHER_SRC_GEOIP)
+            locateIp(network, refreshIp, loadIpLocation, saveIpLocation) else null
         val usedSavedIp = ip?.failure != null && ip.location != null
         val ipLabel = ip?.location?.label?.takeIf(String::isNotBlank)
-        fun fallback(reason: WeatherFailure) = WeatherResult(
-            lastGood?.takeIf { lastRequest == request && now() - it.fetchedAt in 0..21_600_000L },
-            reason,
-            ipLabel,
-            usedSavedIp,
-            lastGoodLocation.takeIf { lastRequest == request },
-        )
-        val location = (if (ip != null) ip.location else resolveLocation(request))
-            ?: return fallback(ip?.failure ?: WeatherFailure.LocationUnavailable)
+        val location = if (ip != null) ip.location else resolveLocation(request)
+        val sameLocation = location != null && lastGoodLocation?.latitude == location.latitude &&
+            lastGoodLocation?.longitude == location.longitude
+        fun fallback(reason: WeatherFailure): WeatherResult {
+            val cached = lastGood?.takeIf {
+                sameLocation && lastRequest == request && now() - it.fetchedAt in 0..21_600_000L
+            }
+            return WeatherResult(cached, reason, ipLabel, usedSavedIp, location.takeIf { cached != null })
+        }
+        if (location == null) return fallback(ip?.failure ?: WeatherFailure.LocationUnavailable)
         val (lat, lon) = location
         val forecast = openMeteo(lat, lon, request)
             ?: metForecast?.invoke(lat, lon, request.unit, now(),
-                lastForecastZone?.takeIf { it.first == request.locationKey }?.second ?: ZoneId.systemDefault())
+                lastForecastZone?.takeIf { it.first == (lat to lon) }?.second ?: ZoneId.systemDefault())
             ?: return fallback(WeatherFailure.ForecastUnavailable)
         lastGood = forecast
         lastGoodLocation = location
@@ -356,7 +382,7 @@ internal class WeatherClient(
         val offset = parsed.offsetSeconds.coerceIn(-18 * 3600, 18 * 3600)
         val zone = parsed.timezone?.let { runCatching { ZoneId.of(it) }.getOrNull() }
             ?: ZoneOffset.ofTotalSeconds(offset)
-        lastForecastZone = request.locationKey to zone
+        lastForecastZone = (lat to lon) to zone
         val daily = parsed.daily?.let { d ->
             d.time.take(7).mapIndexedNotNull { i, epoch ->
                 val date = runCatching {
@@ -436,18 +462,20 @@ internal fun searchWeatherCities(
 }
 
 internal object WeatherRepository {
-    private val client = WeatherClient()
+    private val client = WeatherClient(elapsed = SystemClock::elapsedRealtime)
     private var metClient: MetNorwayForecast? = null
-    fun initialWeatherUnit(): Int = client.initialWeatherUnit()
-    fun previewIpLocation(): WeatherLocation? = client.previewIpLocation().also {
+    fun initialWeatherUnit(context: Context): Int = client.initialWeatherUnit(defaultNetworkState(context))
+    fun previewIpLocation(context: Context): WeatherLocation? = client.previewIpLocation(defaultNetworkState(context)).also {
         BetaDiagnostics.event("Weather IP location available=${it != null}")
     }
 
-    fun fetch(context: Context, request: WeatherRequest): WeatherResult {
+    fun fetch(context: Context, request: WeatherRequest, refreshIp: Boolean = false): WeatherResult {
         val storage = AtomicFile(File(context.noBackupFilesDir, "weather-ip-location.json"))
         BetaDiagnostics.event("Weather fetch source=${request.source} unit=${request.unit}")
         return client.fetch(
             request,
+            network = if (request.source == WEATHER_SRC_GEOIP) defaultNetworkState(context) else null,
+            refreshIp = refreshIp,
             loadIpLocation = {
                 val file = storage.baseFile
                 if (!file.isFile || file.length() > 4096) null

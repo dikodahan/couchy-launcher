@@ -160,6 +160,7 @@ import com.conreo.couchytv.data.WEATHER_CLICK_FORECAST
 import com.conreo.couchytv.data.WeatherFailure
 import com.conreo.couchytv.data.WeatherResult
 import com.conreo.couchytv.data.WeatherRepository
+import com.conreo.couchytv.data.defaultNetworkFlow
 import com.conreo.couchytv.data.networkStatusFlow
 import com.conreo.couchytv.data.glassTintAlpha
 import com.conreo.couchytv.data.resolveGlassStyle
@@ -507,15 +508,27 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
         com.conreo.couchytv.data.WeatherRequest.from(config)
     }
     var weatherRetryTick by remember { mutableIntStateOf(0) }
-    var weatherResult by remember(weatherRequest, resumeTick, weatherRetryTick) {
+    var lastWeatherRetryTick by remember { mutableIntStateOf(0) }
+    val hasWeatherRequest = weatherRequest != null
+    val weatherNetwork by remember(context, hasWeatherRequest) {
+        if (hasWeatherRequest) defaultNetworkFlow(context) else kotlinx.coroutines.flow.flowOf(null)
+    }.collectAsStateWithLifecycle(initialValue = null)
+    var weatherResult by remember(weatherRequest, weatherNetwork, resumeTick, weatherRetryTick) {
         mutableStateOf<WeatherResult?>(null)
     }
-    LaunchedEffect(weatherRequest, resumeTick, weatherRetryTick, lifecycleOwner) {
+    LaunchedEffect(weatherRequest, weatherNetwork, resumeTick, weatherRetryTick, lifecycleOwner) {
         val request = weatherRequest ?: return@LaunchedEffect
         lifecycleOwner.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.STARTED) {
             while (true) {
-                weatherResult = withContext(Dispatchers.IO) { WeatherRepository.fetch(context.applicationContext, request) }
-                delay(30 * 60_000L)
+                val retry = weatherRetryTick
+                val refreshIp = retry != lastWeatherRetryTick
+                val result = withContext(Dispatchers.IO) {
+                    WeatherRepository.fetch(context.applicationContext, request, refreshIp)
+                }
+                lastWeatherRetryTick = retry
+                weatherResult = result
+                delay(if (request.source == WEATHER_SRC_GEOIP && result.failure == WeatherFailure.LocationUnavailable)
+                    60_000L else 30 * 60_000L)
             }
         }
     }
@@ -1320,7 +1333,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                 { widgets, reorder, onSelect ->
                     HomeWidgets(
                         widgets, widgetHeight, smartHomeGrid, net, weather,
-                        config.weatherCityLabel.ifBlank { weatherResult?.ipLocationLabel.orEmpty() },
+                        if (config.weatherLocationSource == WEATHER_SRC_LATLONG) config.weatherCityLabel
+                        else weatherResult?.forecastLocation?.label.orEmpty(),
                         config.h24, displayApps, smartHome, config.homeAssistant.favorites,
                         config.homeAssistant.includeRoomName, homeWidgetRefresh, parentalState::isLocked,
                         liquidGlass = widgetLiquidGlass,
@@ -1928,9 +1942,8 @@ fun LauncherApp(rescanTick: Int, homeIntentTick: Int, artworkGeneration: Int, sc
                     onHomeCredentialsChanged = { smartHomeRevision++ },
                     weatherStatus = weatherStatus,
                     weatherLocationName = weatherResult?.ipLocationLabel,
-                    canRetryWeather = weatherRequest != null && weatherResult != null &&
-                        (weatherRequest.source != WEATHER_SRC_GEOIP ||
-                            weatherResult?.failure == WeatherFailure.ForecastUnavailable),
+                    canRetryWeather = weatherRequest != null && weatherResult?.failure != null &&
+                        weatherResult?.failure != WeatherFailure.IpRateLimited,
                     onRetryWeather = { weatherRetryTick++ },
                     suppressInitialRelease = settingsSuppressRelease,
                 )

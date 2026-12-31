@@ -371,7 +371,7 @@ class ConfigStore(private val context: Context) {
     }
 
     internal suspend fun finishInitialWeatherUnit() {
-        val unit = withContext(Dispatchers.IO) { WeatherRepository.initialWeatherUnit() }
+        val unit = withContext(Dispatchers.IO) { WeatherRepository.initialWeatherUnit(context) }
         context.dataStore.edit { prefs ->
             if (prefs.remove(KEY_INITIAL_WEATHER_UNIT_PENDING) == true) {
                 val current = decodeConfig(prefs[KEY_CONFIG])
