@@ -1,5 +1,6 @@
 package com.conreo.couchytv.data
 
+import android.Manifest
 import android.app.job.JobInfo
 import android.app.job.JobParameters
 import android.app.job.JobScheduler
@@ -7,6 +8,7 @@ import android.app.job.JobService
 import android.content.ComponentName
 import android.content.Context
 import android.content.SharedPreferences
+import android.content.pm.PackageManager
 import com.conreo.couchytv.BuildConfig
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -38,6 +40,7 @@ internal object AppUpdateChecks {
     private data class CachedResult(val installedCode: Int, val companionCode: Long?, val candidates: List<AppUpdate>)
 
     fun schedule(context: Context) {
+        if (context.checkSelfPermission(Manifest.permission.RECEIVE_BOOT_COMPLETED) != PackageManager.PERMISSION_GRANTED) return
         val scheduler = context.getSystemService(JobScheduler::class.java) ?: return
         if (scheduler.getPendingJob(UPDATE_JOB_ID) != null) return
         val job = JobInfo.Builder(UPDATE_JOB_ID, ComponentName(context, AppUpdateCheckJob::class.java))
