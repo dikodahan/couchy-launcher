@@ -1,6 +1,7 @@
 package com.conreo.couchytv.data
 
 import android.Manifest
+import android.annotation.SuppressLint
 import android.app.job.JobInfo
 import android.app.job.JobParameters
 import android.app.job.JobScheduler
@@ -39,6 +40,8 @@ internal object AppUpdateChecks {
     @Serializable
     private data class CachedResult(val installedCode: Int, val companionCode: Long?, val candidates: List<AppUpdate>)
 
+    // The GitHub manifest grants this permission. The runtime guard also covers other variants.
+    @SuppressLint("MissingPermission")
     fun schedule(context: Context) {
         if (context.checkSelfPermission(Manifest.permission.RECEIVE_BOOT_COMPLETED) != PackageManager.PERMISSION_GRANTED) return
         val scheduler = context.getSystemService(JobScheduler::class.java) ?: return
