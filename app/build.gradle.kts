@@ -43,8 +43,8 @@ android {
         applicationId = "com.conreo.couchytv"
         minSdk = 28
         targetSdk = 34
-        versionCode = 54
-        versionName = "1.5.7-beta.2"
+        versionCode = 55
+        versionName = "1.5.7-beta.3"
         buildConfigField("boolean", "GITHUB_UPDATES", githubUpdates.toString())
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -212,23 +212,3 @@ tasks.named("preBuild").configure {
 
 // Keep transitive versions reproducible; update deliberately with --write-locks.
 dependencyLocking { lockAllConfigurations() }
-
-// AGP creates isolated host-side UTP configurations; root buildscript patches do not reach them.
-configurations.configureEach {
-    if (name.startsWith("_internal-unified-test-platform-")) {
-        resolutionStrategy.eachDependency {
-            val patched = when (requested.group) {
-                "io.netty" -> "4.1.137.Final"
-                "com.google.testing.platform" -> "0.0.9-alpha04"
-                else -> when ("${requested.group}:${requested.name}") {
-                    "com.google.guava:guava" -> "33.8.0-jre"
-                    "com.google.protobuf:protobuf-java", "com.google.protobuf:protobuf-java-util",
-                    "com.google.protobuf:protobuf-kotlin", "com.google.protobuf:protobuf-kotlin-lite" -> "4.36.2"
-                    "commons-io:commons-io" -> "2.20.0"
-                    else -> null
-                }
-            }
-            if (patched != null) useVersion(patched)
-        }
-    }
-}
