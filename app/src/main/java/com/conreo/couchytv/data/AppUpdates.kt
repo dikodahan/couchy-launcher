@@ -223,7 +223,7 @@ internal class AppUpdates(context: Context) {
     }
 
     private fun isMatchingUpdate(apk: File, update: AppUpdate): Boolean {
-        val archive = packageManager.getPackageArchiveInfo(apk.path, PackageManager.GET_SIGNING_CERTIFICATES)
+        val archive = packageManager.getSignedPackageArchiveInfo(apk)
             ?: return false
         val current = when (update.target) {
             UpdateTarget.Launcher -> installed

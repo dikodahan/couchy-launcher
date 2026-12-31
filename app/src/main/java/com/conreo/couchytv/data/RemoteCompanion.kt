@@ -77,7 +77,7 @@ internal object RemoteCompanion {
                 }
             }
             val pm = context.packageManager
-            val archive = pm.getPackageArchiveInfo(candidate.path, PackageManager.GET_SIGNING_CERTIFICATES)
+            val archive = pm.getSignedPackageArchiveInfo(candidate)
             val launcherSigners = pm.getPackageInfo(context.packageName, PackageManager.GET_SIGNING_CERTIFICATES)
                 .signerDigests()
             if (archive?.packageName != PACKAGE || archive.longVersionCode < minimumVersion ||
@@ -100,6 +100,12 @@ internal object RemoteCompanion {
         }
     }
 }
+
+// Android 9 and 10 only collect an APK archive's certificates when GET_SIGNATURES
+// is present. Also request SigningInfo so callers can compare the current signers.
+@Suppress("DEPRECATION")
+internal fun PackageManager.getSignedPackageArchiveInfo(apk: File): PackageInfo? =
+    getPackageArchiveInfo(apk.path, PackageManager.GET_SIGNATURES or PackageManager.GET_SIGNING_CERTIFICATES)
 
 internal fun PackageInfo.signerDigests(): Set<String> =
     signingInfo?.apkContentsSigners.orEmpty().map { cert ->
