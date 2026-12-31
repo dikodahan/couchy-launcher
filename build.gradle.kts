@@ -32,3 +32,25 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose") version "2.4.21" apply false
     id("org.jetbrains.kotlin.plugin.serialization") version "2.4.21" apply false
 }
+
+// AGP resolves the host-side Android test tooling separately in each module.
+subprojects {
+    configurations.configureEach {
+        if (name.startsWith("_internal-unified-test-platform-")) {
+            resolutionStrategy.eachDependency {
+                val patched = when (requested.group) {
+                    "io.netty" -> "4.1.137.Final"
+                    "com.google.testing.platform" -> "0.0.9-alpha04"
+                    else -> when ("${requested.group}:${requested.name}") {
+                        "com.google.guava:guava" -> "33.8.0-jre"
+                        "com.google.protobuf:protobuf-java", "com.google.protobuf:protobuf-java-util",
+                        "com.google.protobuf:protobuf-kotlin", "com.google.protobuf:protobuf-kotlin-lite" -> "4.36.2"
+                        "commons-io:commons-io" -> "2.20.0"
+                        else -> null
+                    }
+                }
+                if (patched != null) useVersion(patched)
+            }
+        }
+    }
+}
